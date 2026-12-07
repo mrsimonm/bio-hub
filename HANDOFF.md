@@ -7,7 +7,7 @@ Read this first, then `AGENTS.md` (the hard rules), then `AUTHORING.md` (lecture
 A study web app for **CZU Prague ZEX108E Fundamentals of Biology** (winter semester 2026/27, Faculty of Environmental Sciences, guarantor prof. Mgr. Bohumil Mandák, Ph.D.). Fourth hub next to Geology Hub, Statistics Hub and Micro Hub; same engine, same Study Cat.
 
 - Project folder on this Mac: `/Users/simonmusel/Projects/bio-hub`
-- Not on GitHub yet. If published like the others: public repo `mrsimonm/bio-hub`, GitHub Pages from `main` root.
+- On GitHub: public repo `mrsimonm/bio-hub`; also copied into `study-hub/bio`.
 - Progress is saved in the browser (`localStorage` keys `bioHub.*`). Google sign-in sync is in the code but **off** until a Firebase project is created and its config pasted into `lib/firebase-config.js`.
 - Offline PWA: `sw.js`, cache `bio-hub-v1`. Bump it when you change the shell files.
 
@@ -43,9 +43,8 @@ The slides were downloaded from Moodle and turned into structured notes in
 
 1. **Lectures 9–12 had not been held yet** when the slides were extracted (25 Nov 2026). Re-download from Moodle near the exam; if a lecturer changed slides, update the notes and re-import.
 2. No `facts` (Mastery fill-the-gap sentences) yet; Mastery uses the questions and vocabulary.
-3. Optional: lecture slide images in the app (they are in `extracted/slides/`, 103 MB; not added because they belong to the lecturers and the repo may be public).
+3. Done 7 Dec 2026: the lecture PDFs are in `slides/` and shown by `lib/slides.js` (public, at the owner's request; they belong to the lecturers). Course materials are in `materials/` (see its README). Open: re-check lecture 9 and 11 lessons against the updated decks; lectures 6 and 7 show the older PDF while the notes follow the updated PowerPoint.
 4. Optional: Firebase project for Google sign-in.
-5. GitHub repo and Pages, if wanted.
 
 ## How to run and check
 
