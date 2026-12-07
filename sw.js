@@ -1,9 +1,9 @@
 // Bio Hub offline support: the app and every lecture file keep working without a connection.
 // Bump V when you change this file. Content files (json, md, js, html) are fetched fresh when online,
 // so new lectures show up without touching the service worker; the saved copy is used offline.
-const V = "bio-hub-v27";
+const V = "bio-hub-v28";
 const SHELL = [
-  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/cat.js", "./lib/focus.js", "./lib/slides.js",
+  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/cat.js", "./lib/focus.js", "./lib/slides.js", "./lib/equations.js", "./lib/mathx.js",
   "./lib/firebase-config.js", "./lib/firebase-sync.js",
   "./courses/bio/course.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"
 ];

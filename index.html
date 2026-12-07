@@ -402,6 +402,11 @@ button.hudchip.on{background:var(--acc);color:var(--acc-ink);border-color:var(--
 .sdcard .sdsmall{font-size:.85rem;color:var(--mute)}
 .gl{cursor:help;text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:3px}
 .gl:hover,.gl:focus-visible{background:var(--acc-soft);outline:none}
+/* equation pop-ups (lib/equations.js): one line per piece */
+.glpop{max-height:calc(100vh - 20px);overflow:auto}
+.glpop dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 10px;margin:6px 0}
+.glpop dt{font-weight:700;color:var(--acc);max-width:110px}
+.glpop dd{margin:0}
 .glpop{position:fixed;z-index:48;background:var(--card);color:var(--ink);border:1.5px solid var(--acc);border-radius:12px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:.95rem;animation:toastIn .15s ease both}
 .glpop b{display:block;font-family:var(--font-d);margin-bottom:2px}.glpop small{display:block;color:var(--mute);margin-top:4px}
 .glpop[hidden]{display:none}
@@ -771,10 +776,12 @@ html .kholes button.up::after{width:70%;height:60%;border:0;border-radius:0;back
 <script src="lib/firebase-config.js"></script>
 <script src="lib/firebase-sync.js"></script>
 <script src="lib/lecture-lib.js"></script>
+<script src="lib/equations.js"></script>
 <script src="app.js"></script>
 <script src="lib/cat.js"></script>
 <script src="lib/focus.js"></script>
 <script src="lib/slides.js"></script>
+<script src="lib/mathx.js"></script>
 <script>GEO.start();
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(function () {});</script>
 </body>

@@ -382,6 +382,7 @@ function renderTopic(t){
   el("foot").innerHTML=t.foot||"";
   el("sheet").classList.remove("hide");el("sheettoggle").textContent="Test mode: off";
   glossify(el("steps"));glossify(el("v-start"));glossify(el("sheet"));
+  if(window.GEOEqn)["steps","v-start","sheet","v-names"].forEach(function(k){GEOEqn.apply(el(k),t.id)});
 }
 /* ---------- tap a bold key word to see its definition ---------- */
 var GLOSS=null;
@@ -409,16 +410,18 @@ function glossify(root){
     b.classList.add("gl");b.setAttribute("tabindex","0");b.setAttribute("role","button");b.setAttribute("data-gl",e.term);
   });
 }
+/* what a pop-up shows: an equation (lib/equations.js) or a key word */
+function glossEntry(b){var q=b.getAttribute("data-eq");return q?window.GEOEqn&&GEOEqn.get(q):glossFind(b.getAttribute("data-gl"))}
 function glossShow(b){
-  var e=glossFind(b.getAttribute("data-gl")),p=el("glpop");if(!e)return;
+  var e=glossEntry(b),p=el("glpop");if(!e)return;
   if(!p){p=document.createElement("div");p.id="glpop";p.className="glpop";p.setAttribute("role","dialog");document.body.appendChild(p)}
   if(p.getAttribute("data-for")===e.term&&!p.hidden){p.hidden=true;return}
   p.setAttribute("data-for",e.term);
-  p.innerHTML='<b>'+esc(e.term)+'</b><span>'+esc(e.mean)+'</span>'+(e.t!==CUR?'<small>from '+C_ABBR+e.t.num+' '+esc(e.t.short)+'</small>':'');
+  p.innerHTML=e.parts?'<b>'+esc(e.term)+'</b><dl>'+e.parts.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd>'}).join("")+'</dl>'+(e.mean?'<span>'+esc(e.mean)+'</span>':''):'<b>'+esc(e.term)+'</b><span>'+esc(e.mean)+'</span>'+(e.t!==CUR?'<small>from '+C_ABBR+e.t.num+' '+esc(e.t.short)+'</small>':'');
   p.hidden=false;var r=b.getBoundingClientRect(),w=Math.min(320,window.innerWidth-20);p.style.width=w+"px";
   var left=Math.max(10,Math.min(window.innerWidth-w-10,r.left+r.width/2-w/2));p.style.left=left+"px";
   var top=r.bottom+8;p.style.top=top+"px";
-  var ph=p.offsetHeight;if(top+ph>window.innerHeight-90&&r.top-ph-8>60){p.style.top=(r.top-ph-8)+"px"}
+  var ph=p.offsetHeight;if(top+ph>window.innerHeight-90){p.style.top=(r.top-ph-8>60?r.top-ph-8:Math.max(10,window.innerHeight-ph-10))+"px"}
 }
 var C_ABBR="L";
 /* definitions for feedback after a wrong answer: the right answer and what you picked */
@@ -439,7 +442,7 @@ document.addEventListener("mouseout",function(e){
   var b=e.target.closest(".gl"),p=el("glpop");if(!b||!p||b.contains(e.relatedTarget)||p.getAttribute("data-pin")!=="0")return;p.hidden=true;
 });
 document.addEventListener("click",function(e){var b=e.target.closest(".gl");var p=el("glpop");if(b&&b.closest(".hide .ans"))return;if(b){e.preventDefault();
-  if(p&&!p.hidden&&p.getAttribute("data-pin")==="0"&&p.getAttribute("data-for")===(glossFind(b.getAttribute("data-gl"))||{}).term){p.setAttribute("data-pin","1");return}
+  if(p&&!p.hidden&&p.getAttribute("data-pin")==="0"&&p.getAttribute("data-for")===(glossEntry(b)||{}).term){p.setAttribute("data-pin","1");return}
   glossShow(b);p=el("glpop");if(p)p.setAttribute("data-pin","1");return}if(p&&!p.hidden&&!e.target.closest("#glpop"))p.hidden=true});
 document.addEventListener("keydown",function(e){var p=el("glpop");if(e.key==="Escape"&&p)p.hidden=true;if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("gl")){e.preventDefault();glossShow(e.target)}});
 window.addEventListener("scroll",function(){var p=el("glpop");if(p)p.hidden=true},{passive:true});
