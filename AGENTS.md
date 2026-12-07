@@ -11,6 +11,7 @@ A static, no-build study site for CZU Prague Fundamentals of Biology (**ZEX108E*
 - `tools/import_extracted.py`: **generates** every `courses/bio/lectures/tN/` from the extracted slide notes. Hand edits to generated files are lost on the next import; edit the notes and re-import instead.
 
 ## Rules
+- Every word in questions, options, feedback, drills and flashcards must have a tap explanation (`vocab`, `explain` or `lib/words.js`), and an explanation never gives the answer away. `node tools/validate.js` fails otherwise; see AUTHORING.md.
 - No build step, no npm, no frameworks. Plain HTML, CSS and JS. Script paths stay relative.
 - External libraries only from cdnjs.cloudflare.com with a pinned version.
 - Must work on a phone (16px side gutters, no horizontal page scroll) and in light and dark mode. Use the existing CSS variables.
