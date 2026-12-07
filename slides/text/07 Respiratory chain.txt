@@ -1,0 +1,346 @@
+
+--- page 1
+Metabolism. Respiratory
+chain.
+--- page 2
+Metabolic processes
+• Catabolism
+• break down of complex molecules into simple ones
+• capture energy in a form cells can use
+• provide material for biosynthetic pathways
+• Anabolism
+• uses energy and simple molecules
+• biosynthesis of molecules and macromolecules
+• energy for enzymes
+• motor proteins
+• carrier proteins
+--- page 3
+￼
+--- page 4
+￼
+--- page 5
+Food
+• Mixture of large and small molecules
+• Chemical bonds of organic molecules provides energy to
+power the cell functions
+￼
+￼
+￼
+￼
+￼
+--- page 6
+How cells obtain energy from food
+• Gradual, stepwise oxidation of organic molecules
+• Cells use enzymes to catalyze the oxidation of organic
+molecules in small steps, through a sequence of
+reactions that allows useful energy to be harvested.
+￼
+--- page 7
+Oxidation
+• Direct addition of oxygen atoms
+• Reactions in which electrons are transferred
+• Oxidation = removal of electrons
+• Fe2+ –> Fe3+
+• The number of the electrons in the reaction is stable,
+therefore oxidation always occurs with reduction!
+--- page 8
+Oxidation
+• The terms oxidation and reduction apply even where
+there is a partial shift of electrons between atoms linked
+by a covalent bond
+￼
+--- page 9
+Oxidation
+• When a molecule in a cell picks up an electron (e–), it
+often picks up a proton (H+) at the same time (protons
+being freely available in water). The net effect in this
+case is to add a hydrogen atom to the molecule
+A + e– + H+
+–> AH
+• Hydrogenation = reduction
+• Dehydrogenation = oxidation
+--- page 10
+￼
+Oxidation and reduction
+of organic molecules
+Reduction: number of C–H
+bonds increases
+Oxidation: number of C–H
+bonds decreases
+--- page 11
+Activated carrier molecules
+• Temporary storage of energy released by oxidation of
+food molecules
+• Contain energy rich covalent bonds
+• Rapid diffusion throughout the cell from sites of energy
+generation to sites of biosynthesis
+• They store energy in an easily exchangeable form, either
+as a readily transferable chemical group or as electrons
+held at a high energy level
+• A source of both energy and chemical groups in
+biosynthetic reactions
+• ATP, NADH, NADPH
+--- page 12
+￼
+• The formation of an activated carrier molecule is
+coupled to an energetically favorable reaction
+--- page 13
+ATP
+• Synthesis from ADP energetically unfavourable
+• Hydrolysis to ADP energetically favourable
+￼
+--- page 14
+ATP
+• The energetically favorable reaction of ATP hydrolysis is
+coupled to many otherwise unfavorable reactions
+through which other molecules are synthesized
+￼
+Many of these coupled reactions
+involve the transfer of the
+terminal phosphate in
+ATP to another molecule
+--- page 15
+ATP
+• The energy stored in ATP is often used to join two
+molecules (e. g. in condensation reaction)
+A – H + B – OH –> A – B + H2O
+• Energy from ATP is first used to produce a high energy
+intermediate compound
+B – OH + ATP –> B – O – PO3 + ADP
+• Intermediate reacts with the second molecule to give the
+final product
+A – H + B – O – PO3 –> A – B + Pi
+• Net result
+A – H + B – OH + ATP –> A – B + ADP + Pi + H2O
+--- page 16
+￼
+￼
+￼
+Synthesis of amino acid glutamine
+--- page 17
+￼
+Electron carriers
+• Participate on redox reactions
+• Carry “high energy” electrons and hydrogen atoms
+• NAD+ and NADP+
+• Reduction to NADH and NADPH, by accepting 2 e– and
+H+ (hydride ion H– )
+--- page 18
+￼
+￼
+Differences between NAD+ and NADP+
+--- page 19
+Differences between NAD+ and NADP+
+• The extra phosphate group on NADPH has no effect on
+the electron-transfer properties of NADPH compared
+with NADH
+• NADH and NADPH have different shape therefore they
+are able to bind different enzymes and they act as
+electron carrier between two different sets of molecules
+• NADPH involved in anabolism
+• NADH involved in catabolism
+￼
+￼
+--- page 20
+Glycolysis
+• Central ATP producing pathway
+• Anaerobic conditions
+• Common for all organisms, regardless of their
+requirements of O2
+• Occurs in the cytosol of most cells
+• Oxidation is achieved using NAD+
+• A molecule of glucose (6C) is converted into two
+molecules of pyruvate (3C)
+--- page 21
+￼
+Glycolysis costs two
+molecules ATP in the early
+steps, but yields four
+molecules of ATP in the final
+steps
+Final balance:
+2 ATP and 2 NADH are
+produced per 1 molecule of
+glucose
+--- page 22
+￼
+--- page 23
+￼
+--- page 24
+For most animal and plant cells, glycolysis is only a prelude
+to the final stage of the breakdown of food molecules
+￼
+￼
+Absence of O2
+Fermentation
+Presence of O2
+Respiration
+--- page 25
+Fermentation
+• Pyruvate and NADH stays in cytosol
+• Pyruvate converted and excreted from the cells (ethanol,
+CO2, lactate)
+• Glycolysis is the principal source of ATP
+• NADH loses its electron –> conversion to NAD+
+• NAD+ available for further cycle of glycolysis
+• Anaerobic organisms
+• yeast, bacteria, …
+• Some cell types of otherwise aerobic organisms are use
+fermentation in case of oxygen shortage
+• Skeletal muscle
+--- page 26
+￼
+--- page 27
+￼
+--- page 28
+Respiration
+• Requires O2
+• Pyruvate is transported to the mitochondrion where it
+is converted to CO2 and Acetyl CoA
+• These acetyl group of Acetyl CoA is completely
+oxidized by O2 to CO2 and H2O
+• Transmembrane electron transport chain is involved
+and the H+ gradient is used to synthetize ATP
+• Oxidation of other food molecules (proteins, fat)
+--- page 29
+Mitochondrion
+￼
+--- page 30
+Basic steps of respiration
+1.) Glycolysis
+2.) Citric acid cycle
+3.) Electron transport chain
+4.) Oxidative phosphorylation
+￼
+--- page 31
+￼
+The boundary membrane
+region:
+• machinery for protein
+• import
+• new membrane insertion
+• assembly of the
+respiratory-chain
+complexes
+The membranes of the
+cristae:
+• ATP synthase enzyme
+• respiratory chain
+--- page 32
+Citric acid cycle
+• Mitochondrial matrix
+• Major end products are CO2 and high-energy electrons in the
+form of NADH and FADH2
+• These high-energy electrons are passed to a membrane-bound
+electron-transport chain
+• The citric acid cycle require O2 because there is no other
+efficient way for the NADH to regenerate the NAD+ that is
+needed
+• The energy stored in the readily transferred electrons will be
+utilized subsequently for ATP production through the process of
+oxidative phosphorylation, the only step in the oxidative
+catabolism that requires gaseous oxygen (O2) from the
+atmosphere
+--- page 33
+￼
+• Acetyl group is
+transferred from
+acetyl CoA to
+Oxaloacetate (4C)
+to form citric acid
+(6C).
+• Citric acid is then
+gradually oxidized,
+allowing the
+energy of this
+oxidation to be
+harnessed to
+produce energy-
+rich activated
+carrier molecules.
+• At the end the
+oxaloacetate is
+regenerated
+--- page 34
+Electron transport chain and oxidative
+phosphorylation
+• Most chemical energy is released
+• NADH and FADH2 transfer electrons to the electron-transport
+chain, which is embedded in the inner membrane of the
+mitochondrion
+• As the electrons pass along this chain of electron acceptor and
+donor molecules, they fall to successively lower energy states.
+The energy that the electrons release in this process pumps H+
+ions (protons) across the membrane—from the mitochondrial
+matrix to the intermembrane space—generating a gradient of H+
+ions
+• This gradient serves as a major source of energy for cells, fueling
+the generation of ATP
+--- page 35
+￼
+The generation of an H+ gradient across a
+membrane by electron-transport reactions.
+• An electron held in a high-energy is
+passed sequentially by carriers A, B, and
+C to a lower energy state
+• Carrier B is arranged in the membrane in
+such a way that it takes up H+ from one
+side and releases it to the other as the
+electron passes. The result is an H+
+gradient.
+--- page 36
+￼
+Mitochondrial electron transport chain
+1. The NADH dehydrogenase complex (Complex I)
+• It accepts electrons from NADH and passes them through a flavin
+mononucleotide and eight iron–sulfur clusters to the lipid-soluble
+electron carrier ubiquinone
+• The reduced ubiquinol then transfers its electrons to cytochrome
+c reductase
+--- page 37
+￼
+Mitochondrial electron transport chain
+2. The cytochrome c reductase (cytochrome b-c1 complex)
+• Dimer, each monomer contains three cytochrome hemes and an
+iron–sulfur cluster
+• accepts electrons from ubiquinol and passes them on to the
+small, soluble protein cytochrome c, which is located in the crista
+space and carries electrons one at a time to cytochrome c
+oxidase
+--- page 38
+￼
+Mitochondrial electron transport chain
+3. The cytochrome c oxidase complex
+• contains two cytochrome hemes and three copper atoms
+• accepts electrons one at a time from cytochrome c and passes
+them to molecular oxygen
+• In total, four electrons and four protons are needed to convert
+one molecule of oxygen to water
+--- page 39
+￼
+Electron transport chain and oxidative
+phosphorylation
+• At the end of this series of electron transfers, the electrons are
+passed to molecules of oxygen gas (O2) that have diffused into the
+mitochondrion, which simultaneously combine with protons (H+)
+from the surrounding solution to produce H2O
+--- page 40
+Electron transport chain and oxidative
+phosphorylation
+• At the end of this series of electron transfers, the electrons are
+passed to molecules of oxygen gas (O2) that have diffused into the
+mitochondrion, which simultaneously combine with protons (H+)
+from the surrounding solution to produce H2O
+• The electrons have now reached a low energy level, and all the
+available energy has been extracted from the oxidized food
+molecule
+• In total, the complete oxidation of a molecule of glucose to H2O
+and CO2 is used by the cell to produce about 30 molecules of ATP.
+• In contrast, only 2 molecules of ATP are produced per molecule of
+glucose by glycolysis alone.
+--- page 41
+￼
+Energy could be obtained
+from other food molecules
+using the same pathways as
+for sugar molecules

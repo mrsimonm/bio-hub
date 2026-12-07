@@ -1,0 +1,2430 @@
+
+--- page 1
+Introduction to Virology
+RNDr. Jiří Černý, Ph.D.
+room 332, e-mail: jiricerny@ftz.czu.cz
+Centre for Infectious Animal Diseases
+Faculty of Tropical AgriSciences
+Czech University of Life Sciences Prague
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+--- page 2
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 3
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 4
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Nucleic Acids
+￼
+--- page 5
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Nucleic Acids
+￼
+--- page 6
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Nucleic Acids
+￼
+--- page 7
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Nucleic Acids
+￼
+--- page 8
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Central dogma
+DNA RNA protein
+￼
+￼
+￼
+DNA
+replication
+transcription translation
+￼
+reverse
+transcription
+￼
+RNA
+replication
+--- page 9
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Proteins
+￼
+--- page 10
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Proteins
+￼
+--- page 11
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Cellular Biology Review
+￼
+￼
+--- page 12
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 13
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+What are Viruses???
+“A virus is a piece of bad news wrapped up in protein.“
+sir Peter Brian Medawar (1960 Nobel Prize in Physiology or Medicine)
+￼
+￼
+--- page 14
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+What are Viruses???
+Viruses are noncellular, obligatory intracellular parasites
+￼
+￼
+--- page 15
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Are Viruses Alive??? - Virocell
+￼
+￼
+--- page 16
+￼
+￼
+120nm (10-7m)
+coronavirus
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Small
+--- page 17
+￼
+120nm (10-7m)
+￼
+￼
+3µm (3.10-6m)
+coronavirus
+E. coli
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Small
+--- page 18
+￼
+3µm (3.10-6m)
+￼
+120nm (10-7m)
+￼
+￼
+30µm (3.10-5m)
+coronavirus E. coli
+eukaryotic cell
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Small
+--- page 19
+￼
+￼
+3µm (3.10-6m)
+￼
+120nm (10-7m)
+￼
+30µm (3.10-5m)
+￼
+100µm (0.1mm, 10-4m)
+coronavirus E. coli
+eukaryotic cell human hair
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Small
+--- page 20
+￼
+￼
+1µm (10-6m)
+pandoravirus
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+(Some) Viruses Are (Not So) Small
+--- page 21
+￼
+1µm (10-6m)
+￼
+3µm (3.10-6m)
+￼
+120nm (10-7m)
+￼
+￼
+30µm (3.10-5m)
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+(Some) Viruses Are (Not So) Small
+coronavirus
+E. coli
+eukaryotic cell
+pandoravirus
+--- page 22
+circovirus
+picornavirus
+retrovirus
+koronavirus
+~1 700nt
+~7 500nt
+~10 000nt
+~30 000nt
+herpesvirus ~150 000nt
+Mrs. Robinson
+(Simon and Garfunkel)
+The Raven
+(E.A.Poe)
+The Book of Genesis
+(in Hebrew)
+The Bible
+~1 400 letters
+~6 500 letters
+~10 000 letters
+~3 500 000
+letters
+The Song of Ice and Fire
+(G.R.R.Martin)
+~8 000 000
+letters
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Simple
+--- page 23
+>MK770354.1 Porcine circovirus 1 isolate NIAB, complete genome
+CTTTTTTGTTATCACATCGTAATGGTTTTTATTTTTATTTATTTTGAGGGTCTTTTAGGATAAATTCTCTGAATTGTACATAAATAGTCAGCCTTACCA
+CATAATTTTGGGCTGTGGCTGCATTTTGGAGCGCATAGCCGAGGCCTGTGTGCTCGACATTGGTGTGGGTATTTAAATGGAGCCACAGCTGGTTTCTTT
+TATTATTTGGGTGGAACCAATCAATTGTTTGGTCCAGCTCAGGTTTGGGGGTGAAGTACCTGGAGTGGTAGGTAAAGGGCTGCCTTATGGTGTGGCGGG
+AGGAGTAGTTAATATAGGGGTCATAGGCCAAGTTGGTGGAGGGGGTTACAAAGTTGGCATCCAAGATAACAACAGTGGACCCAACACCTCTTTGATTAG
+AGGTGATGGGGTCTCTGGGGTAAAATTCATATTTAACCTTTCTAATACGGTAGTATTGGAAAGGTAGGGGTAGGGGGTTGGTGCCGCCTGAGGGGGGGA
+GGAACTGGCCGATGTTGAATTTGAGGTAGTTAACATTCCAAGATGGCTGCGAGTATCCTCCTTTTATGGTGAGTACAAATTCTCTAGAAAGGCGGGAAT
+TGAAGATACCCGTCTTTCGGCGCCATCTGTAACGGTTTCTGAAGGCGGGGTGTGCCAAATATGGTCTTCTCCGGAGGATGTTTCCAAGATGGCTGCGGG
+GGCGGGTCCTTCTTCTGCGGTAACGCCTCCTTGGCCACGTCATCCTATAAAAGTGAAAGAAGTGCGCTGCTGTAGTATTACCAGCGCACTTCGGCAGCG
+GCAGCACCTCGGCAGCGTCAGTGAAAATGCCAAGCAAGAAAAGCGGCCCGCAACCCCATAAGAGGTGGGTGTTCACCCTTAATAATCCTTCCGAGGAGG
+AGAAAAACAAAATACGGGAGCTTCCAATCTCCCTTTTTGATTATTTTGTTTGCGGAGAGGAAGGTTTGGAAGAGGGTAGAACTCCTCACCTCCAGGGGT
+TTGCGAATTTTGCTAAGAAGCAGACTTTTAACAAGGTGAAGTGGTATTTTGGTGCCCGCTGCCACATCGAGAAAGCGAAAGGAACCGACCAGCAGAATA
+AAGAATACTGCAGTAAAGAAGGCCACATACTTATCGAGTGTGGAGCTCCGCGGAACCAGGGGAAGCGCAGCGACCTGTCTACTGCTGTGAGTACCCTTT
+TGGAGACGGGGTCTTTGGTGACTGTAGCCGAGCAGTTCCCTGTAACGTATGTGAGAAATTTCCGCGGGCTGGCTGAACTTTTGAAAGTGAGCGGGAAGA
+TGCAGCAGCGTGATTGGAAGACAGCTGTACACGTCATAGTGGGCCCGCCCGGTTGTGGGAAGAGCCAGTGGGCCCGTAATTTTGCTGAGCCTAGCGACA
+CCTACTGGAAGCCTAGTAGAAATAAGTGGTGGGATGGATATCATGGAGAAGAAGTTGTTGTTTTGGATGATTTTTATGGCTGGTTACCTTGGGATGATC
+TACTGAGACTGTGTGACCGGTATCCATTGACTGTAGAGACTAAAGGGGGTACTGTTCCTTTTTTGGCCCGCAGTATTTTGATTACCAGCAATCAGGCCC
+CCCAGGAATGGTACTCCTCAACTGCTGTCCCAGCTGTAGAAGCTCTCTATCGGAGGATTACTACTTTGCAATTTTGGAAGACTGCTGGAGAACAATCCA
+CGGAGGTACCCGAAGGCCGATTTGAAGCAGTGGACCCACCCTGTGCCCTTTTCCCATATAAAATAAA TTACTGAGT
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Simple
+--- page 24
+Mrs. Robinson (Simon and Garfunkel)
+De, de de-de de-de, de-de de-de, de de-de
+Do, do do-do do-do, do-do do
+De-de de-de de de de-de de de de-de de
+And here's to you, Mrs. Robinson
+Jesus loves you more than you will know
+Whoa, whoa, whoa
+God bless you, please, Mrs. Robinson
+Heaven holds a place for those who pray
+Hey hey hey, hey hey hey
+We'd like to know a little bit about you for our files
+We'd like to help you learn to help yourself
+Look around you, all you see are sympathetic eyes
+Stroll around the grounds until you feel at home
+And here's to you, Mrs. Robinson
+Jesus loves you more than you will know
+Whoa, whoa, whoa
+God bless you, please, Mrs. Robinson
+Heaven holds a place for those who pray
+Hey hey hey, hey hey hey
+Hide it in a hiding place where no one ever goes
+Put it in your pantry with your cupcakes
+It's a little secret, just the Robinsons' affair
+Most of all, you've got to hide it from the kids
+Coo coo ca choo, Mrs. Robinson
+Jesus loves you more than you will know
+Whoa, whoa, whoa
+God bless you, please, Mrs. Robinson
+Heaven holds a place for those who pray
+Hey hey hey, hey hey hey
+Sitting on a sofa on a Sunday afternoon
+Going to the candidates' debate
+Laugh about it, shout about it when you've got to choose
+Every way you look at it, you lose
+Where have you gone, Joe DiMaggio?
+A nation turns its lonely eyes to you
+Woo, woo, woo
+What's that you say, Mrs. Robinson?
+Joltin' Joe has left and gone away
+Hey hey hey, hey hey hey
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Simple
+￼
+--- page 25
+circovirus
+picornavirus
+retrovirus
+coronavirus
+~1 700nt
+~7 500nt
+~10 000nt
+~30 000nt
+herpesvirus ~150 000bp
+Homo sapiens
+(haploid genome)
+Escherichia coli
+Polychaos dubium
+Carsonella rudii
+~3 200 000 000bp
+~4 600 000bp
+~670 000 000 000bp
+~160 000bp
+pandoravirus ~2 500 000bp
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Simple
+--- page 26
+circovirus
+picornavirus
+retrovirus
+coronavirus
+2 genes
+~12 genes
+~14 genes
+~25 genes
+herpesvirus ~150 genes
+Homo sapiens
+Escherichia coli
+~20 000 genes
+~5 000 genes
+pandoravirus ~2 500 genes
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Simple
+--- page 27
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 28
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Poliovirus infected priest at Antient Egypt stele (1500BC)
+￼
+--- page 29
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Variolation in antient China
+￼
+--- page 30
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Edvard Jenner - vaccination
+￼
+￼
+May 14, 1796, Jenner vaccinated James Phipps
+￼
+--- page 31
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Louis Pasteur – artificial vaccines
+￼
+￼
+July 6, 1885, Pasteur vaccinated Joseph Meister
+--- page 32
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus Discovery
+￼
+Tobacco mosaic virus (TMV)
+1876 – Mayer – TM is infectious caused
+either by a small bacteria or toxin
+1892 – Ivanovsky– the agent causing TM
+pass the bacterial filters
+1898 – Beijerinck– TM is caused by
+a contagium vivum fluidum (lat.
+loluble living germ) = virus (lat.
+poison)
+1898 – Loeffler – FMD is also caused by
+virus but it is a filtrabe agent
+￼
+￼
+￼
+￼
+Dmitri
+Ivanovsky
+Adolf
+Mayer
+Martinus
+Beijerinck
+￼
+Friedrich
+Loeffler
+--- page 33
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus discovery
+￼
+￼
+￼
+￼
+Jára Cimrman
+￼
+• resolution of light microscopes in ~200nm (λ/2)
+• viruses are too small to be seen in light microscopes
+• „Jára Cimrman used a set of several microscopes each
+magnifying the image of the previous one to observe
+viruses (may be, he just observed contaminants of the
+head of the first microscope)” ;-)
+• 1931 – viruses first observed in electron microscope
+--- page 34
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 35
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Cellular Life Is Very Diverse
+--- page 36
+￼
+￼
+30µm (3.10-5m)
+Eukaryotic cell
+￼
+￼
+3µm (3.10-6m)
+Prokaryotic cell
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Cellular life is not so diverse
+(on cellular and molecular scale)
+--- page 37
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Very Diverse
+--- page 38
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Are Very Diverse on Molecular Scale
+￼
+￼
+￼
+￼
+• RNA genome
+(ds, +ss, -ss,
+circular)
+• DNA genome
+(ds, ss)
+--- page 39
+￼
+￼
+￼
+￼
+￼
+￼
+99,999% 98% 92% 44% 26% 18%
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Life Diversity on Genetic Scale
+--- page 40
+￼
+LUCA (last universal common ancestor,
+~3 000 000 000 year ago)
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Life Diversity on Genetic Scale
+--- page 41
+￼
+HIV diversity in one patient (5%) is
+same as diversity among all
+primates
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Diversity among DENV
+isolates is about 30% (same
+as diversity among all
+vertebrates)
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+No genes universal for al viruses
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus Diversity on Genetic Scale
+--- page 42
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Viruses Structure
+“A virus is a piece of bad news wrapped up in protein
+sir Peter Brian Medawar (1960 Nobel Prize in Physiology or Medicine)
+￼
+￼
+--- page 43
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+HIV Structure
+• phospholipid envelope
+ envelope
+• envelope glycoproteins
+• matrix proteins
+• capsid proteins = capsomers → capsid
+• genomic RNA
+• capsid + gnomic NA = nucleocapsid
+• virus associated enzymes
+￼
+--- page 44
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus Structure
+￼
+--- page 45
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Icosahedral Structure
+￼
+--- page 46
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Icosahedral Structure
+￼
+--- page 47
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Icosahedral Structure
+￼
+--- page 48
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 49
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Unenveloped x Enveloped
+￼
+--- page 50
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+According to the Structure
+￼
+--- page 51
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+According to the Host
+ bacterial viruses = bacteriophages
+ plant viruses
+ animal viruses  mammal viruses
+ avian viruses
+ insect viruses
+ arboviruses
+ …
+￼
+￼
+--- page 52
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+According to the Type of the Nucleic Acid
+dsDNA
+￼
+￼
+￼
+￼
+ssDNA
+dsRNA
++ssRNA-ssRNA
+cRNA
+￼
+￼
+￼
+--- page 53
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Molecular Biology Review – Central dogma
+DNA RNA protein
+￼
+￼
+￼
+DNA
+replication
+transcription translation
+￼
+reverse
+transcription
+￼
+RNA
+replication
+--- page 54
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Baltimore Classification
+￼
+--- page 55
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Taxonomical Classification
+(unranked): Virus
+Realm: Riboviria
+Kingdom: Orthornavirae
+Phylum: Pisuviricota
+Class: Pisoniviricetes
+Order: Nidovirales
+Family: Coronaviridae
+Subfamily Coronavirinae
+Genus: Betacoronavirus
+Subgenus: Sarbecovirus
+Species: Severe acute respiratory syndrome–related coronavirus
+---
+Virus: Severe acute respiratory syndrome coronavirus 2
+Strain: Omicron (BA.1)
+Isolate: Karel ;-)
+--- page 56
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 57
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus Replication
+Steps in vivus replication
+• attachment
+• penetration
+• uncoating
+• replication
+• assembly
+• release
+￼
+--- page 58
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Attachment
+• interaction with the receptor on the host cell
+• coreceptors sometimes required
+￼
+--- page 59
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Penetration
+membrane fusion
+￼
+￼
+￼
+receptor-mediated endocytosis membrane penetration
+--- page 60
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Uncoating
+￼
+--- page 61
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Replication
+ biosynthesis of viral
+nucleic acids and
+proteins
+• RNA viruses usually in
+the cytoplasm
+• DNA viruses usually in
+the nucleus
+• many exceptions (e.g.,
+herpesviruses, DNA
+viruses replicating in the
+cytoplasm)
+￼
+￼
+--- page 62
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Assembly and Release
+ budding
+ exocytosis
+ cell lysis
+￼
+￼
+￼
+--- page 63
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 64
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Virus Pathogenesis
+￼
+--- page 65
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 66
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Various Ecological Cycles
+￼
+--- page 67
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Various Host and Vector Types
+￼
+--- page 68
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Beneficial Viruses?
+￼
+￼
+￼
+--- page 69
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Beneficial Viruses?
+￼
+￼
+--- page 70
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Lecture Outline
+• Molecular and Cellular Biology Review
+• Introduction of Viruses
+• History of Virology
+• Virus Structure
+• Virus Classification
+• Viral Replication in Infected Cells
+• Pathogenesis
+• Ecology
+￼
+￼
+--- page 71
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+More information
+ViralZone (free online encyclopedia):
+https://viralzone.expasy.org/
+Virology Lectures (Vincent Racaniello, YouTube video virology lectures):
+https://www.youtube.com/playlist?list=PLGhmZX2NKiNm0vqVhoYB_xZP6E6tGT6rU
+This Week in Virology (Vincent Racaniello, podcast about actual topics in virology):
+https://www.microbe.tv/twiv/
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+--- page 72
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Bachelor Thesis in Virology (Infection Biology)?
+￼
+CENTRE FOR INFECTIOUS ANIMAL DISEASES
+e4 research group (Černý lab. - FTZ)
+- tick-borne pathogens
+- emerging viruses
+Dvořák lab. (FŽP)
+- Schistosoma spp.
+- helmints (C. elegans)
+Urban group (FŽP)
+- modeling of infectious disease outbreaks
+Modrý lab. (FAPPZ)
+- tick-borne pathogens
+- emerging parasites of wildlife
+Žurek lab. (FAPPZ)
+- microbiome
+--- page 73
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+THANK YOU FOR YOUR ATTENTION!!!
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+QUESTIONS???
+jiricerny@ftz.czu.cz

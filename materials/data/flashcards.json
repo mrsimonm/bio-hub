@@ -1,0 +1,3173 @@
+[
+  {
+    "id": "L01-F01",
+    "lecture": "L01",
+    "q": "What is a karyotype?",
+    "a": "The number and appearance of chromosomes in the nucleus of a eukaryotic cell.",
+    "src": "p.5"
+  },
+  {
+    "id": "L01-F02",
+    "lecture": "L01",
+    "q": "What is karyology?",
+    "a": "The branch of cytology dealing with the structure of cell nuclei, especially chromosomes.",
+    "src": "p.5"
+  },
+  {
+    "id": "L01-F03",
+    "lecture": "L01",
+    "q": "Euchromatin vs heterochromatin?",
+    "a": "Euchromatin is transcriptionally active DNA; heterochromatin is very dense and transcriptionally inactive.",
+    "src": "p.7"
+  },
+  {
+    "id": "L01-F04",
+    "lecture": "L01",
+    "q": "With which proteins is DNA packed into chromatin?",
+    "a": "Histones.",
+    "src": "p.7"
+  },
+  {
+    "id": "L01-F05",
+    "lecture": "L01",
+    "q": "Who first observed chromosomes, and when?",
+    "a": "Carl Wilhelm von Nägeli, in plant cells, 1842.",
+    "src": "p.6"
+  },
+  {
+    "id": "L01-F06",
+    "lecture": "L01",
+    "q": "Who discovered mitosis?",
+    "a": "Walther Flemming (1882, salamander cells).",
+    "src": "p.6"
+  },
+  {
+    "id": "L01-F07",
+    "lecture": "L01",
+    "q": "What does 2n mean, and what does n mean?",
+    "a": "2n = chromosome number in somatic cells; n = number in gametes.",
+    "src": "p.8"
+  },
+  {
+    "id": "L01-F08",
+    "lecture": "L01",
+    "q": "What is the monoploid number (x)?",
+    "a": "The number of chromosomes in the ancestral (non-homologous) basic set; may differ from n.",
+    "src": "p.9"
+  },
+  {
+    "id": "L01-F09",
+    "lecture": "L01",
+    "q": "Which plant has the lowest chromosome number?",
+    "a": "Haplopappus gracilis, 2n = 4.",
+    "src": "p.10"
+  },
+  {
+    "id": "L01-F10",
+    "lecture": "L01",
+    "q": "Which organism has more than 1200 chromosomes?",
+    "a": "The fern Ophioglossum reticulatum.",
+    "src": "p.10"
+  },
+  {
+    "id": "L01-F11",
+    "lecture": "L01",
+    "q": "Name the 4 chromosome shapes by centromere position.",
+    "a": "Telocentric, acrocentric, submetacentric, metacentric.",
+    "src": "p.12"
+  },
+  {
+    "id": "L01-F12",
+    "lecture": "L01",
+    "q": "Single-chromosome vs two-chromosome mutations?",
+    "a": "Single: deletion, duplication, inversion. Two-chromosome: insertion, translocation.",
+    "src": "p.13"
+  },
+  {
+    "id": "L01-F13",
+    "lecture": "L01",
+    "q": "What is the C-value?",
+    "a": "The amount of DNA in a haploid nucleus (gamete), i.e. half the diploid somatic amount.",
+    "src": "p.14"
+  },
+  {
+    "id": "L01-F14",
+    "lecture": "L01",
+    "q": "1 pg of DNA equals how many base pairs?",
+    "a": "978 Mbp.",
+    "src": "p.14"
+  },
+  {
+    "id": "L01-F15",
+    "lecture": "L01",
+    "q": "Smallest and largest plant genomes?",
+    "a": "Genlisea aurea 0.065 pg/1C; Paris japonica 152.23 pg/1C.",
+    "src": "p.14"
+  },
+  {
+    "id": "L01-F16",
+    "lecture": "L01",
+    "q": "What is the C-value paradox?",
+    "a": "Genome size does not correlate with organismal complexity (e.g. some protists have larger genomes than humans).",
+    "src": "p.16"
+  },
+  {
+    "id": "L01-F17",
+    "lecture": "L01",
+    "q": "Do prokaryotes have introns?",
+    "a": "No.",
+    "src": "p.17"
+  },
+  {
+    "id": "L01-F18",
+    "lecture": "L01",
+    "q": "What is an intron?",
+    "a": "A nucleotide sequence within a gene removed by RNA splicing during RNA maturation.",
+    "src": "p.17"
+  },
+  {
+    "id": "L01-F19",
+    "lecture": "L01",
+    "q": "Define polyploidy.",
+    "a": "Having more than two paired (homologous) sets of chromosomes.",
+    "src": "p.18"
+  },
+  {
+    "id": "L01-F20",
+    "lecture": "L01",
+    "q": "Define aneuploidy.",
+    "a": "Presence of an abnormal number of chromosomes in a cell.",
+    "src": "p.19"
+  },
+  {
+    "id": "L01-F21",
+    "lecture": "L01",
+    "q": "Monosomy, nullisomy, trisomy, tetrasomy formulas?",
+    "a": "2n−1, 2n−2, 2n+1, 2n+2.",
+    "src": "p.19"
+  },
+  {
+    "id": "L01-F22",
+    "lecture": "L01",
+    "q": "What genome change is always lethal in animals?",
+    "a": "Loss of more than 5 % or excess of more than 10 % of the genome.",
+    "src": "p.20"
+  },
+  {
+    "id": "L01-F23",
+    "lecture": "L01",
+    "q": "Effect of aneuploidy in plants?",
+    "a": "No significant consequences; mono-/nullisomics have lower vitality and fertility.",
+    "src": "p.20"
+  },
+  {
+    "id": "L01-F24",
+    "lecture": "L01",
+    "q": "Autopolyploidy example from the lecture?",
+    "a": "Dactylis polygama 2n=2x=14 → D. glomerata 2n=4x=28 (also Alnus glutinosa → A. rohlenae).",
+    "src": "p.24–25"
+  },
+  {
+    "id": "L01-F25",
+    "lecture": "L01",
+    "q": "Allopolyploidy example from the lecture?",
+    "a": "Galeopsis pubescens × G. speciosa (2n=16 each) → G. tetrahit 2n=4x=32.",
+    "src": "p.26"
+  },
+  {
+    "id": "L01-F26",
+    "lecture": "L01",
+    "q": "What share of major crop production comes from polyploids?",
+    "a": "83.7 %.",
+    "src": "p.27"
+  },
+  {
+    "id": "L01-F27",
+    "lecture": "L01",
+    "q": "Where is DNA located in the cell?",
+    "a": "Nucleus, mitochondria and chloroplasts.",
+    "src": "p.28"
+  },
+  {
+    "id": "L01-F28",
+    "lecture": "L01",
+    "q": "Who published the DNA double helix, where and when?",
+    "a": "Watson and Crick, Nature, 25 April 1953 (Cavendish Laboratory, Cambridge).",
+    "src": "p.29"
+  },
+  {
+    "id": "L01-F29",
+    "lecture": "L01",
+    "q": "Who received the 1962 Nobel Prize for DNA structure?",
+    "a": "Francis Crick, James Watson and Maurice Wilkins.",
+    "src": "p.29"
+  },
+  {
+    "id": "L01-F30",
+    "lecture": "L01",
+    "q": "Whose X-ray data guided Watson and Crick?",
+    "a": "Rosalind Franklin's (images taken by her student Raymond Gosling).",
+    "src": "p.29"
+  },
+  {
+    "id": "L01-F31",
+    "lecture": "L01",
+    "q": "Three parts of a nucleotide?",
+    "a": "Nitrogenous base, sugar (deoxyribose/ribose), phosphate group.",
+    "src": "p.32–34"
+  },
+  {
+    "id": "L01-F32",
+    "lecture": "L01",
+    "q": "Which bases are purines and which pyrimidines?",
+    "a": "Purines: A, G. Pyrimidines: C, T, U.",
+    "src": "p.32"
+  },
+  {
+    "id": "L01-F33",
+    "lecture": "L01",
+    "q": "Between which atoms is the phosphodiester bond?",
+    "a": "The 3′-OH of one sugar and the 5′-phosphate of the next.",
+    "src": "p.35"
+  },
+  {
+    "id": "L01-F34",
+    "lecture": "L01",
+    "q": "How many hydrogen bonds in A–T and in C–G?",
+    "a": "A–T 2; C–G 3.",
+    "src": "p.37"
+  },
+  {
+    "id": "L01-F35",
+    "lecture": "L01",
+    "q": "Which two forces stabilise the double helix?",
+    "a": "Hydrogen bonds between bases and base-stacking interactions.",
+    "src": "p.38"
+  },
+  {
+    "id": "L01-F36",
+    "lecture": "L01",
+    "q": "Three differences between RNA and DNA?",
+    "a": "RNA is mostly single-stranded and shorter, has ribose, and has uracil instead of thymine.",
+    "src": "p.39"
+  },
+  {
+    "id": "L01-F37",
+    "lecture": "L01",
+    "q": "Function of mRNA, tRNA, rRNA?",
+    "a": "mRNA carries protein sequence info to ribosomes; tRNA brings amino acids; rRNA + protein form the ribosome.",
+    "src": "p.40"
+  },
+  {
+    "id": "L01-F38",
+    "lecture": "L01",
+    "q": "What is reverse transcription?",
+    "a": "Synthesis of DNA from an RNA template (RNA → DNA).",
+    "src": "p.41"
+  },
+  {
+    "id": "L02-F01",
+    "lecture": "L02",
+    "q": "Which enzyme carries out DNA replication?",
+    "a": "DNA polymerase.",
+    "src": "p.3"
+  },
+  {
+    "id": "L02-F02",
+    "lecture": "L02",
+    "q": "To which end does DNA polymerase add nucleotides?",
+    "a": "The 3′ end of an existing strand.",
+    "src": "p.3"
+  },
+  {
+    "id": "L02-F03",
+    "lecture": "L02",
+    "q": "What is DNA polymerase's error rate?",
+    "a": "Less than 1 mistake per 10⁷ nucleotides (some polymerases also proofread).",
+    "src": "p.3"
+  },
+  {
+    "id": "L02-F04",
+    "lecture": "L02",
+    "q": "Three phases of DNA replication?",
+    "a": "Initiation, elongation, termination.",
+    "src": "p.4"
+  },
+  {
+    "id": "L02-F05",
+    "lecture": "L02",
+    "q": "Where does replication start?",
+    "a": "At origins of replication, recognised by initiator proteins (pre-replication complex).",
+    "src": "p.4"
+  },
+  {
+    "id": "L02-F06",
+    "lecture": "L02",
+    "q": "What does helicase do?",
+    "a": "Unwinds and separates the two DNA strands at the replication fork.",
+    "src": "p.6"
+  },
+  {
+    "id": "L02-F07",
+    "lecture": "L02",
+    "q": "What does topoisomerase do?",
+    "a": "Relaxes supercoiled DNA ahead of helicase.",
+    "src": "p.6"
+  },
+  {
+    "id": "L02-F08",
+    "lecture": "L02",
+    "q": "Role of SSB proteins?",
+    "a": "Bind single-stranded DNA and prevent re-annealing.",
+    "src": "p.6"
+  },
+  {
+    "id": "L02-F09",
+    "lecture": "L02",
+    "q": "Why is a primer needed?",
+    "a": "DNA polymerase cannot initiate a new strand; it only extends an existing 3′ end.",
+    "src": "p.7"
+  },
+  {
+    "id": "L02-F10",
+    "lecture": "L02",
+    "q": "Which enzyme makes the RNA primer?",
+    "a": "Primase (a specialised RNA polymerase).",
+    "src": "p.7"
+  },
+  {
+    "id": "L02-F11",
+    "lecture": "L02",
+    "q": "In which direction is DNA synthesised?",
+    "a": "Only 5′ → 3′.",
+    "src": "p.8"
+  },
+  {
+    "id": "L02-F12",
+    "lecture": "L02",
+    "q": "Leading vs lagging strand?",
+    "a": "Leading: continuous, toward the fork, one primer. Lagging: discontinuous, away from the fork, Okazaki fragments, many primers.",
+    "src": "p.8"
+  },
+  {
+    "id": "L02-F13",
+    "lecture": "L02",
+    "q": "What are Okazaki fragments?",
+    "a": "Short DNA pieces of the lagging strand, each starting with its own RNA primer.",
+    "src": "p.8"
+  },
+  {
+    "id": "L02-F14",
+    "lecture": "L02",
+    "q": "What are replication forks and bubbles?",
+    "a": "Forks are Y-shaped unwound regions; two forks moving in opposite directions from an origin form a bubble.",
+    "src": "p.5"
+  },
+  {
+    "id": "L02-F15",
+    "lecture": "L02",
+    "q": "What are telomeres?",
+    "a": "Repetitive DNA at chromosome ends that prevents gene loss caused by end shortening.",
+    "src": "p.9"
+  },
+  {
+    "id": "L02-F16",
+    "lecture": "L02",
+    "q": "What does telomerase do, and where?",
+    "a": "Extends telomere repeats, in the germ cell line.",
+    "src": "p.9"
+  },
+  {
+    "id": "L02-F17",
+    "lecture": "L02",
+    "q": "When was the Nobel Prize for telomeres and telomerase awarded?",
+    "a": "2009.",
+    "src": "p.9"
+  },
+  {
+    "id": "L02-F18",
+    "lecture": "L02",
+    "q": "Which enzyme performs transcription?",
+    "a": "RNA polymerase.",
+    "src": "p.10"
+  },
+  {
+    "id": "L02-F19",
+    "lecture": "L02",
+    "q": "Where does RNA polymerase bind to start transcription?",
+    "a": "The promoter, together with general transcription factors.",
+    "src": "p.13"
+  },
+  {
+    "id": "L02-F20",
+    "lecture": "L02",
+    "q": "Transcribe DNA CAT-TCG into mRNA.",
+    "a": "GUA-AGC.",
+    "src": "p.15"
+  },
+  {
+    "id": "L02-F21",
+    "lecture": "L02",
+    "q": "What is pre-mRNA?",
+    "a": "The primary transcript, containing exons and introns, before processing.",
+    "src": "p.19"
+  },
+  {
+    "id": "L02-F22",
+    "lecture": "L02",
+    "q": "Exons vs introns?",
+    "a": "Exons are coding sequences; introns are non-coding and removed.",
+    "src": "p.20"
+  },
+  {
+    "id": "L02-F23",
+    "lecture": "L02",
+    "q": "What is RNA splicing?",
+    "a": "Removal of introns from pre-mRNA and joining of exons into one continuous molecule.",
+    "src": "p.20"
+  },
+  {
+    "id": "L02-F24",
+    "lecture": "L02",
+    "q": "What is a codon?",
+    "a": "A triplet of mRNA bases encoding a particular amino acid.",
+    "src": "p.25"
+  },
+  {
+    "id": "L02-F25",
+    "lecture": "L02",
+    "q": "How many entries does the genetic code table have?",
+    "a": "64.",
+    "src": "p.24"
+  },
+  {
+    "id": "L02-F26",
+    "lecture": "L02",
+    "q": "Properties of the genetic code?",
+    "a": "Degenerate, non-overlapping (read 5′→3′), universal.",
+    "src": "p.25"
+  },
+  {
+    "id": "L02-F27",
+    "lecture": "L02",
+    "q": "Why does a degenerate code help?",
+    "a": "It softens the effect of mutations.",
+    "src": "p.25"
+  },
+  {
+    "id": "L02-F28",
+    "lecture": "L02",
+    "q": "Start codon?",
+    "a": "AUG (methionine).",
+    "src": "p.30"
+  },
+  {
+    "id": "L02-F29",
+    "lecture": "L02",
+    "q": "Stop codons?",
+    "a": "UAA, UAG, UGA.",
+    "src": "p.32"
+  },
+  {
+    "id": "L02-F30",
+    "lecture": "L02",
+    "q": "What does aminoacyl-tRNA synthetase do?",
+    "a": "Attaches amino acids to their tRNAs using ATP.",
+    "src": "p.29"
+  },
+  {
+    "id": "L02-F31",
+    "lecture": "L02",
+    "q": "Which ribosomal subunit binds the mRNA first?",
+    "a": "The small subunit, at the 5′ end.",
+    "src": "p.30"
+  },
+  {
+    "id": "L02-F32",
+    "lecture": "L02",
+    "q": "What bond links amino acids?",
+    "a": "The peptide bond.",
+    "src": "p.32"
+  },
+  {
+    "id": "L02-F33",
+    "lecture": "L02",
+    "q": "Most common post-translational modification?",
+    "a": "Phosphorylation.",
+    "src": "p.33"
+  },
+  {
+    "id": "L02-F34",
+    "lecture": "L02",
+    "q": "What does ubiquitination do?",
+    "a": "Tags a protein for degradation.",
+    "src": "p.34"
+  },
+  {
+    "id": "L03-F01",
+    "lecture": "L03",
+    "q": "Define a virus.",
+    "a": "A non-cellular, obligate intracellular parasite.",
+    "src": "p.14"
+  },
+  {
+    "id": "L03-F02",
+    "lecture": "L03",
+    "q": "Who said \"a virus is a piece of bad news wrapped up in protein\"?",
+    "a": "Sir Peter Medawar (Nobel Prize 1960).",
+    "src": "p.13"
+  },
+  {
+    "id": "L03-F03",
+    "lecture": "L03",
+    "q": "How big is a coronavirus?",
+    "a": "About 120 nm (10⁻⁷ m).",
+    "src": "p.16"
+  },
+  {
+    "id": "L03-F04",
+    "lecture": "L03",
+    "q": "Which giant virus is about 1 µm in size?",
+    "a": "Pandoravirus.",
+    "src": "p.20"
+  },
+  {
+    "id": "L03-F05",
+    "lecture": "L03",
+    "q": "Which virus has the smallest genome shown (2 genes, ~1,700 nt)?",
+    "a": "Circovirus.",
+    "src": "p.22, p.26"
+  },
+  {
+    "id": "L03-F06",
+    "lecture": "L03",
+    "q": "How many genes does the human genome have?",
+    "a": "About 20,000.",
+    "src": "p.26"
+  },
+  {
+    "id": "L03-F07",
+    "lecture": "L03",
+    "q": "Who performed the first vaccination, and when?",
+    "a": "Edward Jenner, 14 May 1796 (James Phipps).",
+    "src": "p.30"
+  },
+  {
+    "id": "L03-F08",
+    "lecture": "L03",
+    "q": "Who vaccinated Joseph Meister in 1885?",
+    "a": "Louis Pasteur (rabies, artificial vaccine).",
+    "src": "p.31"
+  },
+  {
+    "id": "L03-F09",
+    "lecture": "L03",
+    "q": "What did Ivanovsky show in 1892?",
+    "a": "The agent of tobacco mosaic disease passes through bacterial filters.",
+    "src": "p.32"
+  },
+  {
+    "id": "L03-F10",
+    "lecture": "L03",
+    "q": "Who named the \"virus\" (contagium vivum fluidum)?",
+    "a": "Martinus Beijerinck, 1898.",
+    "src": "p.32"
+  },
+  {
+    "id": "L03-F11",
+    "lecture": "L03",
+    "q": "Which animal disease did Loeffler show to be viral in 1898?",
+    "a": "Foot-and-mouth disease (FMD).",
+    "src": "p.32"
+  },
+  {
+    "id": "L03-F12",
+    "lecture": "L03",
+    "q": "Why can't viruses be seen in a light microscope?",
+    "a": "Resolution is ~200 nm (λ/2); most viruses are smaller.",
+    "src": "p.33"
+  },
+  {
+    "id": "L03-F13",
+    "lecture": "L03",
+    "q": "When were viruses first observed in the electron microscope?",
+    "a": "1931.",
+    "src": "p.33"
+  },
+  {
+    "id": "L03-F14",
+    "lecture": "L03",
+    "q": "Which genome types can viruses have?",
+    "a": "RNA (ds, +ss, −ss, circular) or DNA (ds, ss).",
+    "src": "p.38"
+  },
+  {
+    "id": "L03-F15",
+    "lecture": "L03",
+    "q": "Is there a gene shared by all viruses?",
+    "a": "No, no gene is universal for all viruses.",
+    "src": "p.41"
+  },
+  {
+    "id": "L03-F16",
+    "lecture": "L03",
+    "q": "What is LUCA?",
+    "a": "The last universal common ancestor of cellular life, ~3 billion years ago.",
+    "src": "p.40"
+  },
+  {
+    "id": "L03-F17",
+    "lecture": "L03",
+    "q": "What is a nucleocapsid?",
+    "a": "Capsid + genomic nucleic acid.",
+    "src": "p.43"
+  },
+  {
+    "id": "L03-F18",
+    "lecture": "L03",
+    "q": "What are capsomers?",
+    "a": "Capsid protein subunits that build the capsid.",
+    "src": "p.43"
+  },
+  {
+    "id": "L03-F19",
+    "lecture": "L03",
+    "q": "Name the parts of HIV.",
+    "a": "Phospholipid envelope, envelope glycoproteins, matrix proteins, capsid (capsomers), genomic RNA, virus-associated enzymes.",
+    "src": "p.43"
+  },
+  {
+    "id": "L03-F20",
+    "lecture": "L03",
+    "q": "Three structural shapes of viruses?",
+    "a": "Icosahedral, filamentous, head-tail.",
+    "src": "p.44"
+  },
+  {
+    "id": "L03-F21",
+    "lecture": "L03",
+    "q": "What are bacteriophages?",
+    "a": "Viruses infecting bacteria.",
+    "src": "p.51"
+  },
+  {
+    "id": "L03-F22",
+    "lecture": "L03",
+    "q": "What does the Baltimore classification classify by?",
+    "a": "Genome type and how the virus makes mRNA (7 classes).",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-F23",
+    "lecture": "L03",
+    "q": "Baltimore class of influenza and Ebola?",
+    "a": "Class V, −ssRNA.",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-F24",
+    "lecture": "L03",
+    "q": "Baltimore class of retroviruses (HIV)?",
+    "a": "Class VI, ssRNA with reverse transcription.",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-F25",
+    "lecture": "L03",
+    "q": "Baltimore class of hepatitis B virus?",
+    "a": "Class VII, dsDNA with reverse transcription.",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-F26",
+    "lecture": "L03",
+    "q": "Baltimore class of poliovirus?",
+    "a": "Class IV, +ssRNA.",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-F27",
+    "lecture": "L03",
+    "q": "Six steps of viral replication?",
+    "a": "Attachment, penetration, uncoating, replication, assembly, release.",
+    "src": "p.57"
+  },
+  {
+    "id": "L03-F28",
+    "lecture": "L03",
+    "q": "What happens in attachment?",
+    "a": "The virus binds a host-cell receptor, sometimes also co-receptors (HIV: CD4 + CCR5/CXCR4).",
+    "src": "p.58"
+  },
+  {
+    "id": "L03-F29",
+    "lecture": "L03",
+    "q": "Three ways of penetration?",
+    "a": "Membrane fusion, receptor-mediated endocytosis, membrane penetration.",
+    "src": "p.59"
+  },
+  {
+    "id": "L03-F30",
+    "lecture": "L03",
+    "q": "Where do RNA and DNA viruses usually replicate?",
+    "a": "RNA viruses in the cytoplasm, DNA viruses in the nucleus (with exceptions).",
+    "src": "p.61"
+  },
+  {
+    "id": "L03-F31",
+    "lecture": "L03",
+    "q": "Three modes of viral release?",
+    "a": "Budding, exocytosis, cell lysis.",
+    "src": "p.62"
+  },
+  {
+    "id": "L03-F32",
+    "lecture": "L03",
+    "q": "Reservoir hosts of Ebola virus?",
+    "a": "Bats (believed).",
+    "src": "p.66"
+  },
+  {
+    "id": "L03-F33",
+    "lecture": "L03",
+    "q": "Example of a beneficial virus from the lecture?",
+    "a": "A virus in a fungus in a plant gives the plant heat tolerance (three-way symbiosis); also phages.",
+    "src": "p.68–69"
+  },
+  {
+    "id": "L03-F34",
+    "lecture": "L03",
+    "q": "Genus and family of SARS-CoV-2?",
+    "a": "Betacoronavirus, Coronaviridae (order Nidovirales).",
+    "src": "p.55"
+  },
+  {
+    "id": "L04-F01",
+    "lecture": "L04",
+    "q": "Who first used the word \"cell\", and when?",
+    "a": "Robert Hooke, 1665, looking at cork.",
+    "src": "p.2"
+  },
+  {
+    "id": "L04-F02",
+    "lecture": "L04",
+    "q": "Who said cells arise only from other living cells?",
+    "a": "Rudolf Virchow (~1850).",
+    "src": "p.2"
+  },
+  {
+    "id": "L04-F03",
+    "lecture": "L04",
+    "q": "Who proposed in 1839 that cells are the basic unit of life?",
+    "a": "Matthias Schleiden and Theodor Schwann.",
+    "src": "p.2"
+  },
+  {
+    "id": "L04-F04",
+    "lecture": "L04",
+    "q": "Three principles of cell theory?",
+    "a": "All organisms are made of cells; cells are the basic units of life; all cells come from existing cells.",
+    "src": "p.3"
+  },
+  {
+    "id": "L04-F05",
+    "lecture": "L04",
+    "q": "When did the first cells appear?",
+    "a": "About 3.8 billion years ago (Earth formed 4.6 billion).",
+    "src": "p.4"
+  },
+  {
+    "id": "L04-F06",
+    "lecture": "L04",
+    "q": "Which two groups arose from LUCA?",
+    "a": "Bacteria and archaea.",
+    "src": "p.5"
+  },
+  {
+    "id": "L04-F07",
+    "lecture": "L04",
+    "q": "What does \"prokaryote\" mean?",
+    "a": "Pro- (before) + karyon (kernel): an organism without a nucleus.",
+    "src": "p.9"
+  },
+  {
+    "id": "L04-F08",
+    "lecture": "L04",
+    "q": "Size of prokaryotic cells?",
+    "a": "0.1–5 µm.",
+    "src": "p.11"
+  },
+  {
+    "id": "L04-F09",
+    "lecture": "L04",
+    "q": "How do prokaryotes divide?",
+    "a": "By binary fission.",
+    "src": "p.11"
+  },
+  {
+    "id": "L04-F10",
+    "lecture": "L04",
+    "q": "Three surface barriers of bacteria?",
+    "a": "Cell membrane (semipermeable), cell wall (peptidoglycan), capsule (polysaccharides).",
+    "src": "p.12"
+  },
+  {
+    "id": "L04-F11",
+    "lecture": "L04",
+    "q": "What is chemotaxis?",
+    "a": "Movement of bacteria along a chemical gradient (e.g. toward glucose) using flagella.",
+    "src": "p.12"
+  },
+  {
+    "id": "L04-F12",
+    "lecture": "L04",
+    "q": "What are plasmids, and why are they important?",
+    "a": "Extra-chromosomal circular DNA; their exchange spreads antibiotic resistance.",
+    "src": "p.13"
+  },
+  {
+    "id": "L04-F13",
+    "lecture": "L04",
+    "q": "Of what is the eukaryotic cell wall made?",
+    "a": "Cellulose (plants, algae) or chitin (fungi, insects, crustaceans); never murein.",
+    "src": "p.10, p.15"
+  },
+  {
+    "id": "L04-F14",
+    "lecture": "L04",
+    "q": "What is the nucleolus for?",
+    "a": "rRNA synthesis.",
+    "src": "p.17"
+  },
+  {
+    "id": "L04-F15",
+    "lecture": "L04",
+    "q": "What are lamins?",
+    "a": "Fibrous proteins of the inner nuclear membrane (structure, gene regulation); mutations cause laminopathies.",
+    "src": "p.17"
+  },
+  {
+    "id": "L04-F16",
+    "lecture": "L04",
+    "q": "Prokaryotic vs eukaryotic ribosomes?",
+    "a": "Prokaryotic 70S (30S + 50S); eukaryotic 80S (40S + 60S).",
+    "src": "p.20"
+  },
+  {
+    "id": "L04-F17",
+    "lecture": "L04",
+    "q": "Rough vs smooth ER functions?",
+    "a": "Rough: protein synthesis, folding, glycosylation. Smooth: lipids, hormones, calcium metabolism.",
+    "src": "p.22"
+  },
+  {
+    "id": "L04-F18",
+    "lecture": "L04",
+    "q": "Function of the Golgi apparatus?",
+    "a": "Completes modification of ER products and sends them in vesicles to their destination.",
+    "src": "p.23"
+  },
+  {
+    "id": "L04-F19",
+    "lecture": "L04",
+    "q": "What do lysosomes contain?",
+    "a": "Hydrolytic enzymes for intracellular digestion.",
+    "src": "p.24"
+  },
+  {
+    "id": "L04-F20",
+    "lecture": "L04",
+    "q": "What do peroxisomes do?",
+    "a": "Protect the cell from hydrogen peroxide using specific enzymes.",
+    "src": "p.24"
+  },
+  {
+    "id": "L04-F21",
+    "lecture": "L04",
+    "q": "Which processes take place in mitochondria?",
+    "a": "Citrate cycle, β-oxidation of fatty acids (and ATP production).",
+    "src": "p.25"
+  },
+  {
+    "id": "L04-F22",
+    "lecture": "L04",
+    "q": "How did mitochondria originate?",
+    "a": "An archaeal cell engulfed an aerobic bacterium (endosymbiosis).",
+    "src": "p.26"
+  },
+  {
+    "id": "L04-F23",
+    "lecture": "L04",
+    "q": "Why are mitochondria and plastids \"semi-autonomous\"?",
+    "a": "They have their own circular DNA and protein-synthesis apparatus.",
+    "src": "p.26, p.28"
+  },
+  {
+    "id": "L04-F24",
+    "lecture": "L04",
+    "q": "Three types of plastids?",
+    "a": "Leukoplasts (storage), chromoplasts (carotenes, xanthophylls), chloroplasts (chlorophyll).",
+    "src": "p.27"
+  },
+  {
+    "id": "L04-F25",
+    "lecture": "L04",
+    "q": "What are grana?",
+    "a": "Stacks of thylakoids in chloroplasts.",
+    "src": "p.27"
+  },
+  {
+    "id": "L04-F26",
+    "lecture": "L04",
+    "q": "Thickest cytoskeletal fibre and its protein?",
+    "a": "Microtubules, 25 nm, tubulin.",
+    "src": "p.30"
+  },
+  {
+    "id": "L04-F27",
+    "lecture": "L04",
+    "q": "Thinnest cytoskeletal fibre and its protein?",
+    "a": "Microfilaments, 5–9 nm, actin.",
+    "src": "p.31"
+  },
+  {
+    "id": "L04-F28",
+    "lecture": "L04",
+    "q": "Diameter and role of intermediate filaments?",
+    "a": "8–12 nm; strength, anchoring the nucleus and desmosomes, nuclear lamina.",
+    "src": "p.32"
+  },
+  {
+    "id": "L04-F29",
+    "lecture": "L04",
+    "q": "Which filaments form the mitotic spindle, cilia and flagella?",
+    "a": "Microtubules.",
+    "src": "p.30"
+  },
+  {
+    "id": "L04-F30",
+    "lecture": "L04",
+    "q": "Which organelles do plants have but animals lack?",
+    "a": "Cell wall, plastids, a large central vacuole, glyoxysomes.",
+    "src": "p.35"
+  },
+  {
+    "id": "L04-F31",
+    "lecture": "L04",
+    "q": "How thick is the lipid bilayer?",
+    "a": "About 5 nm.",
+    "src": "p.40"
+  },
+  {
+    "id": "L04-F32",
+    "lecture": "L04",
+    "q": "Three main membrane lipids?",
+    "a": "Phospholipids, glycolipids, cholesterol.",
+    "src": "p.42"
+  },
+  {
+    "id": "L04-F33",
+    "lecture": "L04",
+    "q": "Why is the membrane asymmetric?",
+    "a": "Different lipids on each side, e.g. glycolipids only on the non-cytosolic side.",
+    "src": "p.42"
+  },
+  {
+    "id": "L04-F34",
+    "lecture": "L04",
+    "q": "What share of animal proteins are membrane proteins?",
+    "a": "About 30 %.",
+    "src": "p.44"
+  },
+  {
+    "id": "L04-F35",
+    "lecture": "L04",
+    "q": "Transporters vs channels?",
+    "a": "Transporters bind, change shape and release; channels are continuous selective pores with weak binding.",
+    "src": "p.48"
+  },
+  {
+    "id": "L04-F36",
+    "lecture": "L04",
+    "q": "Three energy sources for active transport?",
+    "a": "A concentration/electrochemical gradient, ATP hydrolysis, light.",
+    "src": "p.51"
+  },
+  {
+    "id": "L04-F37",
+    "lecture": "L04",
+    "q": "What does the Na⁺/K⁺ pump do?",
+    "a": "Per ATP, pumps 3 Na⁺ out and 2 K⁺ in (P-type pump).",
+    "src": "p.54–55"
+  },
+  {
+    "id": "L04-F38",
+    "lecture": "L04",
+    "q": "Which pump makes most of the cell's ATP?",
+    "a": "F-type ATPase (in mitochondria).",
+    "src": "p.54"
+  },
+  {
+    "id": "L04-F39",
+    "lecture": "L04",
+    "q": "How does glucose enter intestinal cells?",
+    "a": "Na⁺–glucose symport, driven by the Na⁺ gradient kept by the Na⁺/K⁺ pump.",
+    "src": "p.52–53"
+  },
+  {
+    "id": "L05-F01",
+    "lecture": "L05",
+    "q": "State the endosymbiont hypothesis.",
+    "a": "Mitochondria and plastids come from an aerobic and a photosynthetic bacterium phagocytosed but not digested by an early eukaryote; part of their genes moved to the nucleus.",
+    "src": "p.4"
+  },
+  {
+    "id": "L05-F02",
+    "lecture": "L05",
+    "q": "Name evidence for the endosymbiont hypothesis.",
+    "a": "No de novo origin (only division), own ribosomes and DNA, two different membranes, prokaryote-like metabolism and division, modern endosymbioses (Paramecium–Chlorella, Hydra–Zoochlorella).",
+    "src": "p.5"
+  },
+  {
+    "id": "L05-F03",
+    "lecture": "L05",
+    "q": "How did the nuclear envelope evolve?",
+    "a": "Invagination of the plasma membrane to protect DNA, ending in a double membrane.",
+    "src": "p.3"
+  },
+  {
+    "id": "L05-F04",
+    "lecture": "L05",
+    "q": "Functions of the rough ER?",
+    "a": "Protein synthesis, protein sorting, N-glycosylation.",
+    "src": "p.6"
+  },
+  {
+    "id": "L05-F05",
+    "lecture": "L05",
+    "q": "Functions of the smooth ER?",
+    "a": "Synthesis of almost all lipids, detoxification, regulation of cytosolic Ca²⁺ (muscle contraction).",
+    "src": "p.7"
+  },
+  {
+    "id": "L05-F06",
+    "lecture": "L05",
+    "q": "What decides where a new protein goes?",
+    "a": "A sorting signal in its amino-acid sequence (usually at the start).",
+    "src": "p.8"
+  },
+  {
+    "id": "L05-F07",
+    "lecture": "L05",
+    "q": "Three types of protein transport?",
+    "a": "Gated (nuclear pores), transmembrane (translocators), vesicular.",
+    "src": "p.9"
+  },
+  {
+    "id": "L05-F08",
+    "lecture": "L05",
+    "q": "What are nucleoporins?",
+    "a": "The ~30 proteins forming nuclear pore complexes.",
+    "src": "p.11"
+  },
+  {
+    "id": "L05-F09",
+    "lecture": "L05",
+    "q": "What is imported into and exported from the nucleus?",
+    "a": "Imported: histones, polymerases, transcription regulators. Exported: almost all RNAs.",
+    "src": "p.10"
+  },
+  {
+    "id": "L05-F10",
+    "lecture": "L05",
+    "q": "How do proteins enter mitochondria?",
+    "a": "Unfolded, across both membranes at once, needing a signal sequence, driven by ATP and the membrane potential.",
+    "src": "p.13"
+  },
+  {
+    "id": "L05-F11",
+    "lecture": "L05",
+    "q": "What does SRP do?",
+    "a": "Recognises the ER signal sequence, binds the ribosome and chain, and docks them on the SRP receptor of the rough ER.",
+    "src": "p.14"
+  },
+  {
+    "id": "L05-F12",
+    "lecture": "L05",
+    "q": "What does signal peptidase do?",
+    "a": "Cuts off the signal sequence during translocation into the ER.",
+    "src": "p.15"
+  },
+  {
+    "id": "L05-F13",
+    "lecture": "L05",
+    "q": "Exocytosis vs endocytosis vs pinocytosis?",
+    "a": "Export via secretory vesicles / uptake of outside material in vesicles / uptake of liquids.",
+    "src": "p.19"
+  },
+  {
+    "id": "L05-F14",
+    "lecture": "L05",
+    "q": "Who won the 2013 Nobel Prize for vesicle traffic?",
+    "a": "Randy Schekman, James Rothman, Thomas Südhof.",
+    "src": "p.21"
+  },
+  {
+    "id": "L05-F15",
+    "lecture": "L05",
+    "q": "Three vesicular pathways?",
+    "a": "Secretory (outward), endocytic (inward), retrieval (returns components).",
+    "src": "p.22"
+  },
+  {
+    "id": "L05-F16",
+    "lecture": "L05",
+    "q": "COP II vs COP I?",
+    "a": "COP II: ER → Golgi. COP I: Golgi → ER (retrograde) and intra-Golgi.",
+    "src": "p.23"
+  },
+  {
+    "id": "L05-F17",
+    "lecture": "L05",
+    "q": "Golgi faces?",
+    "a": "Cis = entry (from ER), medial = modification, trans = exit/sorting.",
+    "src": "p.24"
+  },
+  {
+    "id": "L05-F18",
+    "lecture": "L05",
+    "q": "Which polysaccharides does the Golgi make?",
+    "a": "Pectins and hemicellulose (plant walls), glycosaminoglycans (animal ECM).",
+    "src": "p.24"
+  },
+  {
+    "id": "L05-F19",
+    "lecture": "L05",
+    "q": "Lysosome pH and how it is kept?",
+    "a": "pH 4.5–5, maintained by an H⁺ pump.",
+    "src": "p.28"
+  },
+  {
+    "id": "L05-F20",
+    "lecture": "L05",
+    "q": "How many enzyme types do lysosomes contain?",
+    "a": "About 40 hydrolytic enzymes.",
+    "src": "p.28"
+  },
+  {
+    "id": "L05-F21",
+    "lecture": "L05",
+    "q": "Four routes into lysosomes?",
+    "a": "Endocytosis, phagocytosis, pinocytosis, autophagy.",
+    "src": "p.30"
+  },
+  {
+    "id": "L05-F22",
+    "lecture": "L05",
+    "q": "Peroxisome membranes and DNA?",
+    "a": "Single membrane, no DNA.",
+    "src": "p.31"
+  },
+  {
+    "id": "L05-F23",
+    "lecture": "L05",
+    "q": "Key enzymes of peroxisomes?",
+    "a": "Catalase and urate oxidase.",
+    "src": "p.31"
+  },
+  {
+    "id": "L05-F24",
+    "lecture": "L05",
+    "q": "Peroxisome roles in plants?",
+    "a": "Photorespiration in leaves; converting lipids to sugars in germinating seeds.",
+    "src": "p.31"
+  },
+  {
+    "id": "L05-F25",
+    "lecture": "L05",
+    "q": "Why do cells need constant ATP?",
+    "a": "To maintain order against entropy (2nd law of thermodynamics).",
+    "src": "p.32"
+  },
+  {
+    "id": "L05-F26",
+    "lecture": "L05",
+    "q": "What is chemiosmotic coupling?",
+    "a": "ATP synthesis from ADP driven by an H⁺ gradient across a membrane.",
+    "src": "p.34"
+  },
+  {
+    "id": "L05-F27",
+    "lecture": "L05",
+    "q": "Two stages of chemiosmotic coupling?",
+    "a": "1) Electron transport pumps H⁺ (gradient). 2) H⁺ flows back through ATP synthase → ATP.",
+    "src": "p.34–35"
+  },
+  {
+    "id": "L05-F28",
+    "lecture": "L05",
+    "q": "Final electron acceptor in mitochondria?",
+    "a": "O₂, forming water.",
+    "src": "p.36"
+  },
+  {
+    "id": "L05-F29",
+    "lecture": "L05",
+    "q": "Where do chloroplast electrons come from, and where do they end?",
+    "a": "From water (PS II); they end reducing NADP⁺ to NADPH (after PS I).",
+    "src": "p.37"
+  },
+  {
+    "id": "L05-F30",
+    "lecture": "L05",
+    "q": "How much more efficient is ATP production with mitochondria?",
+    "a": "About 15×.",
+    "src": "p.38"
+  },
+  {
+    "id": "L05-F31",
+    "lecture": "L05",
+    "q": "What are cristae, and what do they contain?",
+    "a": "Folds of the inner mitochondrial membrane with the ETC and ATP synthase.",
+    "src": "p.41–42"
+  },
+  {
+    "id": "L05-F32",
+    "lecture": "L05",
+    "q": "What does the mitochondrial matrix contain?",
+    "a": "mtDNA (nucleoids), ribosomes, citric acid cycle enzymes.",
+    "src": "p.42–43"
+  },
+  {
+    "id": "L05-F33",
+    "lecture": "L05",
+    "q": "What is the proton-motive force?",
+    "a": "pH gradient + membrane potential across the inner membrane, pulling H⁺ back through ATP synthase.",
+    "src": "p.44"
+  },
+  {
+    "id": "L05-F34",
+    "lecture": "L05",
+    "q": "Matrix pH?",
+    "a": "About 8 (higher than the intermembrane space).",
+    "src": "p.44"
+  },
+  {
+    "id": "L05-F35",
+    "lecture": "L05",
+    "q": "Where are the ETC and ATP synthase in chloroplasts?",
+    "a": "In the thylakoid membrane (third membrane system).",
+    "src": "p.46"
+  },
+  {
+    "id": "L05-F36",
+    "lecture": "L05",
+    "q": "Two parts of photosynthesis?",
+    "a": "Light reactions (PS I + II → ATP + NADPH) and dark/carbon-fixation reactions (CO₂ → carbohydrates).",
+    "src": "p.47"
+  },
+  {
+    "id": "L05-F37",
+    "lecture": "L05",
+    "q": "Where is the H⁺ gradient formed in chloroplasts vs mitochondria?",
+    "a": "Inside the thylakoid (large ΔpH) vs in the crista/intermembrane space (small ΔpH).",
+    "src": "p.49"
+  },
+  {
+    "id": "L06-F01",
+    "lecture": "L06",
+    "q": "What is the basic function of the cell cycle?",
+    "a": "To duplicate the DNA and segregate the copies into two genetically identical daughter cells.",
+    "src": "s.3"
+  },
+  {
+    "id": "L06-F02",
+    "lecture": "L06",
+    "q": "Two major phases of the cell cycle?",
+    "a": "S phase (DNA synthesis) and M phase (mitosis + cytokinesis).",
+    "src": "s.3"
+  },
+  {
+    "id": "L06-F03",
+    "lecture": "L06",
+    "q": "Four phases of the eukaryotic cell cycle?",
+    "a": "G1, S, G2, M.",
+    "src": "s.5"
+  },
+  {
+    "id": "L06-F04",
+    "lecture": "L06",
+    "q": "What is G0?",
+    "a": "A resting state entered from G1 under unfavourable conditions (temporary or permanent).",
+    "src": "s.6"
+  },
+  {
+    "id": "L06-F05",
+    "lecture": "L06",
+    "q": "What happens in G1 if damage is severe?",
+    "a": "Senescence or apoptosis.",
+    "src": "s.6"
+  },
+  {
+    "id": "L06-F06",
+    "lecture": "L06",
+    "q": "Three major cell-cycle checkpoints?",
+    "a": "Start (late G1/S), G2/M, metaphase-to-anaphase.",
+    "src": "s.8"
+  },
+  {
+    "id": "L06-F07",
+    "lecture": "L06",
+    "q": "What is checked at G2/M?",
+    "a": "Completion of replication and integrity of DNA.",
+    "src": "s.9"
+  },
+  {
+    "id": "L06-F08",
+    "lecture": "L06",
+    "q": "What is checked at metaphase-to-anaphase?",
+    "a": "Correct kinetochore attachment and tension between sister chromatids.",
+    "src": "s.9"
+  },
+  {
+    "id": "L06-F09",
+    "lecture": "L06",
+    "q": "What are Cdks?",
+    "a": "Cyclin-dependent kinases: enzymes that phosphorylate target proteins and drive cell-cycle events.",
+    "src": "s.10"
+  },
+  {
+    "id": "L06-F10",
+    "lecture": "L06",
+    "q": "What controls Cdk activity?",
+    "a": "Cyclins, which are made and degraded each cycle.",
+    "src": "s.10, s.12"
+  },
+  {
+    "id": "L06-F11",
+    "lecture": "L06",
+    "q": "Four cyclin types?",
+    "a": "G1/S-cyclins, S-cyclins, M-cyclins, G1-cyclins.",
+    "src": "s.13–16"
+  },
+  {
+    "id": "L06-F12",
+    "lecture": "L06",
+    "q": "Role of M-cyclins?",
+    "a": "Activate Cdks for entry into mitosis at G2/M; levels fall mid-mitosis.",
+    "src": "s.15"
+  },
+  {
+    "id": "L06-F13",
+    "lecture": "L06",
+    "q": "What triggers the metaphase-to-anaphase transition?",
+    "a": "APC/C (anaphase-promoting complex/cyclosome), not a cyclin.",
+    "src": "s.17"
+  },
+  {
+    "id": "L06-F14",
+    "lecture": "L06",
+    "q": "How does APC/C trigger anaphase?",
+    "a": "APC/C–Cdc20 tags securin for degradation; freed separase cleaves cohesin; sisters separate.",
+    "src": "s.17"
+  },
+  {
+    "id": "L06-F15",
+    "lecture": "L06",
+    "q": "How is DNA replicated only once per cycle?",
+    "a": "Origin licensing: inactive helicase is loaded in G1, activated by S-Cdk in S, then removed so the origin can't fire again.",
+    "src": "s.18–19"
+  },
+  {
+    "id": "L06-F16",
+    "lecture": "L06",
+    "q": "What holds sister chromatids together?",
+    "a": "Cohesin, a ring of SMC proteins, from S phase until anaphase.",
+    "src": "s.20"
+  },
+  {
+    "id": "L06-F17",
+    "lecture": "L06",
+    "q": "Five stages of mitosis?",
+    "a": "Prophase, prometaphase, metaphase, anaphase, telophase.",
+    "src": "s.21"
+  },
+  {
+    "id": "L06-F18",
+    "lecture": "L06",
+    "q": "What happens in prophase?",
+    "a": "Chromosomes condense (condensin); the spindle assembles between the two centrosomes.",
+    "src": "s.22"
+  },
+  {
+    "id": "L06-F19",
+    "lecture": "L06",
+    "q": "What happens in prometaphase?",
+    "a": "Nuclear envelope breaks down; chromosomes attach to the spindle via kinetochores.",
+    "src": "s.23"
+  },
+  {
+    "id": "L06-F20",
+    "lecture": "L06",
+    "q": "What is a kinetochore?",
+    "a": "A protein structure on the centromere linking the chromosome to spindle microtubules.",
+    "src": "s.23"
+  },
+  {
+    "id": "L06-F21",
+    "lecture": "L06",
+    "q": "What happens in metaphase?",
+    "a": "Chromosomes align at the spindle equator, with sisters attached to opposite poles.",
+    "src": "s.24"
+  },
+  {
+    "id": "L06-F22",
+    "lecture": "L06",
+    "q": "Anaphase A vs anaphase B?",
+    "a": "A: kinetochore microtubules shorten. B: spindle poles move apart.",
+    "src": "s.26"
+  },
+  {
+    "id": "L06-F23",
+    "lecture": "L06",
+    "q": "What can spindle-checkpoint failure cause?",
+    "a": "Aneuploidy.",
+    "src": "s.27"
+  },
+  {
+    "id": "L06-F24",
+    "lecture": "L06",
+    "q": "What happens in telophase?",
+    "a": "Chromosomes decondense, nuclear envelopes re-form, the contractile ring starts dividing the cytoplasm.",
+    "src": "s.28"
+  },
+  {
+    "id": "L06-F25",
+    "lecture": "L06",
+    "q": "Cytokinesis in animal vs plant cells?",
+    "a": "Animals: contractile ring of actin + myosin II. Plants: cell plate from fused vesicles (pectins, then cellulose and hemicellulose).",
+    "src": "s.29"
+  },
+  {
+    "id": "L06-F26",
+    "lecture": "L06",
+    "q": "What separates in meiosis I and in meiosis II?",
+    "a": "I: homologous chromosomes. II: sister chromatids.",
+    "src": "s.30"
+  },
+  {
+    "id": "L06-F27",
+    "lecture": "L06",
+    "q": "How does meiotic recombination start?",
+    "a": "With programmed DNA double-strand breaks.",
+    "src": "s.30"
+  },
+  {
+    "id": "L06-F28",
+    "lecture": "L06",
+    "q": "Bivalent, tetrad, chiasma?",
+    "a": "Bivalent = paired homologs; tetrad = their 4 chromatids; chiasma = visible crossover connection.",
+    "src": "s.32"
+  },
+  {
+    "id": "L06-F29",
+    "lecture": "L06",
+    "q": "Five stages of prophase I in order?",
+    "a": "Leptotene, zygotene, pachytene, diplotene, diakinesis.",
+    "src": "s.33"
+  },
+  {
+    "id": "L06-F30",
+    "lecture": "L06",
+    "q": "In which stage is the synaptonemal complex complete?",
+    "a": "Pachytene (homologs synapsed along their whole length).",
+    "src": "s.36"
+  },
+  {
+    "id": "L06-F31",
+    "lecture": "L06",
+    "q": "In which stage do chiasmata become visible?",
+    "a": "Diplotene (the synaptonemal complex disassembles).",
+    "src": "s.37"
+  },
+  {
+    "id": "L06-F32",
+    "lecture": "L06",
+    "q": "Products of meiosis vs mitosis?",
+    "a": "Meiosis: 4 haploid cells. Mitosis: 2 diploid identical cells.",
+    "src": "p.29, p.37"
+  },
+  {
+    "id": "L07-F01",
+    "lecture": "L07",
+    "q": "Catabolism vs anabolism?",
+    "a": "Catabolism breaks complex molecules into simple ones and releases energy; anabolism uses energy to build molecules.",
+    "src": "s.2"
+  },
+  {
+    "id": "L07-F02",
+    "lecture": "L07",
+    "q": "How do cells extract energy from food?",
+    "a": "By gradual, stepwise, enzyme-catalysed oxidation.",
+    "src": "s.6"
+  },
+  {
+    "id": "L07-F03",
+    "lecture": "L07",
+    "q": "Define oxidation in terms of electrons.",
+    "a": "Removal of electrons (e.g. Fe²⁺ → Fe³⁺).",
+    "src": "s.7"
+  },
+  {
+    "id": "L07-F04",
+    "lecture": "L07",
+    "q": "Why does oxidation always occur with reduction?",
+    "a": "Electrons are conserved; those removed must be accepted by another molecule.",
+    "src": "s.7"
+  },
+  {
+    "id": "L07-F05",
+    "lecture": "L07",
+    "q": "Hydrogenation and dehydrogenation correspond to what?",
+    "a": "Hydrogenation = reduction; dehydrogenation = oxidation.",
+    "src": "s.9"
+  },
+  {
+    "id": "L07-F06",
+    "lecture": "L07",
+    "q": "How do C–H bonds change on oxidation?",
+    "a": "Their number decreases (it increases on reduction).",
+    "src": "s.10"
+  },
+  {
+    "id": "L07-F07",
+    "lecture": "L07",
+    "q": "Name the three main activated carriers.",
+    "a": "ATP, NADH, NADPH.",
+    "src": "s.11"
+  },
+  {
+    "id": "L07-F08",
+    "lecture": "L07",
+    "q": "Is ATP hydrolysis favourable?",
+    "a": "Yes; synthesis from ADP is unfavourable, hydrolysis favourable.",
+    "src": "s.13"
+  },
+  {
+    "id": "L07-F09",
+    "lecture": "L07",
+    "q": "How does ATP drive a condensation reaction?",
+    "a": "It phosphorylates one molecule into a high-energy intermediate, which then reacts with the second (net: A–B + ADP + Pi + H₂O).",
+    "src": "s.15"
+  },
+  {
+    "id": "L07-F10",
+    "lecture": "L07",
+    "q": "Which amino-acid synthesis illustrates ATP coupling?",
+    "a": "Glutamine from glutamic acid + ammonia.",
+    "src": "s.16"
+  },
+  {
+    "id": "L07-F11",
+    "lecture": "L07",
+    "q": "What do NAD⁺/NADP⁺ accept when reduced?",
+    "a": "2 electrons + 1 H⁺ (a hydride ion).",
+    "src": "s.17"
+  },
+  {
+    "id": "L07-F12",
+    "lecture": "L07",
+    "q": "Difference between NAD⁺ and NADP⁺?",
+    "a": "NADP⁺ has an extra phosphate; this changes its shape (different enzymes), not its electron transfer.",
+    "src": "s.18–19"
+  },
+  {
+    "id": "L07-F13",
+    "lecture": "L07",
+    "q": "Which carrier serves anabolism and which catabolism?",
+    "a": "NADPH → anabolism; NADH → catabolism.",
+    "src": "s.19"
+  },
+  {
+    "id": "L07-F14",
+    "lecture": "L07",
+    "q": "Where does glycolysis occur, and does it need O₂?",
+    "a": "In the cytosol; no, it is anaerobic.",
+    "src": "s.20"
+  },
+  {
+    "id": "L07-F15",
+    "lecture": "L07",
+    "q": "What does glycolysis convert, and to what?",
+    "a": "1 glucose (6C) into 2 pyruvate (3C).",
+    "src": "s.20"
+  },
+  {
+    "id": "L07-F16",
+    "lecture": "L07",
+    "q": "Net yield of glycolysis?",
+    "a": "2 ATP and 2 NADH per glucose (uses 2, makes 4 ATP).",
+    "src": "s.21"
+  },
+  {
+    "id": "L07-F17",
+    "lecture": "L07",
+    "q": "What decides fermentation vs respiration?",
+    "a": "Absence vs presence of O₂.",
+    "src": "s.25"
+  },
+  {
+    "id": "L07-F18",
+    "lecture": "L07",
+    "q": "Why do cells ferment?",
+    "a": "To regenerate NAD⁺ from NADH so glycolysis can continue.",
+    "src": "s.26"
+  },
+  {
+    "id": "L07-F19",
+    "lecture": "L07",
+    "q": "Products of fermentation?",
+    "a": "Lactate, or ethanol + CO₂.",
+    "src": "s.26, p.26–27"
+  },
+  {
+    "id": "L07-F20",
+    "lecture": "L07",
+    "q": "Which human cells ferment when short of O₂?",
+    "a": "Skeletal muscle.",
+    "src": "s.26"
+  },
+  {
+    "id": "L07-F21",
+    "lecture": "L07",
+    "q": "Four basic steps of respiration?",
+    "a": "Glycolysis, citric acid cycle, electron-transport chain, oxidative phosphorylation.",
+    "src": "s.31"
+  },
+  {
+    "id": "L07-F22",
+    "lecture": "L07",
+    "q": "What is pyruvate converted to in the mitochondrion?",
+    "a": "Acetyl-CoA + CO₂.",
+    "src": "s.29"
+  },
+  {
+    "id": "L07-F23",
+    "lecture": "L07",
+    "q": "Where does the citric acid cycle occur?",
+    "a": "In the mitochondrial matrix.",
+    "src": "s.33"
+  },
+  {
+    "id": "L07-F24",
+    "lecture": "L07",
+    "q": "First reaction of the citric acid cycle?",
+    "a": "Acetyl (2C) + oxaloacetate (4C) → citric acid (6C).",
+    "src": "s.34"
+  },
+  {
+    "id": "L07-F25",
+    "lecture": "L07",
+    "q": "Products per turn of the citric acid cycle?",
+    "a": "3 NADH, 1 FADH₂, 1 GTP, 2 CO₂.",
+    "src": "p.33"
+  },
+  {
+    "id": "L07-F26",
+    "lecture": "L07",
+    "q": "Which step of oxidative catabolism uses O₂ directly?",
+    "a": "Oxidative phosphorylation (the end of the ETC).",
+    "src": "s.33"
+  },
+  {
+    "id": "L07-F27",
+    "lecture": "L07",
+    "q": "Where are H⁺ pumped by the ETC?",
+    "a": "From the matrix into the intermembrane space.",
+    "src": "s.35"
+  },
+  {
+    "id": "L07-F28",
+    "lecture": "L07",
+    "q": "What does Complex I contain, and where does it send electrons?",
+    "a": "FMN and 8 Fe–S clusters; to ubiquinone.",
+    "src": "s.37"
+  },
+  {
+    "id": "L07-F29",
+    "lecture": "L07",
+    "q": "What carries electrons between cytochrome b-c1 and cytochrome c oxidase?",
+    "a": "Cytochrome c (small soluble protein in the crista space, one electron at a time).",
+    "src": "s.38"
+  },
+  {
+    "id": "L07-F30",
+    "lecture": "L07",
+    "q": "What does cytochrome c oxidase contain?",
+    "a": "2 cytochrome hemes and 3 copper atoms.",
+    "src": "s.39"
+  },
+  {
+    "id": "L07-F31",
+    "lecture": "L07",
+    "q": "How many electrons and protons reduce one O₂?",
+    "a": "4 electrons + 4 protons → 2 H₂O.",
+    "src": "s.39"
+  },
+  {
+    "id": "L07-F32",
+    "lecture": "L07",
+    "q": "ATP yield of complete glucose oxidation vs glycolysis alone?",
+    "a": "~30 ATP vs 2 ATP.",
+    "src": "s.41"
+  },
+  {
+    "id": "L07-F33",
+    "lecture": "L07",
+    "q": "Do fats and proteins use the same pathways?",
+    "a": "Yes, they feed into glycolysis, acetyl-CoA and the citric acid cycle.",
+    "src": "s.42"
+  },
+  {
+    "id": "L08-F01",
+    "lecture": "L08",
+    "q": "Overall equation of photosynthesis?",
+    "a": "6 CO₂ + 12 H₂O + light → C₆H₁₂O₆ + 6 O₂ + 6 H₂O.",
+    "src": "p.2"
+  },
+  {
+    "id": "L08-F02",
+    "lecture": "L08",
+    "q": "Two phases of photosynthesis and their locations?",
+    "a": "Light-dependent reactions (thylakoids) and light-independent reactions / Calvin cycle (stroma).",
+    "src": "p.5–6, p.45"
+  },
+  {
+    "id": "L08-F03",
+    "lecture": "L08",
+    "q": "Products of the light reactions?",
+    "a": "ATP, NADPH and O₂ (by-product).",
+    "src": "p.6"
+  },
+  {
+    "id": "L08-F04",
+    "lecture": "L08",
+    "q": "What is PhAR?",
+    "a": "Photosynthetically active radiation, 400–750 nm.",
+    "src": "p.8"
+  },
+  {
+    "id": "L08-F05",
+    "lecture": "L08",
+    "q": "Three groups of photosynthetic pigments?",
+    "a": "Chlorophylls, carotenoids, phycobilins.",
+    "src": "p.10"
+  },
+  {
+    "id": "L08-F06",
+    "lecture": "L08",
+    "q": "Four ways an excited pigment loses energy?",
+    "a": "Kinetic energy, light/heat, energy transfer to another pigment, loss of the electron (charge separation).",
+    "src": "p.12–14"
+  },
+  {
+    "id": "L08-F07",
+    "lecture": "L08",
+    "q": "Which pigment performs charge separation in the reaction centre?",
+    "a": "Chlorophyll a.",
+    "src": "p.15"
+  },
+  {
+    "id": "L08-F08",
+    "lecture": "L08",
+    "q": "Absorption maxima of PSI and PSII?",
+    "a": "PSI 700 nm (P700); PSII 680 nm (P680).",
+    "src": "p.15"
+  },
+  {
+    "id": "L08-F09",
+    "lecture": "L08",
+    "q": "Electron path from PSI to NADP⁺?",
+    "a": "P700* → A0 → A1 → Fe–S → ferredoxin → ferredoxin-NADP⁺ reductase → NADPH.",
+    "src": "p.26"
+  },
+  {
+    "id": "L08-F10",
+    "lecture": "L08",
+    "q": "Where does PSI get its missing electron?",
+    "a": "From PSII (via plastocyanin).",
+    "src": "p.26"
+  },
+  {
+    "id": "L08-F11",
+    "lecture": "L08",
+    "q": "Electron path from PSII to PSI?",
+    "a": "P680* → pheophytin → plastoquinone QA → QB → cytochrome b6/f → plastocyanin → P700.",
+    "src": "p.37"
+  },
+  {
+    "id": "L08-F12",
+    "lecture": "L08",
+    "q": "Where does PSII get its missing electron?",
+    "a": "From water photolysis.",
+    "src": "p.36"
+  },
+  {
+    "id": "L08-F13",
+    "lecture": "L08",
+    "q": "Equation of water photolysis?",
+    "a": "2 H₂O → 4 H⁺ + 4 e⁻ + O₂ (at the oxygen-evolving complex).",
+    "src": "p.37"
+  },
+  {
+    "id": "L08-F14",
+    "lecture": "L08",
+    "q": "What is photophosphorylation?",
+    "a": "Light-driven ATP synthesis using the H⁺ gradient across the thylakoid membrane.",
+    "src": "p.38–39"
+  },
+  {
+    "id": "L08-F15",
+    "lecture": "L08",
+    "q": "Where are protons accumulated in chloroplasts?",
+    "a": "Inside the thylakoid compartment.",
+    "src": "p.39–40"
+  },
+  {
+    "id": "L08-F16",
+    "lecture": "L08",
+    "q": "Cyclic vs non-cyclic electron flow?",
+    "a": "Non-cyclic (Z-scheme): PSII + PSI, ATP + NADPH. Cyclic: PSI only, ATP only.",
+    "src": "p.40, p.44"
+  },
+  {
+    "id": "L08-F17",
+    "lecture": "L08",
+    "q": "Where does the Calvin cycle occur, and what does it use?",
+    "a": "In the stroma; it uses CO₂, ATP and NADPH.",
+    "src": "p.45"
+  },
+  {
+    "id": "L08-F18",
+    "lecture": "L08",
+    "q": "Three phases of the Calvin cycle?",
+    "a": "Carbon fixation, reduction, regeneration of RuBP.",
+    "src": "p.46–51"
+  },
+  {
+    "id": "L08-F19",
+    "lecture": "L08",
+    "q": "Carbon fixation reaction?",
+    "a": "CO₂ + RuBP (5C) → unstable 6C → 2 × 3-phosphoglycerate (enzyme RuBisCO).",
+    "src": "p.47"
+  },
+  {
+    "id": "L08-F20",
+    "lecture": "L08",
+    "q": "What is reduced to G3P, and using what?",
+    "a": "1,3-bisphosphoglycerate (made from 3-PGA with ATP) is reduced by NADPH to glyceraldehyde-3-phosphate.",
+    "src": "p.49–50"
+  },
+  {
+    "id": "L08-F21",
+    "lecture": "L08",
+    "q": "How many G3P regenerate how many RuBP?",
+    "a": "5 G3P → 3 RuBP (uses ATP).",
+    "src": "p.51"
+  },
+  {
+    "id": "L08-F22",
+    "lecture": "L08",
+    "q": "What does RuBisCO stand for?",
+    "a": "Ribulose-1,5-bisphosphate carboxylase/oxygenase.",
+    "src": "p.53"
+  },
+  {
+    "id": "L08-F23",
+    "lecture": "L08",
+    "q": "Share of leaf protein that is RuBisCO?",
+    "a": "Up to 50 %.",
+    "src": "p.53"
+  },
+  {
+    "id": "L08-F24",
+    "lecture": "L08",
+    "q": "Carboxylation : oxygenation ratio of RuBisCO?",
+    "a": "4 : 1.",
+    "src": "p.53"
+  },
+  {
+    "id": "L08-F25",
+    "lecture": "L08",
+    "q": "When does photorespiration dominate?",
+    "a": "At low CO₂ and high O₂ (e.g. closed stomata in heat and drought).",
+    "src": "p.52–53"
+  },
+  {
+    "id": "L08-F26",
+    "lecture": "L08",
+    "q": "Products of RuBP oxygenation?",
+    "a": "3-phosphoglycerate (3C) + 2-phosphoglycolate (2C).",
+    "src": "p.54"
+  },
+  {
+    "id": "L08-F27",
+    "lecture": "L08",
+    "q": "Which organelles recycle 2-phosphoglycolate?",
+    "a": "Chloroplast, peroxisome, mitochondrion.",
+    "src": "p.55"
+  },
+  {
+    "id": "L08-F28",
+    "lecture": "L08",
+    "q": "Benefits of photorespiration?",
+    "a": "Protects against photo-oxidation damage and free radicals (though it costs ATP).",
+    "src": "p.56"
+  },
+  {
+    "id": "L08-F29",
+    "lecture": "L08",
+    "q": "How do C4 plants separate CO₂ uptake and fixation?",
+    "a": "Spatially: uptake in mesophyll, Calvin cycle in bundle-sheath cells (Kranz anatomy).",
+    "src": "p.57"
+  },
+  {
+    "id": "L08-F30",
+    "lecture": "L08",
+    "q": "Examples of C4 plants?",
+    "a": "Maize, sugar cane.",
+    "src": "p.57"
+  },
+  {
+    "id": "L08-F31",
+    "lecture": "L08",
+    "q": "First CO₂ acceptor in C4 and CAM plants?",
+    "a": "Phosphoenolpyruvate (PEP), giving oxaloacetate → malate.",
+    "src": "p.58, p.60"
+  },
+  {
+    "id": "L08-F32",
+    "lecture": "L08",
+    "q": "How do CAM plants separate CO₂ uptake and fixation?",
+    "a": "Temporally: CO₂ taken up at night (stomata open) and stored as malate; Calvin cycle by day (stomata closed).",
+    "src": "p.59–61"
+  },
+  {
+    "id": "L08-F33",
+    "lecture": "L08",
+    "q": "What does CAM stand for, and which plants use it?",
+    "a": "Crassulacean acid metabolism; succulents.",
+    "src": "p.59"
+  },
+  {
+    "id": "L09-F01",
+    "lecture": "L09",
+    "q": "Five key areas of plant physiology?",
+    "a": "Phytochemistry, cellular interactions, molecular & cell biology, plant morphology, environmental interactions.",
+    "src": "p.2"
+  },
+  {
+    "id": "L09-F02",
+    "lecture": "L09",
+    "q": "What are plasmodesmata?",
+    "a": "Channels connecting the cytosol of neighbouring plant cells (symplastic transport); pass molecules < 1,000 Da, regulated up to 10,000 Da.",
+    "src": "p.7"
+  },
+  {
+    "id": "L09-F03",
+    "lecture": "L09",
+    "q": "Symplastic vs apoplastic transport?",
+    "a": "Symplastic: through cytoplasm via plasmodesmata. Apoplastic: through cell walls between microfibrils (water, minerals).",
+    "src": "p.7"
+  },
+  {
+    "id": "L09-F04",
+    "lecture": "L09",
+    "q": "What is totipotency?",
+    "a": "The ability of a plant cell to regenerate a whole plant under appropriate conditions.",
+    "src": "p.10"
+  },
+  {
+    "id": "L09-F05",
+    "lecture": "L09",
+    "q": "Three permanent plant tissues?",
+    "a": "Parenchyma, collenchyma, sclerenchyma.",
+    "src": "p.11–12"
+  },
+  {
+    "id": "L09-F06",
+    "lecture": "L09",
+    "q": "Which tissue is dead with lignified walls?",
+    "a": "Sclerenchyma (rigidity, strength).",
+    "src": "p.12"
+  },
+  {
+    "id": "L09-F07",
+    "lecture": "L09",
+    "q": "Which tissue has walls thickened at the corners and gives flexibility?",
+    "a": "Collenchyma.",
+    "src": "p.12"
+  },
+  {
+    "id": "L09-F08",
+    "lecture": "L09",
+    "q": "What are chlorenchyma and aerenchyma?",
+    "a": "Photosynthetic parenchyma / parenchyma with large air spaces (buoyancy in aquatic plants).",
+    "src": "p.12"
+  },
+  {
+    "id": "L09-F09",
+    "lecture": "L09",
+    "q": "Parts of the stamen and of the pistil?",
+    "a": "Stamen: filament + anther. Pistil: stigma + style + ovary.",
+    "src": "p.14"
+  },
+  {
+    "id": "L09-F10",
+    "lecture": "L09",
+    "q": "Taproots vs fibrous roots occur in?",
+    "a": "Taproots in dicots and gymnosperms; fibrous roots in monocots and most grasses.",
+    "src": "p.15"
+  },
+  {
+    "id": "L09-F11",
+    "lecture": "L09",
+    "q": "State Liebig's law of the minimum.",
+    "a": "Without an essential nutrient the plant cannot complete its life cycle; growth is limited by the scarcest nutrient.",
+    "src": "p.18"
+  },
+  {
+    "id": "L09-F12",
+    "lecture": "L09",
+    "q": "How many essential plant elements are there?",
+    "a": "17.",
+    "src": "p.18"
+  },
+  {
+    "id": "L09-F13",
+    "lecture": "L09",
+    "q": "List the macronutrients.",
+    "a": "N, P, K, Ca, S, Mg (+ C, O, H).",
+    "src": "p.18"
+  },
+  {
+    "id": "L09-F14",
+    "lecture": "L09",
+    "q": "List the micronutrients.",
+    "a": "Fe, B, Cl, Mn, Zn, Cu, Mo, Ni.",
+    "src": "p.18"
+  },
+  {
+    "id": "L09-F15",
+    "lecture": "L09",
+    "q": "Which element is essential for chlorophyll?",
+    "a": "Magnesium (Mg²⁺).",
+    "src": "p.19"
+  },
+  {
+    "id": "L09-F16",
+    "lecture": "L09",
+    "q": "In which forms is nitrogen taken up?",
+    "a": "NO₃⁻ and NH₄⁺.",
+    "src": "p.19"
+  },
+  {
+    "id": "L09-F17",
+    "lecture": "L09",
+    "q": "Role of boron?",
+    "a": "Cross-linking pectin.",
+    "src": "p.20"
+  },
+  {
+    "id": "L09-F18",
+    "lecture": "L09",
+    "q": "How old is plant–mycorrhizal symbiosis?",
+    "a": "About 475 million years.",
+    "src": "p.22"
+  },
+  {
+    "id": "L09-F19",
+    "lecture": "L09",
+    "q": "What is the Hartig net?",
+    "a": "Fungal hyphae growing between root cortex cells in ectomycorrhizae.",
+    "src": "p.24"
+  },
+  {
+    "id": "L09-F20",
+    "lecture": "L09",
+    "q": "Benefits of ectomycorrhiza to trees?",
+    "a": "More nutrients (especially P), larger soil volume, more active root area, tolerance to drought/heat/pH/heavy metals, protection against pathogens.",
+    "src": "p.27"
+  },
+  {
+    "id": "L09-F21",
+    "lecture": "L09",
+    "q": "What does the fungus get from the plant?",
+    "a": "4–20 % of the plant's photosynthetically fixed carbon.",
+    "src": "p.27"
+  },
+  {
+    "id": "L09-F22",
+    "lecture": "L09",
+    "q": "Most common mycorrhiza type and its fungal group?",
+    "a": "Arbuscular mycorrhiza (~72 %), Glomeromycota.",
+    "src": "p.28"
+  },
+  {
+    "id": "L09-F23",
+    "lecture": "L09",
+    "q": "What are arbuscules?",
+    "a": "Tree-like branched hyphae inside root cells in AM; they break down after ~2 weeks, releasing nutrients.",
+    "src": "p.28"
+  },
+  {
+    "id": "L09-F24",
+    "lecture": "L09",
+    "q": "Why do orchids need mycorrhiza at germination?",
+    "a": "Their tiny seeds lack reserves; the fungus supplies carbohydrates.",
+    "src": "p.30"
+  },
+  {
+    "id": "L09-F25",
+    "lecture": "L09",
+    "q": "Which plants have ericoid mycorrhiza?",
+    "a": "Ericaceae (heather, blueberries, cranberries, Rhododendron) on acidic, poor soils; fungus Hymenoscyphus ericae.",
+    "src": "p.31"
+  },
+  {
+    "id": "L09-F26",
+    "lecture": "L09",
+    "q": "Which bacteria form root nodules, and with which family?",
+    "a": "Rhizobium, Bradyrhizobium; with Fabaceae (legumes).",
+    "src": "p.33"
+  },
+  {
+    "id": "L09-F27",
+    "lecture": "L09",
+    "q": "What are haustoria?",
+    "a": "Modified roots of parasitic plants that connect to the host's vascular bundles (e.g. mistletoe, Cuscuta).",
+    "src": "p.34"
+  },
+  {
+    "id": "L09-F28",
+    "lecture": "L09",
+    "q": "What does xylem carry, and in which direction?",
+    "a": "Water and minerals, upward only (unidirectional); dead tissue.",
+    "src": "p.37"
+  },
+  {
+    "id": "L09-F29",
+    "lecture": "L09",
+    "q": "What does phloem carry, and in which direction?",
+    "a": "Sugars (sucrose) and amino acids, both ways from source to sink; living tissue.",
+    "src": "p.37"
+  },
+  {
+    "id": "L09-F30",
+    "lecture": "L09",
+    "q": "Two types of xylem conducting cells?",
+    "a": "Vessels (long, multicellular, no end walls) and tracheids (single, shorter, dead).",
+    "src": "p.40"
+  },
+  {
+    "id": "L09-F31",
+    "lecture": "L09",
+    "q": "What is the transpiration pull?",
+    "a": "Suction created by water evaporating from leaves that draws water up from the roots.",
+    "src": "p.42"
+  },
+  {
+    "id": "L09-F32",
+    "lecture": "L09",
+    "q": "How do guard cells open a stoma?",
+    "a": "By day they accumulate sugar, take in water by osmosis, become turgid and bend apart.",
+    "src": "p.44"
+  },
+  {
+    "id": "L09-F33",
+    "lecture": "L09",
+    "q": "What is translocation?",
+    "a": "Active (ATP-using) transport of sucrose and amino acids in the phloem.",
+    "src": "p.45"
+  },
+  {
+    "id": "L09-F34",
+    "lecture": "L09",
+    "q": "When and why did C4 plants evolve?",
+    "a": "When CO₂ fell in the Miocene, making photorespiration very limiting.",
+    "src": "p.49"
+  },
+  {
+    "id": "L09-F35",
+    "lecture": "L09",
+    "q": "Another name for the C4 pathway?",
+    "a": "Hatch–Slack cycle.",
+    "src": "p.49"
+  },
+  {
+    "id": "L09-F36",
+    "lecture": "L09",
+    "q": "Which pigments are porphyrins absorbing red and blue light?",
+    "a": "Chlorophylls.",
+    "src": "p.52"
+  },
+  {
+    "id": "L09-F37",
+    "lecture": "L09",
+    "q": "Which algae have chlorophyll c instead of b?",
+    "a": "Kelps, diatoms and other heterokonts.",
+    "src": "p.52"
+  },
+  {
+    "id": "L09-F38",
+    "lecture": "L09",
+    "q": "Name three carotenoids and their colours.",
+    "a": "Carotene (orange), lutein (yellow), lycopene (red, tomatoes).",
+    "src": "p.53"
+  },
+  {
+    "id": "L09-F39",
+    "lecture": "L09",
+    "q": "How do betalains differ from anthocyanins?",
+    "a": "Betalains come from tyrosine, occur only in Caryophyllales (e.g. beetroot) and never co-occur with anthocyanins.",
+    "src": "p.55"
+  },
+  {
+    "id": "L09-F40",
+    "lecture": "L09",
+    "q": "Why do plants not need hormone glands?",
+    "a": "Every plant cell can produce hormones.",
+    "src": "p.56"
+  },
+  {
+    "id": "L09-F41",
+    "lecture": "L09",
+    "q": "Six main classes of phytohormones?",
+    "a": "Auxins, cytokinins, gibberellins, abscisic acid, ethylene, brassinosteroids.",
+    "src": "p.58"
+  },
+  {
+    "id": "L09-F42",
+    "lecture": "L09",
+    "q": "Main auxin, and who isolated it?",
+    "a": "Indole-3-acetic acid (IAA); Kögl, 1933, from human urine.",
+    "src": "p.59"
+  },
+  {
+    "id": "L09-F43",
+    "lecture": "L09",
+    "q": "Main functions of auxins?",
+    "a": "Cell enlargement, bud formation, root initiation, tropisms.",
+    "src": "p.59"
+  },
+  {
+    "id": "L09-F44",
+    "lecture": "L09",
+    "q": "Main functions of cytokinins?",
+    "a": "Cell division, shoot formation, delaying senescence.",
+    "src": "p.60"
+  },
+  {
+    "id": "L09-F45",
+    "lecture": "L09",
+    "q": "From which organism were gibberellins first isolated?",
+    "a": "The fungus Gibberella fujikuroi (abnormal rice growth).",
+    "src": "p.60"
+  },
+  {
+    "id": "L09-F46",
+    "lecture": "L09",
+    "q": "What do gibberellins promote?",
+    "a": "Cell elongation.",
+    "src": "p.60"
+  },
+  {
+    "id": "L09-F47",
+    "lecture": "L09",
+    "q": "Roles of abscisic acid?",
+    "a": "Growth inhibitor; dormancy, seed drying, leaf fall; closes stomata under water stress.",
+    "src": "p.61"
+  },
+  {
+    "id": "L09-F48",
+    "lecture": "L09",
+    "q": "Which hormone is a gas, and what does it do?",
+    "a": "Ethylene: fruit ripening; stops elongation and makes stems thicken.",
+    "src": "p.62"
+  },
+  {
+    "id": "L09-F49",
+    "lecture": "L09",
+    "q": "Only steroid hormones in plants?",
+    "a": "Brassinosteroids (brassinolide, rapeseed pollen, 1979).",
+    "src": "p.63"
+  },
+  {
+    "id": "L09-F50",
+    "lecture": "L09",
+    "q": "Jasmonates vs salicylic acid in defence?",
+    "a": "Jasmonates: against herbivores and necrotrophic pathogens. Salicylic acid: against biotrophic pathogens.",
+    "src": "p.63–64"
+  },
+  {
+    "id": "L09-F51",
+    "lecture": "L09",
+    "q": "What do strigolactones do?",
+    "a": "Promote AM fungi and parasitic weed germination (Striga); inhibit shoot branching.",
+    "src": "p.64"
+  },
+  {
+    "id": "L09-F52",
+    "lecture": "L09",
+    "q": "Three steps of a tropism?",
+    "a": "Perception, signal transduction, directional growth.",
+    "src": "p.67"
+  },
+  {
+    "id": "L09-F53",
+    "lecture": "L09",
+    "q": "Root vs shoot gravitropism?",
+    "a": "Roots positive (toward gravity); shoots negative (against gravity).",
+    "src": "p.67"
+  },
+  {
+    "id": "L09-F54",
+    "lecture": "L09",
+    "q": "Tropism vs nastic movement?",
+    "a": "Tropism: directional growth set by stimulus direction, slow. Nastic: independent of stimulus direction, faster, growth or turgor.",
+    "src": "p.68"
+  },
+  {
+    "id": "L09-F55",
+    "lecture": "L09",
+    "q": "What is thigmonasty?",
+    "a": "A nastic response to touch.",
+    "src": "p.68"
+  },
+  {
+    "id": "L09-F56",
+    "lecture": "L09",
+    "q": "What is photoperiodism?",
+    "a": "A plant's response to the length of the night/dark period (e.g. flowering).",
+    "src": "p.69"
+  },
+  {
+    "id": "L09-F57",
+    "lecture": "L09",
+    "q": "Three photoperiodic groups of plants?",
+    "a": "Short-day, long-day, day-neutral.",
+    "src": "p.69"
+  },
+  {
+    "id": "L09-F58",
+    "lecture": "L09",
+    "q": "How does red vs far-red light affect phytochrome?",
+    "a": "Red converts Pr → Pfr (active); far-red converts Pfr → Pr (inactive).",
+    "src": "p.69"
+  },
+  {
+    "id": "L09-F59",
+    "lecture": "L09",
+    "q": "Which light do cryptochromes absorb?",
+    "a": "Blue light and UV-A.",
+    "src": "p.69"
+  },
+  {
+    "id": "L09-F60",
+    "lecture": "L09",
+    "q": "Which gene cluster controls cyanobacterial circadian rhythm?",
+    "a": "kaiABC (Synechococcus).",
+    "src": "p.70"
+  },
+  {
+    "id": "L09-F61",
+    "lecture": "L09",
+    "q": "Which plant has the smallest genome?",
+    "a": "Selaginella moellendorffii (a lycophyte).",
+    "src": "p.71"
+  },
+  {
+    "id": "L10-F01",
+    "lecture": "L10",
+    "q": "Are animals unicellular or multicellular?",
+    "a": "In the correct sense (adult stage), animals are always multicellular.",
+    "src": "p.5"
+  },
+  {
+    "id": "L10-F02",
+    "lecture": "L10",
+    "q": "Levels of body organisation?",
+    "a": "Cells → tissues → organs → organ systems → body.",
+    "src": "p.8"
+  },
+  {
+    "id": "L10-F03",
+    "lecture": "L10",
+    "q": "Four types of animal tissue?",
+    "a": "Epithelial, connective, muscle, nervous.",
+    "src": "p.9"
+  },
+  {
+    "id": "L10-F04",
+    "lecture": "L10",
+    "q": "Give examples of connective tissue.",
+    "a": "Ligaments/tendons, loose connective tissue, adipose tissue, cartilage, bone, blood.",
+    "src": "p.11"
+  },
+  {
+    "id": "L10-F05",
+    "lecture": "L10",
+    "q": "Three types of muscle tissue?",
+    "a": "Skeletal, smooth, cardiac.",
+    "src": "p.12"
+  },
+  {
+    "id": "L10-F06",
+    "lecture": "L10",
+    "q": "Four kinds of neurons by shape?",
+    "a": "Unipolar, bipolar, pseudounipolar, multipolar.",
+    "src": "p.13"
+  },
+  {
+    "id": "L10-F07",
+    "lecture": "L10",
+    "q": "Unitary vs modular organisms?",
+    "a": "Unitary: clearly defined body (fish, mammal). Modular: colony of autonomous modules (sponges, corals).",
+    "src": "p.14–15"
+  },
+  {
+    "id": "L10-F08",
+    "lecture": "L10",
+    "q": "First stages of development from a fertilised egg?",
+    "a": "Fertilised egg → morula → blastula → gastrula.",
+    "src": "p.17"
+  },
+  {
+    "id": "L10-F09",
+    "lecture": "L10",
+    "q": "Three germ layers?",
+    "a": "Ectoderm, mesoderm, endoderm.",
+    "src": "p.18"
+  },
+  {
+    "id": "L10-F10",
+    "lecture": "L10",
+    "q": "How many germ layers do Hydra and jellyfish have?",
+    "a": "Two: ectoderm and endoderm (Hydra stays at the gastrula level).",
+    "src": "p.19–20"
+  },
+  {
+    "id": "L10-F11",
+    "lecture": "L10",
+    "q": "Acoelomate, pseudocoelomate, coelomate examples?",
+    "a": "Flatworms; roundworms; annelids (earthworm).",
+    "src": "p.21–23"
+  },
+  {
+    "id": "L10-F12",
+    "lecture": "L10",
+    "q": "Radial vs bilateral symmetry examples?",
+    "a": "Radial: sea anemone. Bilateral: crayfish.",
+    "src": "p.24"
+  },
+  {
+    "id": "L10-F13",
+    "lecture": "L10",
+    "q": "Why is reproduction special among body functions?",
+    "a": "It isn't needed for the individual's survival, only for the population's.",
+    "src": "p.26"
+  },
+  {
+    "id": "L10-F14",
+    "lecture": "L10",
+    "q": "Which animals lack a definite respiratory system?",
+    "a": "Planarians and earthworms; they exchange gases through the epidermis.",
+    "src": "p.30"
+  },
+  {
+    "id": "L10-F15",
+    "lecture": "L10",
+    "q": "What serves as gills in Alitta virens?",
+    "a": "Parapodia.",
+    "src": "p.31"
+  },
+  {
+    "id": "L10-F16",
+    "lecture": "L10",
+    "q": "Where are the gills of the water flea?",
+    "a": "On its legs.",
+    "src": "p.32"
+  },
+  {
+    "id": "L10-F17",
+    "lecture": "L10",
+    "q": "How do insects breathe?",
+    "a": "Through tracheae and tracheoles that open via spiracles (plus air sacs).",
+    "src": "p.40–41"
+  },
+  {
+    "id": "L10-F18",
+    "lecture": "L10",
+    "q": "How do aquatic insect larvae breathe?",
+    "a": "With tracheal gills.",
+    "src": "p.42"
+  },
+  {
+    "id": "L10-F19",
+    "lecture": "L10",
+    "q": "Which insect larvae contain haemoglobin?",
+    "a": "Chironomid larvae.",
+    "src": "p.44"
+  },
+  {
+    "id": "L10-F20",
+    "lecture": "L10",
+    "q": "What do birds have besides lungs?",
+    "a": "Air sacs.",
+    "src": "p.39"
+  },
+  {
+    "id": "L10-F21",
+    "lecture": "L10",
+    "q": "Open vs closed circulation?",
+    "a": "Open: haemolymph in sinuses (insects, crustaceans, mussels). Closed: blood in vessels (annelids, cephalopods, vertebrates).",
+    "src": "p.46–50"
+  },
+  {
+    "id": "L10-F22",
+    "lecture": "L10",
+    "q": "What are ostia?",
+    "a": "Openings in the insect heart through which haemolymph returns.",
+    "src": "p.47"
+  },
+  {
+    "id": "L10-F23",
+    "lecture": "L10",
+    "q": "How does fluid move at a capillary?",
+    "a": "Squeezed out by blood pressure at the arterial end; re-enters by osmotic attraction at the venous end.",
+    "src": "p.51"
+  },
+  {
+    "id": "L10-F24",
+    "lecture": "L10",
+    "q": "Heart and loop of fish?",
+    "a": "1 atrium + 1 ventricle; single loop through the gills.",
+    "src": "p.52"
+  },
+  {
+    "id": "L10-F25",
+    "lecture": "L10",
+    "q": "Amphibian heart?",
+    "a": "2 atria + 1 ventricle; blood mixes in the ventricle.",
+    "src": "p.54"
+  },
+  {
+    "id": "L10-F26",
+    "lecture": "L10",
+    "q": "Which vertebrates have a fully divided 4-chambered heart?",
+    "a": "Crocodilians, birds and mammals.",
+    "src": "p.52, p.56"
+  },
+  {
+    "id": "L10-F27",
+    "lecture": "L10",
+    "q": "Types of blood cells shown?",
+    "a": "Erythrocytes, monocytes, lymphocytes, neutrophils, eosinophils, basophils, platelets.",
+    "src": "p.57"
+  },
+  {
+    "id": "L10-F28",
+    "lecture": "L10",
+    "q": "Structure of haemoglobin?",
+    "a": "2 α + 2 β chains, each with a heme (Fe-protoporphyrin IX) holding iron.",
+    "src": "p.59"
+  },
+  {
+    "id": "L10-F29",
+    "lecture": "L10",
+    "q": "Parts of a neuron and impulse direction?",
+    "a": "Dendrites → cell body → axon.",
+    "src": "p.61"
+  },
+  {
+    "id": "L10-F30",
+    "lecture": "L10",
+    "q": "Nervous system of cnidarians?",
+    "a": "A nerve net.",
+    "src": "p.62"
+  },
+  {
+    "id": "L10-F31",
+    "lecture": "L10",
+    "q": "What is special about the squid's nervous system?",
+    "a": "A brain and giant axons.",
+    "src": "p.62"
+  },
+  {
+    "id": "L10-F32",
+    "lecture": "L10",
+    "q": "What is a gastrovascular cavity?",
+    "a": "A digestive cavity with one opening serving as mouth and anus (Hydra, Planaria).",
+    "src": "p.64"
+  },
+  {
+    "id": "L10-F33",
+    "lecture": "L10",
+    "q": "Three parts of the insect gut?",
+    "a": "Foregut, midgut, hindgut (Malpighian tubules attach).",
+    "src": "p.65"
+  },
+  {
+    "id": "L10-F34",
+    "lecture": "L10",
+    "q": "Parts of the crayfish digestive tract?",
+    "a": "Stomach, hepatopancreas (gland), intestine.",
+    "src": "p.66"
+  },
+  {
+    "id": "L10-F35",
+    "lecture": "L10",
+    "q": "What are pyloric caeca?",
+    "a": "Many blind \"intestines\" around the stomach of trout, for food absorption.",
+    "src": "p.71"
+  },
+  {
+    "id": "L10-F36",
+    "lecture": "L10",
+    "q": "What are the crop and gizzard?",
+    "a": "Parts of the bird gut: crop stores food, gizzard (ventriculus) grinds it.",
+    "src": "p.72"
+  },
+  {
+    "id": "L10-F37",
+    "lecture": "L10",
+    "q": "Role of the liver and gall bladder?",
+    "a": "Liver = biochemical factory, produces bile; the gall bladder stores and concentrates bile.",
+    "src": "p.73"
+  },
+  {
+    "id": "L10-F38",
+    "lecture": "L10",
+    "q": "Four parts of a ruminant stomach?",
+    "a": "Rumen, reticulum, omasum, abomasum.",
+    "src": "p.74"
+  },
+  {
+    "id": "L10-F39",
+    "lecture": "L10",
+    "q": "Who digests cellulose for ruminants and termites?",
+    "a": "Symbiotic microorganisms.",
+    "src": "p.75"
+  },
+  {
+    "id": "L11-F01",
+    "lecture": "L11",
+    "q": "Define taxonomy.",
+    "a": "The science of classifying living and extinct organisms: description, identification, nomenclature, classification.",
+    "src": "p.3"
+  },
+  {
+    "id": "L11-F02",
+    "lecture": "L11",
+    "q": "From which Greek words does \"taxonomy\" come?",
+    "a": "Taxis (arrangement) + nomos (law).",
+    "src": "p.3"
+  },
+  {
+    "id": "L11-F03",
+    "lecture": "L11",
+    "q": "Who founded the hierarchical classification, and when did he live?",
+    "a": "Carolus Linnaeus (Carl von Linné), Swedish, 1707–1778.",
+    "src": "p.5"
+  },
+  {
+    "id": "L11-F04",
+    "lecture": "L11",
+    "q": "List the 7 Linnaean ranks from broad to specific.",
+    "a": "Kingdom, phylum, class, order, family, genus, species.",
+    "src": "p.5"
+  },
+  {
+    "id": "L11-F05",
+    "lecture": "L11",
+    "q": "Full classification of the domestic dog?",
+    "a": "Eukarya – Animalia – Chordata – Mammalia – Carnivora – Canidae – Canis – Canis lupus – Canis lupus familiaris.",
+    "src": "p.7"
+  },
+  {
+    "id": "L11-F06",
+    "lecture": "L11",
+    "q": "Character vs character state?",
+    "a": "Character = a feature (body colour); state = its form (orange/black).",
+    "src": "p.8"
+  },
+  {
+    "id": "L11-F07",
+    "lecture": "L11",
+    "q": "What is a dichotomous key?",
+    "a": "An identification key of paired alternatives leading step by step to a species.",
+    "src": "p.9"
+  },
+  {
+    "id": "L11-F08",
+    "lecture": "L11",
+    "q": "Three types of classification?",
+    "a": "Intuitive, phenetic (overall similarity), cladistic (shared derived characters).",
+    "src": "p.10"
+  },
+  {
+    "id": "L11-F09",
+    "lecture": "L11",
+    "q": "Example of intuitive classification?",
+    "a": "Putting bats with birds because both fly.",
+    "src": "p.10"
+  },
+  {
+    "id": "L11-F10",
+    "lecture": "L11",
+    "q": "What is an apomorphy?",
+    "a": "A newly evolved, derived character state.",
+    "src": "p.13"
+  },
+  {
+    "id": "L11-F11",
+    "lecture": "L11",
+    "q": "What is a synapomorphy?",
+    "a": "A shared derived character state that defines a lineage.",
+    "src": "p.13"
+  },
+  {
+    "id": "L11-F12",
+    "lecture": "L11",
+    "q": "What is an autapomorphy? Example?",
+    "a": "A derived trait unique to one taxon, e.g. feathers for birds + related dinosaurs.",
+    "src": "p.14"
+  },
+  {
+    "id": "L11-F13",
+    "lecture": "L11",
+    "q": "For which taxa is the amniotic egg a synapomorphy in the lecture example?",
+    "a": "Turtles and leopards (amniotes).",
+    "src": "p.16"
+  },
+  {
+    "id": "L11-F14",
+    "lecture": "L11",
+    "q": "What is a polytomy?",
+    "a": "A node with more than two branches (unresolved relationships).",
+    "src": "p.12"
+  },
+  {
+    "id": "L11-F15",
+    "lecture": "L11",
+    "q": "Define homology.",
+    "a": "Similarity resulting from common ancestry (forelimb bones of human, cat, dolphin, bat).",
+    "src": "p.18"
+  },
+  {
+    "id": "L11-F16",
+    "lecture": "L11",
+    "q": "Define homoplasy and give examples.",
+    "a": "Similarity from convergence (spines of cacti and euphorbs) or reversal (eye loss in cave beetles).",
+    "src": "p.18–20"
+  },
+  {
+    "id": "L11-F17",
+    "lecture": "L11",
+    "q": "How does phylogenetic classification place lizard, crocodile and bird?",
+    "a": "Crocodile and bird are sister taxa; phenetics would group lizard with crocodile.",
+    "src": "p.21"
+  },
+  {
+    "id": "L11-F18",
+    "lecture": "L11",
+    "q": "Rules for writing a binominal name?",
+    "a": "Genus capitalised, species epithet lowercase, both italicised.",
+    "src": "p.23"
+  },
+  {
+    "id": "L11-F19",
+    "lecture": "L11",
+    "q": "How is a plant author cited?",
+    "a": "Abbreviated, without a year (Artemisia vulgaris L.).",
+    "src": "p.24"
+  },
+  {
+    "id": "L11-F20",
+    "lecture": "L11",
+    "q": "How is an animal author cited?",
+    "a": "With the year (Homo sapiens Linnaeus, 1758).",
+    "src": "p.25"
+  },
+  {
+    "id": "L11-F21",
+    "lecture": "L11",
+    "q": "Why is it Pan troglodytes (Blumenbach, 1775) in brackets?",
+    "a": "It was originally described in another genus (Simia); brackets show the change of genus.",
+    "src": "p.25"
+  },
+  {
+    "id": "L11-F22",
+    "lecture": "L11",
+    "q": "Italics for higher taxa: botany vs zoology?",
+    "a": "Botany italicises family names; zoology does not.",
+    "src": "p.24–25"
+  },
+  {
+    "id": "L11-F23",
+    "lecture": "L11",
+    "q": "Starting dates of nomenclature?",
+    "a": "1753 for plants and fungi; 1758 for animals.",
+    "src": "p.26"
+  },
+  {
+    "id": "L11-F24",
+    "lecture": "L11",
+    "q": "Which code covers plants, algae and fungi, and what is its latest version?",
+    "a": "ICN, Shenzhen Code 2017.",
+    "src": "p.27"
+  },
+  {
+    "id": "L11-F25",
+    "lecture": "L11",
+    "q": "Which code covers animals, and what is its latest version?",
+    "a": "ICZN, 1999.",
+    "src": "p.27"
+  },
+  {
+    "id": "L11-F26",
+    "lecture": "L11",
+    "q": "Which code covers bacteria and archaea?",
+    "a": "ICNP (International Code of Nomenclature of Prokaryotes), 2015.",
+    "src": "p.27"
+  },
+  {
+    "id": "L11-F27",
+    "lecture": "L11",
+    "q": "What is the PhyloCode?",
+    "a": "A proposed phylogenetic nomenclature without mandatory ranks, defining names by phylogeny (draft 1998).",
+    "src": "p.28"
+  },
+  {
+    "id": "L11-F28",
+    "lecture": "L11",
+    "q": "Five principles of nomenclature?",
+    "a": "Priority, availability, typification, homonymy, synonymy.",
+    "src": "p.29"
+  },
+  {
+    "id": "L11-F29",
+    "lecture": "L11",
+    "q": "Principle of priority?",
+    "a": "The oldest available name for a taxon is valid; younger names are junior synonyms.",
+    "src": "p.30"
+  },
+  {
+    "id": "L11-F30",
+    "lecture": "L11",
+    "q": "Since when are online-only zoological publications valid?",
+    "a": "From 1 Jan 2013, if registered in ZooBank and archived.",
+    "src": "p.32"
+  },
+  {
+    "id": "L11-F31",
+    "lecture": "L11",
+    "q": "What is a holotype?",
+    "a": "The single specimen bearing a species name, deposited in a museum.",
+    "src": "p.33"
+  },
+  {
+    "id": "L11-F32",
+    "lecture": "L11",
+    "q": "Type of a genus name and of a family name?",
+    "a": "Type species; type genus.",
+    "src": "p.33"
+  },
+  {
+    "id": "L11-F33",
+    "lecture": "L11",
+    "q": "What is a junior homonym?",
+    "a": "A younger identical name for a different taxon; it is preoccupied and must be replaced.",
+    "src": "p.34"
+  },
+  {
+    "id": "L11-F34",
+    "lecture": "L11",
+    "q": "Are Laridae and Larridae homonyms?",
+    "a": "No, a one-letter difference is enough.",
+    "src": "p.34"
+  },
+  {
+    "id": "L11-F35",
+    "lecture": "L11",
+    "q": "Can a plant and an animal genus share a name?",
+    "a": "Yes: homonymy only applies within one code (e.g. Iris, Bacillus).",
+    "src": "p.36–37"
+  },
+  {
+    "id": "L11-F36",
+    "lecture": "L11",
+    "q": "Shortest genus name mentioned?",
+    "a": "Aa (a mollusc).",
+    "src": "p.41"
+  },
+  {
+    "id": "L11-F37",
+    "lecture": "L11",
+    "q": "Does nomenclature lead taxonomy?",
+    "a": "No, nomenclature only follows taxonomy (taxonomy = science, nomenclature = tool).",
+    "src": "p.29"
+  },
+  {
+    "id": "L11-F38",
+    "lecture": "L11",
+    "q": "Which classification is preferred today?",
+    "a": "Cladistic (phylogenetic).",
+    "src": "p.50"
+  },
+  {
+    "id": "L12-F01",
+    "lecture": "L12",
+    "q": "Two main ideas of Lamarck?",
+    "a": "A tendency toward perfection and the inheritance of acquired traits.",
+    "src": "p.3"
+  },
+  {
+    "id": "L12-F02",
+    "lecture": "L12",
+    "q": "How would Lamarck explain the giraffe's neck?",
+    "a": "Giraffes stretched their necks, and the longer neck was passed on to offspring.",
+    "src": "p.3"
+  },
+  {
+    "id": "L12-F03",
+    "lecture": "L12",
+    "q": "When did Darwin sail on HMS Beagle?",
+    "a": "1831–1836 (Galápagos finches, South American fossils).",
+    "src": "p.4"
+  },
+  {
+    "id": "L12-F04",
+    "lecture": "L12",
+    "q": "When did Darwin conceive natural selection?",
+    "a": "In 1838.",
+    "src": "p.4"
+  },
+  {
+    "id": "L12-F05",
+    "lecture": "L12",
+    "q": "Who published jointly with Darwin in 1858?",
+    "a": "Alfred Russel Wallace.",
+    "src": "p.5"
+  },
+  {
+    "id": "L12-F06",
+    "lecture": "L12",
+    "q": "When was On the Origin of Species published?",
+    "a": "1859.",
+    "src": "p.5"
+  },
+  {
+    "id": "L12-F07",
+    "lecture": "L12",
+    "q": "Where did Mendel work, and on what plant?",
+    "a": "St Thomas' Abbey in Brno; peas (Fabaceae).",
+    "src": "p.6"
+  },
+  {
+    "id": "L12-F08",
+    "lecture": "L12",
+    "q": "When were Mendel's laws proposed and rediscovered?",
+    "a": "Proposed 1865–1866; rediscovered 1900.",
+    "src": "p.6"
+  },
+  {
+    "id": "L12-F09",
+    "lecture": "L12",
+    "q": "What did the modern synthesis unite?",
+    "a": "Natural selection and population genetics based on Mendelian inheritance (1920s–1940s).",
+    "src": "p.7"
+  },
+  {
+    "id": "L12-F10",
+    "lecture": "L12",
+    "q": "Who said \"Nothing in biology makes sense except in the light of evolution\"?",
+    "a": "Theodosius Dobzhansky (1973).",
+    "src": "p.7"
+  },
+  {
+    "id": "L12-F11",
+    "lecture": "L12",
+    "q": "What is evo-devo?",
+    "a": "Evolutionary developmental biology: how evolution acts on development (e.g. Hox genes).",
+    "src": "p.8"
+  },
+  {
+    "id": "L12-F12",
+    "lecture": "L12",
+    "q": "What does the extended evolutionary synthesis add?",
+    "a": "Non-genetic inheritance: epigenetics, parental effects, ecological and cultural inheritance (memes).",
+    "src": "p.8"
+  },
+  {
+    "id": "L12-F13",
+    "lecture": "L12",
+    "q": "Microevolution vs macroevolution?",
+    "a": "Micro: small allele-frequency changes within a population. Macro: large-scale, long-term change incl. new species.",
+    "src": "p.9"
+  },
+  {
+    "id": "L12-F14",
+    "lecture": "L12",
+    "q": "Four mechanisms of microevolution?",
+    "a": "Natural selection, mutation, gene flow, genetic drift.",
+    "src": "p.10"
+  },
+  {
+    "id": "L12-F15",
+    "lecture": "L12",
+    "q": "Three conditions for natural selection?",
+    "a": "Variation in a trait, heritability of the trait, differential reproduction.",
+    "src": "p.12"
+  },
+  {
+    "id": "L12-F16",
+    "lecture": "L12",
+    "q": "Define adaptation.",
+    "a": "A heritable trait that enables organisms to survive and reproduce.",
+    "src": "p.12"
+  },
+  {
+    "id": "L12-F17",
+    "lecture": "L12",
+    "q": "Stabilising selection and an example?",
+    "a": "Intermediate forms favoured; human birth weight, clutch size.",
+    "src": "p.14"
+  },
+  {
+    "id": "L12-F18",
+    "lecture": "L12",
+    "q": "Disruptive selection and an example?",
+    "a": "Both extremes favoured, intermediates eliminated (rare); bill size in African finches.",
+    "src": "p.15"
+  },
+  {
+    "id": "L12-F19",
+    "lecture": "L12",
+    "q": "Directional selection and an example?",
+    "a": "Shift in one direction; peppered moth industrial melanism.",
+    "src": "p.16–17"
+  },
+  {
+    "id": "L12-F20",
+    "lecture": "L12",
+    "q": "What is industrial melanism?",
+    "a": "The increase of dark peppered moths (Biston betularia) in polluted Industrial-Revolution Britain, due to bird predation.",
+    "src": "p.17"
+  },
+  {
+    "id": "L12-F21",
+    "lecture": "L12",
+    "q": "According to the lecture, why do giraffes have long necks?",
+    "a": "Sexual selection: males fight with their necks, not reaching tall trees.",
+    "src": "p.18"
+  },
+  {
+    "id": "L12-F22",
+    "lecture": "L12",
+    "q": "Two forms of sexual selection?",
+    "a": "Female choice and male–male competition.",
+    "src": "p.18"
+  },
+  {
+    "id": "L12-F23",
+    "lecture": "L12",
+    "q": "Can the environment create favourable heritable traits?",
+    "a": "No; selection only acts on alleles already present (new ones arise by mutation).",
+    "src": "p.21"
+  },
+  {
+    "id": "L12-F24",
+    "lecture": "L12",
+    "q": "Three responses of a population to environmental change?",
+    "a": "Migrate, be already adapted, or die (local extinction).",
+    "src": "p.21"
+  },
+  {
+    "id": "L12-F25",
+    "lecture": "L12",
+    "q": "What is gene flow?",
+    "a": "Movement of alleles by emigration and immigration.",
+    "src": "p.23"
+  },
+  {
+    "id": "L12-F26",
+    "lecture": "L12",
+    "q": "What is genetic drift, and where is it strongest?",
+    "a": "Random change in allele frequencies by chance; strongest in small populations.",
+    "src": "p.24–25"
+  },
+  {
+    "id": "L12-F27",
+    "lecture": "L12",
+    "q": "Bottleneck effect?",
+    "a": "Drift after a sudden drop in population size, e.g. a catastrophe.",
+    "src": "p.26"
+  },
+  {
+    "id": "L12-F28",
+    "lecture": "L12",
+    "q": "Founder effect?",
+    "a": "Loss of variation when a new population is founded by very few individuals.",
+    "src": "p.27"
+  },
+  {
+    "id": "L12-F29",
+    "lecture": "L12",
+    "q": "Is dog breeding natural selection?",
+    "a": "No, domestication is artificial selection.",
+    "src": "p.29"
+  },
+  {
+    "id": "L12-F30",
+    "lecture": "L12",
+    "q": "Define speciation.",
+    "a": "Divergence of one species into two or more descendant species.",
+    "src": "p.30"
+  },
+  {
+    "id": "L12-F31",
+    "lecture": "L12",
+    "q": "What is adaptive radiation? Examples?",
+    "a": "Rapid diversification of one ancestral line; Galápagos finches, Lake Tanganyika cichlids.",
+    "src": "p.32–33"
+  },
+  {
+    "id": "L12-F32",
+    "lecture": "L12",
+    "q": "Gradualism vs punctuated equilibrium?",
+    "a": "Gradualism: continuous slow change. Punctuated: long stasis with sudden change.",
+    "src": "p.34"
+  },
+  {
+    "id": "L12-F33",
+    "lecture": "L12",
+    "q": "When did life originate?",
+    "a": "3.6–3.8 billion years ago.",
+    "src": "p.36"
+  },
+  {
+    "id": "L12-F34",
+    "lecture": "L12",
+    "q": "On a 24-hour clock of Earth's history, when do modern humans appear?",
+    "a": "About 2 seconds before midnight.",
+    "src": "p.36"
+  },
+  {
+    "id": "L12-F35",
+    "lecture": "L12",
+    "q": "Define a mass extinction. How many have there been?",
+    "a": "Loss of > 75 % of organisms in a short time; five.",
+    "src": "p.37"
+  }
+]

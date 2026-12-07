@@ -1,0 +1,14 @@
+{
+  "course": "Fundamentals of Biology (ZEX108E), WS 2026/27, CZU Faculty of Environmental Sciences",
+  "guarantor": "prof. Mgr. Bohumil Mandák, Ph.D.",
+  "format": "Written test of 24 questions based only on the lectures (taken in a separate Moodle exam course)",
+  "credits": 6,
+  "terms": "3 exam terms per student; if you first come on the last listed term you do not get two more after failing",
+  "literature": "Alberts (2014) Molecular Biology of the Cell; 'almost exclusively lectures will be required'",
+  "unknown": [
+    "pass mark",
+    "time limit",
+    "question type"
+  ],
+  "src": "L01 [p.3-4]; UIS course catalogue"
+}

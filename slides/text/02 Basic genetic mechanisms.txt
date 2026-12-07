@@ -1,0 +1,504 @@
+
+--- page 1
+Basic genetics mechanisms DNA replication, transcription, translation
+DNA RNA protein
+DNA RNA
+￼
+￼
+￼
+￼
+￼
+TRANSCRIPTION TRANSLATION
+REPLICATION
+REPLICATION
+BACK TRANSCRIPTION
+building function
+catalytic function
+ENZYMES
+￼
+￼
+￼
+￼
+￼
+￼
+--- page 2
+DNA structure
+￼
+DNA is macromolecule
+Double helix
+Four nucleotides covalently bond
+Each single strand of DNA is a chain of four types of nucleotides
+￼
+deoxyribose sugar
+nucleobase
+phosphate
+￼
+￼
+￼
+ADENIN THYMIN
+CYTOSIN GUANIN
+ADENIN URACIL
+CYTOSIN GUANIN
+2 binds, in DNA
+3 binds, in DNA
+2 binds, in RNA
+3 binds, in RNA
+5‘-end
+3‘-end
+DNA strands have a
+directionality, and the
+different ends of a single
+strand are called the "3'
+(three-prime) end" and
+the "5' (five-prime) end".
+--- page 3
+DNA polymerase
+DNA polymerases are a family of ezymes that carry out all forms of DNA replication
+￼
+DNA polymerase adds a new strand of DNA
+by extending the 3' end of an existing
+nucleotide chain, adding new nucleotides
+matched to the template strand one at a time
+via the creation of phosphodiester bonds.
+DNA polymerases are highly accurate, with an
+intrinsic error rate of less than one mistake for
+every 107 nucleotides added. In addition, some
+DNA polymerases also have proofreading
+ability; they can remove nucleotides from the
+end of a growing strand in order to correct
+mismatched bases.
+--- page 4
+DNA replication
+DNA replication, like all biological polymerization processes, proceeds in three
+enzymatically catalyzed and coordinated steps:
+1) Iniciation– this process is initiated at particular points in the DNA, known as
+“origins“, which are targeted by initiator proteins. Once the origin has been located, these
+initiators recruit other proteins and form the pre-replication complex, which unwinds the
+double-stranded DNA.
+For a cell to divide, it must first replicate its DNA!!
+2) Elongation– once the two strands are separated, primase adds RNA primers to the
+template strands. The leading strand receives one RNA primer while the lagging strand
+receives several. The leading strand is continuously extended from the primer by a DNA
+polymerase with high processivity, while the lagging strand is extended discontinuously
+from each primer forming Okazaki fragments.
+3) Termination– the progress of the DNA replication fork is stopped or be blocked.
+￼
+--- page 5
+DNA replication
+1) Iniciation
+Certain proteins recognize and bind to the origin of replication and then allow the other proteins necessary for DNA
+replication to bind the same region.
+Two copies of an enzyme called helicase are among the proteins recruited to the origin. Each helicase unwinds and
+separates the DNA helix into single-stranded DNA.
+As the DNA opens up, Y-shaped structures called
+replication forks are formed. Because two
+helicases bind, two replication forks are formed at
+the origin of replication; these are extended in
+both directions as replication proceeds creating a
+replication bubble.
+There are multiple origins of replication on the
+eukaryotic chromosome which allow replication to
+occur simultaneously in hundreds to thousands of
+locations along each chromosome.
+￼
+--- page 6
+DNA replication
+1) Iniciation
+DNA Helicase– Also known as helix destabilizing enzyme. Helicase separates the two strands of DNA at the
+replication fork behind the topoisomerase.
+Single-Strand Binding (SSB)
+Proteins– Bind to ssDNA and
+prevent the DNA double helix
+from re-annealing after DNA
+helicase unwinds it, thus
+maintaining the strand
+separation, and facilitating the
+synthesis of the nascent strand.
+Topoisomerase– relaxes the DNA from its super-coiled nature.
+￼
+--- page 7
+DNA replication
+2) Elongation
+During elongation, an enzyme called DNA polymerase adds DNA nucleotides to the 3′ end of the newly synthesized
+polynucleotide strand.
+￼
+DNA polymerase cannot initiate new strand synthesis; it
+only adds new nucleotides at the 3′ end of an existing strand.
+All newly synthesized polynucleotide strands must be
+initiated by a specialized RNA polymerase called primase.
+Primase initiates polynucleotide synthesis and by creating a
+short RNA polynucleotide strand complementary to template
+DNA strand.
+This short stretch of RNA nucleotides is called the primer.
+Once RNA primer has been synthesized at the template DNA,
+primase exits, and DNA polymerase extends the new strand
+with nucleotides complementary to the template DNA.
+--- page 8
+DNA replication
+2) Elongation
+The Leading and Lagging Strands
+DNA polymerase can only synthesize new
+strands in the 5′ to 3′ direction. Therefore, the
+two newly-synthesized strands grow in
+opposite directions because the template
+strands at each replication fork are
+antiparallel.
+The “leading strand” is synthesized continuously toward the replication fork as helicase unwinds the template
+double-stranded DNA.
+The “lagging strand” is synthesized in the direction away from the replication fork and away from the DNA helicase
+unwinds. This lagging strand is synthesized in pieces because the DNA polymerase can only synthesize in the 5′ to 3′
+direction
+The pieces are called Okazaki fragments, and each fragment begins with its own RNA primer.
+￼
+--- page 9
+DNA replication
+3) Termination
+Eukaryotes initiate DNA replication at multiple points in the chromosome, so replication forks meet
+and terminate at many points in the chromosome.
+Because eukaryotes have linear chromosomes, DNA replication is unable to reach the very end of the chromosomes.
+Telomeres are regions of repetitive DNA close to the ends and help prevent loss of genes due to this shortening.
+Shortening of the telomeres is a normal process in somatic cells. This shortens the telomeres of the daughter DNA
+chromosome. As a result, cells can only divide a certain number of times before the DNA loss prevents further division.
+￼
+Within the germ cell line, which passes DNA to the next generation, telomerase extends the repetitive sequences
+of the telomere region to prevent degradation.
+2009 – Nobel price awarded for discovery of telomeres function and enzyme telomerase.
+--- page 10
+Proteosynthesis– transcription and translation
+DNA
+mRNA
+protein
+￼
+￼
+transcription
+translation
+Transcription is the first step of gene expression, in which a particular segment of DNA is copied into RNA (especially
+mRNA) by the enzyme RNA polymerase.
+RNA is later uses as an template for synthesis of a new
+protein.
+￼
+--- page 11
+RNA
+• D-ribosa
+• function– realization of genetic information –
+proteosynthesis
+• shape of the molecule – it has no conformation (except
+tRNA), it usually does not form a double-helical structure
+• nitrogen base – thymine is replaced by uracil
+• RNA
+ mRNA– arises during transcription
+ tRNA– it also has a three-dimensional shape
+ rRNA– it is involved in the construction of the ribosome
+along with proteins
+￼
+https://commons.wikimedia.org
+--- page 12
+Central dogma of molecular biology
+￼
+--- page 13
+Proteosynthesis– transcription
+1) RNA polymerase, together with
+one or more general
+transcription factors, binds to
+promoter DNA.
+2) RNA polymerase creates a
+transcription bubble, which
+separates the two strands of the
+DNA helix. This is done by
+breaking the hydrogen bonds
+between complementary DNA
+nucleotides.
+￼
+DNA mRNA
+￼
+transcription
+--- page 14
+Proteosynthesis– transcription
+Transcription– mRNA formation
+￼
+https://commons.wikimedia.org/wiki/File:Process_of_transcription_(130
+80846733).jpg#/media/File:Process_of_transcription_(13080846733).jpg
+1. Unwinding a double helix
+2. RNA polymerase attachment
+3. mRNA strand synthesis
+4. Double helix entanglement
+--- page 15
+Proteosynthesis– transcription
+￼
+Ribonucleotic sequence is determined by complementary base pairing
+Transcription from DNA to mRNA
+A –> U
+T –> A
+C –> G
+G –> C
+DNA: CAT – TCG – TTA – TAG
+mRNA: GUA – AGC – AAU – AUC
+--- page 16
+Proteosynthesis– transcription
+3) RNA polymerase adds RNA
+nucleotides (which are
+complementary to the
+nucleotides of one DNA strand).
+4) RNA sugar-phosphate
+backbone forms with assistance
+from RNA polymerase to form an
+RNA strand.
+￼
+RNA polymerase
+transcription bubble
+DNA template for
+RNA synthesis
+Ribonucleotide
+￼
+--- page 17
+￼
+￼
+￼
+Proteosynthesis– transcription
+Newly synthesised mRNA
+Ribonucleotide
+DNA template for
+RNA synthesis
+--- page 18
+Proteosynthesis– transcription
+5) Hydrogen bonds of the
+RNA–DNA helix break,
+freeing the newly
+synthesized RNA strand.
+￼
+RNA polymerase
+transcription bubble
+DNA template for
+RNA synthesis
+Ribonucleotide
+￼
+--- page 19
+Proteosynthesis– post-transcriptional modification
+Post-transcriptional modification or Co-transcriptional modification is the process in eukaryotic cells where
+primary transcript RNA (pre-mRNA) is converted into mRNA.
+DNA
+(in nucleus)
+Pre-mRNA
+(in nucleus)
+protein
+￼
+transcription translation
+￼
+mRNA
+(originated in
+nucleus,
+transported to
+cytoplasm)
+￼
+Post-
+transcriptional
+modification
+Modified mRNA is transporeted to cytoplasm and translate to proteins.
+--- page 20
+Exones and Intrones
+Eukaryote DNA contains exones (coding sequences) and intrones (non-coding sequences). Intron
+sequences are not translated to proteins.
+Whole DNA is transcribed to pre-mRNA including introns and exons
+RNA splicing is the process by which introns, regions of RNA that do not code for proteins, are removed from the pre-
+mRNA and the remaining exons connected to re-form a single continuous molecule.
+mRNA
+Exon Intron Intron Exon
+Exon
+￼
+￼
+￼
+RNA splicing
+--- page 21
+Exones and Intrones
+Eukaryote DNA contains exones (coding sequences) and intrones (non-coding sequences). Intron
+sequences are not translated to proteins.
+Whole DNA is transcribed to pre-mRNA including introns and exons
+mRNA
+Exon Intron Intron Exon
+Exon
+￼
+Exons connected to re-form a single continuous molecule
+RNA splicing is the process by which introns, regions of RNA that do not code for proteins, are removed from the pre-
+mRNA and the remaining exons connected to re-form a single continuous molecule.
+--- page 22
+Translation– from RNA to protein
+In translation, messenger RNA (mRNA) is decoded in a ribosome to produce a specific amino acid chain, or polypeptide.
+The polypeptide later folds into an active protein and performs its functions in the cell.
+Types of RNA
+tRNA
+(transfer RNA)
+rRNA
+(ribosomal RNA)
+mRNA
+(mesenger RNA)
+Transfers a
+specific amino
+acid to a growing
+polypeptide chain
+at the ribosomal
+site of protein
+synthesis during
+translation.
+In the cytoplasm,
+ribosomal RNA
+and protein
+combine to form
+a nucleoprotein
+called a
+ribosome.
+Carries information
+about a protein
+sequence to the
+ribosomes.
+￼
+￼
+￼
+--- page 23
+The code defines how sequences of nucleotide triplets, called codons, specify which
+amino acid will be added next during protein synthesis.
+Genetic code
+￼
+codon
+Translation– from RNA to protein
+--- page 24
+￼
+Translation– genetic code
+The genetic code is highly similar among all organisms
+and can be expressed in a simple table with 64 entries.
+￼
+--- page 25
+Translation– genetic code
+￼
+Codon - a triplet of mRNA bases encoding a
+particular amino acid
+Degenerated genetic code
+- attenuation of the effect of mutations
+The genetic code is non-overlapping
+- always reads from 5 ‘to 3‘
+The genetic code is universal
+--- page 26
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Thr
+Val
+Val Lys Ala
+Stop codon
+Gln
+Leu Ser
+Arg Pro
+Ser
+Cys Gln
+Gly
+Leu
+Translation– genetic code
+--- page 27
+￼
+￼
+￼
+￼
+￼
+Termination (stop) codon
+Iniciation (start) codon
+￼
+￼
+Phe– fenylalanin
+Leu – leucin
+Ile– isoleucin
+Met – methionin
+Val – valin
+Ser – serin
+Pro – prolin
+Thr– threonin
+Ala – alanin
+Tyr– tyrosin
+His – histidin
+Gln– glutamin
+Asn– asparagin
+Lys– lysin
+Asp– kyselina asparagová
+Glu– kyselina glutamová
+Cys– cystein
+Trp – tryptofan
+Arg – arginin
+--- page 28
+￼
+Translation– tRNA
+Transfer RNA (tRNA) molecules deliver amino acids to the ribosome,
+where ribosomal RNA (rRNA) then links amino acids together to
+form proteins.
+In translation, messenger RNA (mRNA) is decoded in a ribosome to
+produce a specific amino acid chain, or polypeptide. The
+polypeptide later folds into an active protein and performs its
+functions in the cell.
+The ribosome facilitates decoding by inducing the binding of
+complementary tRNA anticodon sequences to mRNA codons. The
+tRNAs carry specific amino acids that are chained together into a
+polypeptide as the mRNA passes through and is "read" by the
+ribosome.
+--- page 29
+￼
+Translation
+1) An enzyme caled aminoacyl tRNA
+synthetase (not shown) attaches
+amino acids to their corresponding
+tRNA molecules using energy from
+ATP. Each amino acids has its own
+tRNA molecule with the antikodon
+for that amino acid.
+￼
+--- page 30
+￼
+2) A small ribosomal subunit attaches
+itself to the 5‘ end of an mRNA
+strand.
+3) It moves along the mRNA until it
+finds a start codon (AUG). There the
+first tRNA and the large ribosomal
+subunit join it.
+Translation
+--- page 31
+￼
+4) Other tRNA with anticodons
+matching the mRNA codons fall into
+place in the ribosome.
+5) The first tRNA drops off its amino
+acid, breaks off and leaves to pick up
+another amino acid. The second
+moves over to make room for
+another tRNA.
+Translation
+--- page 32
+￼
+6) tRNA after tRNA drop off their
+amino acids. They form a chain of
+amino acids linked by peptide bonds.
+7) When the ribosome reaches a stop
+codon (UAA, UAG, UGA), it releases
+the finished polypeptide.
+Translation
+--- page 33
+Post-translational modification
+Post-translational modification (PTM) refers to the covalent and generally
+enzymatic modification of proteins following protein biosynthesis.
+Post-translational modifications can extend the chemical repertoire of the 20 standard amino acids by
+modifying an existing functional group or introducing a new one such as phosphate. Phosphorylation is a
+very common mechanism for regulating the activity of enzymes and is the most common post-translational
+modification
+--- page 34
+￼
+Post-translational modification

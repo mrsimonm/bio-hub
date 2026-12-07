@@ -1522,30 +1522,31 @@ function show(h){
     if(v==="review")review();if(v==="start")progress();if(v==="games")gamesInit();if(v==="mastery")masteryInit();
     S.last=t.id+(v==="start"?"":"-"+v);save();
     contBar(t,v);
+    if(window.GEOSlides)GEOSlides.update(t);
     return;
   }
   var stm=/^study-([a-z0-9]+)$/.exec(h);
   if(stm&&window.GEOPath&&(GEO.course.paths||[]).indexOf(stm[1])>=0){
-    CUR=null;document.body.setAttribute("data-topic","home");el("contbar").hidden=true;
+    CUR=null;document.body.setAttribute("data-topic","home");if(window.GEOSlides)GEOSlides.update(null);el("contbar").hidden=true;
     drawTabs(null,"");showView("path");GEOPath.open(stm[1]);el("foot").innerHTML="";
     return;
   }
   var aps=/^ap-([a-z0-9]+)$/.exec(h)&&window.GEOApply&&GEOApply.setById(h.slice(3));
   if(aps){
     if(aps.topic&&GEO.byId[aps.topic]){location.replace("#"+aps.topic+"-apply");return}
-    CUR=null;document.body.setAttribute("data-topic","home");el("contbar").hidden=true;
+    CUR=null;document.body.setAttribute("data-topic","home");if(window.GEOSlides)GEOSlides.update(null);el("contbar").hidden=true;
     drawTabs(null,"");showView("apply");window.scrollTo(0,0);GEOApply.openSet(aps.id);el("foot").innerHTML="";
     return;
   }
   if(h.indexOf("test-")===0){
-    CUR=null;document.body.setAttribute("data-topic","home");
+    CUR=null;document.body.setAttribute("data-topic","home");if(window.GEOSlides)GEOSlides.update(null);
     el("contbar").hidden=true;
     drawTabs(null,"home");showView("test");window.scrollTo(0,0);
     renderTestView(h.slice(5));el("foot").innerHTML="";
     return;
   }
   if(["exam","review","dict"].indexOf(h)<0)h="home";
-  CUR=null;document.body.setAttribute("data-topic","home");
+  CUR=null;document.body.setAttribute("data-topic","home");if(window.GEOSlides)GEOSlides.update(null);
   el("contbar").hidden=true;
   drawTabs(null,h);showView(h);window.scrollTo(0,0);
   if(h==="home")renderHome();

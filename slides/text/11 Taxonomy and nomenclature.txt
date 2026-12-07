@@ -1,0 +1,654 @@
+
+=== SLIDE 1 ===
+Taxonomy and
+nomenclature
+Jan Růžička,
+e-mail: ruzickajan@fzp.czu.cz
+￼
+Karl von Linné / Carolus Linnaeus
+Tree of life
+￼
+￼
+=== SLIDE 2 ===
+Lecture
+Taxonomy
+Description, identification,
+nomenclature, classification
+Nomenclature
+Binominal nomenclature
+Priority, availability, typification,
+homonymy, synonymy
+￼
+=== SLIDE 3 ===
+Taxonomy
+Science of classification– of living and extinct organisms
+From Greek: taxis (arrangement) and nomos (law)
+Description, identification,
+nomenclature, and
+classification of organisms
+Grouping and naming organisms
+Usually hierarchical
+￼
+=== SLIDE 4 ===
+Taxonomy
+Human obsession to classify objects around them!
+Reasons in biology?
+To help us organise all the
+millions of species we discover!
+Name species, based on
+a standard method (international)
+￼
+Books on this topics!
+￼
+=== SLIDE 5 ===
+Taxonomy
+Carolus Linnaeus (1707 – 1778)
+Swedish biologist
+Developed 7-level (taxa)
+classification system,
+based on similarities
+between organisms
+Each level gets more specific
+￼
+￼
+￼
+=== SLIDE 6 ===
+Taxonomy
+plants
+￼
+Specific endings
+=== SLIDE 7 ===
+Taxonomy
+animals
+￼
+=== SLIDE 8 ===
+Taxonomy
+Description
+Assign features:
+describe characters
+￼
+Character– a feature
+(body colour)
+Character state–
+forms of character
+(orange or black)
+￼
+￼
+=== SLIDE 9 ===
+￼
+Taxonomy
+Identification– keys
+Textual:
+(usually dichotomous)
+1 Trees ..…………………… 2
+- Herbs ……….……………. 3
+2 Leaves simple… species 1
+- Leaves compound…. sp. 2
+3 Flowers red…… species 3
+- Flowers white… species 4
+Pictorial:
+=== SLIDE 10 ===
+Taxonomy
+Classification
+Placing objects (living forms) into some
+type of order
+Taxon– a taxonomic group (plural = taxa)
+Types of classification:
+Intuitive (bats as part of birds
+– also able to fly!)
+Phenetic (based on overal similarity)
+Cladistic (based on shared advanced chars)
+￼
+￼
+=== SLIDE 11 ===
+Taxonomy
+Problems with phenetic classification:
+Can be arbitrary
+Try to
+classify
+these!
+￼
+=== SLIDE 12 ===
+Taxonomy
+Phylogenetic classification
+Based on known
+(inferred)
+evolutionary
+history
+￼
+=== SLIDE 13 ===
+￼
+Taxonomy
+Phylogenetic classification
+1– synapomophy for
+Taxa A – C
+Apomorphy– newly evolved, derived feature (character
+state)
+Synapomophy– derived state for a lineague
+￼
+￼
+1
+=== SLIDE 14 ===
+Taxonomy
+Phylogenetic classification
+(Feathers– autapomorphy for birds + related dinosaurs)
+￼
+￼
+=== SLIDE 15 ===
+Phylogenetic classification
+(autapomorphies for different
+vertebrate taxa)
+Taxonomy
+￼
+e.g., fur is a synapomorphy for
+platypus, kangaroo and elephant
+￼
+￼
+e.g., fur is a synapomorphy
+for mouse, chimanzee and human
+￼
+Different set of taxa!
+=== SLIDE 16 ===
+Phylogenetic classification
+Taxonomy
+e.g., presence of amniotic egg is
+a synapomorphy for turtles and leopards
+￼
+TAXA
+Leopard
+Tuna
+Vertebral column
+(backbone)
+Hinged jaws
+Four walking legs
+Amniotic (shelled) egg
+Hair
+(a) Character tabe
+Hair
+Hinged jaws
+Vertebral
+column
+Four walking legs
+Amniotic egg
+(b) Phylogenetic tree
+Salamander
+Leopard
+Turtle
+Lamprey
+Tuna
+Lancelet
+(outgroup)
+0
+0 0
+0
+0
+0
+0 0
+0
+0
+0 0
+0 0 0 1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+￼
+￼
+=== SLIDE 17 ===
+Phylogenetic
+classification
+Taxonomy
+￼
+￼
+Parsimony analysis
+morphological characters
+of beetles
+real example
+=== SLIDE 18 ===
+Taxonomy
+Homology
+similarity resulting from
+common ancestry
+Problem:
+Homoplasy– similarity
+due to reversal
+or convergence
+￼
+￼
+￼
+e.g., spines of
+cacti and euphorbs
+Forelimb bones of human, cat, delphin and bat
+=== SLIDE 19 ===
+Taxonomy
+Homoplasy–
+convergent evolution
+￼
+￼
+Not closely
+related!
+￼
+cacti euphorbs
+=== SLIDE 20 ===
+￼
+Taxonomy
+Homoplasy– reversal: reduction
+of eyes, depigmentation etc.
+Not
+closely
+related!
+Dytiscidae– water beetles Carabidae– ground beetles
+￼
+￼
+Leiodidae– small carrion beetles
+=== SLIDE 21 ===
+Taxonomy
+￼
+Comparison of phylogenetic and phenetic classification
+=== SLIDE 22 ===
+Nomenclature
+Rules, how to deal with biological names
+End-users: mostly names of species,
+genera, families (but also higher ranks)
+slightly different rules for plants (incl.
+fungi) and animals!
+Why: to promote stability in using names
+￼
+=== SLIDE 23 ===
+Nomenclature
+Binominal nomenclature
+(two + names)
+Species level:
+two names to identify
+an organism
+Genus name: capitalized
+Species name: never capitalized both usually italicized
+￼
+Homo sapiens
+Bubo bubo
+Artemisia vulgaris
+=== SLIDE 24 ===
+Nomenclature
+Species name (binominal):
+Botany:
+Artemisia vulgaris L. (author name, abbreviated, without a year
+of description)
+A. vulgaris L. (genus name abbreviated)
+Artemisia montana (Nakai) Pamp.
+(originally described in different genus by T. Nakai, later combined
+in the genus Artemisia L. by R. Pampanini in 1930)
+Asteraceae (family name; higher taxa also in italics)
+￼
+Artemisia
+vulgaris
+=== SLIDE 25 ===
+Nomenclature
+Species name (binominal):
+Zoology:
+Homo sapiens Linnaeus, 1758 (author, a year of description)
+Homo sapiens sapiens L. (subspecies, author abbreviated)
+Homo (Homo) sapiens Linnaeus (subgenus)
+H. sapiens Linnaeus, 1758 (genus name abbreviated)
+Pan troglodytes (Blumenbach, 1775)
+(originally described as Simia troglodytes, now in different genus –
+adding brackets around author + year) (addition author not mentioned)
+Both in Hominidae (family name; higher taxa not in
+italics– this is just conventional!)
+￼
+￼
+Homo sapiens Pan troglodytes
+=== SLIDE 26 ===
+Nomenclature– starting points:
+￼
+￼
+1753:
+Botany, mycology
+1758:
+Zoology
+￼
+Carolus Linnaeus
+(1707 – 1778)
+adoption of binominal
+nomenclature
+=== SLIDE 27 ===
+Nomenclature
+Nomenclature codes– more than a single code:
+Algae, plants, fungi: International Code of Nomenclature for
+algae, fungi, and plants (ICN),
+last version: 2017 (Shenzhen Code)
+Animals: International Code of Zoological Nomenclature (ICZN),
+last version: 1999
+Bacteria, Archaea: International Code of Nomenclature of
+Prokaryotes (ICNP), last version: 2015
+Etc. (cultivated plants, viruses, plant associations)
+=== SLIDE 28 ===
+Nomenclature
+Universal codes for all organisms:
+Biocode (draft 1997, revised version 2011) – to harmonize
+terminology (between botany, zoology and bacteriologists)
+Phylocode (draft 1998): phylogenetic nomenclature
+instead of the traditional Linnaean nomenclature (that is, it
+requires phylogenetic definitions as a "type" attached to
+every name, and does not contain mandatory ranks)
+￼
+=== SLIDE 29 ===
+Nomenclature
+Nomenclature only follows taxonomy!
+Taxonomy– classification of taxa in biology (Science)
+Nomenclature– how to deal /change
+names, if necessary (Tool)
+Basic principles:
+Priority, availability, typification, homonymy, synonymy
+=== SLIDE 30 ===
+Nomenclature
+Priority
+Simple: first (oldest) name applied to a taxon will be used
+[published after 1753 (plants) or 1758 (animals)]
+Later described taxa, which are classified in the same genus
+and which are considered identical are junior synonyms!
+Only the oldest name is used for the taxon.
+=== SLIDE 31 ===
+Nomenclature
+Priority – example:
+Pyrochroa japonica Heyden, 1879 [older]
+[later Blair (1914) combined as Pseudopyrochroa
+japonica (Heyden, 1879)]
+Schizotus gibbifrons Lewis, 1887 [younger]
+[later Blair (1914) combined as Pseudopyrochroa
+gibbifrons (Lewis, 1887)]
+Young (2014): both taxa are identical: names are synonyms:
+P. gibbifrons is junior synonymy of P. japonica
+￼
+P. japonica
+=== SLIDE 32 ===
+Nomenclature
+Availability
+work published after 1753 (for plants) and 1758 (for animals)
+use consistently binominal nomenclature (referring to
+species),
+exclusive use of Latin alphabet (mülleri-> muelleri atd.)
+conventional print on paper (after 2012)
+CD-ROM (only between 1985 – 2013), deposited in libraries
+Online (after 1 Jan 2013), registred in Zoobank (include LSID
+number), simultaneously archived (e.g., BioTaxa.org, PubMed)
+￼
+￼
+=== SLIDE 33 ===
+Nomenclature
+Typification
+Species-group names:
+Holotype (or syntypes in the past)
+Specimen(s), deposited in a museum
+(botany: also illustration)
+Genus-group names:
+Type species
+Family-group names:
+Type genus
+￼
+Holotype of Pteroloma harmandi
+Portevin, 1903 (now in Apteroloma),
+(deposited in Nat. Hist. Mus. Paris)
+=== SLIDE 34 ===
+Nomenclature
+Homonymy
+not possible to apply the same name to different taxa
+senior homonym: the available name (has priority)
+junior synonymy: a preoccupied name (not in use) because
+of priority reasons (younger)
+difference of 1 letter is enough:
+Laridae (Aves) and Larridae (Hymeno-
+ptera) are not homonyms
+￼
+￼
+=== SLIDE 35 ===
+￼
+Nomenclature
+Homonymy
+example of homonyms:
+Helophorus sibiricus (Motschulsky, 1860)
+(in use, senior homonym)
+Mesohelophorus sibiricus Ponomarenko, 1977
+(Fikáček et al. (2012): transferred into Helophorus;
+become junior homonym: needs a new
+replacement name: H. paleosibiricus Fikáček,
+Prokin, Angus, Ponomarenko, Yue, Ren & Prokop, 2012
+￼
+Helophorus sibiricus
+(Motschulsky, 1860)
+Mesohelophorus sibiricus
+Ponomarenko, 1977
+=== SLIDE 36 ===
+Nomenclature
+Homonymy
+Can be duplicated between bacteria, plants and animals:
+￼
+￼
+Iris Linnaeus (Iridaceae, plants) Iris Saussure, 1869 (Trachodidae, Mantodea, animals)
+Iris
+=== SLIDE 37 ===
+Nomenclature
+Homonymy
+Can be duplicated between bacteria, plants and animals:
+Bacillus Cohn, 1872 (Bacillaceae, bacteria) Bacillus Le Peletier & Serville, 1827 (Bacillidae,
+Phasmatodea [stick insects], animals)
+￼
+￼
+Bacillus
+=== SLIDE 38 ===
+Nomenclature– scientific names
+Vernacular names: different in
+different languages (pes, dog,
+die Hund, собака, कु त्ता, 狗 etc.)
+Scientific names– derived from
+Latin, Greek, modern languages
+Latin: Canis– dog,
+africanus– African,
+Greek: arctos– bear
+aromatica– aromatic
+￼
+=== SLIDE 39 ===
+Derived from modern languages: e.g.,
+Jentozkus Vít, 1977; Tohlezkus Vít, 1977
+￼
+Nomenclature– scientific names
+￼
+￼
+Just try it!
+Try this!
+=== SLIDE 40 ===
+Derived from modern languages: e.g.,
+Bezesporum Fikáček et al., 2022
+Nomenclature– scientific names
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 41 ===
+Nomenclature– scientific names
+Curious and funny names in zoology:
+genus Aa Baker, 1940 (a mollusc) [short]
+genus Yamagutiplectognathotrema Parukhin, 1977 [long]
+genus Aaadonta Solem, 1976 (a snail)
+genus Zyzzyxdonta Solem, 1976 (a snail) [opposite charactes]
+genus Oops Agassiz, 1846 (a spider)
+genus This McAlpine, 1991 (a fly);
+(Greek θίς (thís) = sea shore, living there)
+[McAlpine has a poster on his office door with an
+illustration of the fly and a quote below „Look at This!“]
+(Trematoda)
+￼
+Coelopidae
+￼
+Aaadononta
+=== SLIDE 42 ===
+Curious and funny names in zoology:
+Parastratiosphecomyia stratiosphecomyioides
+Brunetti, 1923 (a fly) (Diptera: Stratiomyidae)
+[longest name?, 42 characters]
+Etymology:
+genus: near soldier wasp-fly,
+species: wasp fly-like
+(mimeting sand wasps)
+￼
+Nomenclature– scientific names
+￼
+￼
+Brunetti
+Diptera:
+Parastratiosphecomyia
+stratiosphecomyioides
+Sphecidae
+(Hymenoptera)
+=== SLIDE 43 ===
+Curious and funny names in biology:
+Myxococcus llanfairpwllgwyngyllgogery-
+chwyrndrobwllllantysiliogogogochensis
+Chambers, Sparks, Sydney,
+Livingstone, Cookson & Whitworth,
+2020 (predatory soil bacteria)
+[longest name?, 64 characters]
+Etymology: species: named after
+a Welch village (longest name?)
+Nomenclature– scientific names
+￼
+￼
+SEM
+=== SLIDE 44 ===
+Nomenclature– scientific names
+genus Agra– tropical carabid beetles (Amazonia),
+>600 named species (and many unnamed)
+Terry Erwin (1940–2020, Smithsonian Institution):
+named about half of the species
+Agra cadabra Erwin, 1986 [abrakadabra]
+Agra vation Erwin, 1983 [aggravation]
+Agra phobia Erwin, 198? [agoraphobia]
+Agra schwarzeneggeri Erwin, 2002 [markedly
+developed '(biceps-like)' middle femora of the males]
+￼
+￼
+Agra
+Terry
+Erwin
+=== SLIDE 45 ===
+￼
+Nomenclature– scientific names
+Curious names in mycology:
+Spongiforma squarepantsii Desjardin, Peay & T.D. Bruns
+(2011, Malaysia)
+Boletaceae
+￼
+￼
+(Spongebob
+v kalhotách)
+SpongeBob
+SquarePants
+=== SLIDE 46 ===
+Nomenclature– scientific names
+Curious names in zoology:
+Agathidium vaderi Miller & Wheeler, 2005
+￼
+￼
+￼
+￼
+Darth Vader
+Coleoptera: Leiodidae
+￼
+￼
+=== SLIDE 47 ===
+￼
+￼
+(S California,
+Mexico)
+￼
+Nomenclature– scientific names
+Curious names in zoology:
+Neopalpa donaldtrumpi Vazrick Nazari, 2017
+￼
+￼
+Lepidoptera: Gelechiidae
+￼
+￼
+=== SLIDE 48 ===
+￼
+(Sao Paulo,
+Brazil)
+Nomenclature– scientific names
+Curious names in zoology:
+Daimophyllon dio
+Moreno et al., 2025
+"leafdwelling
+demon"
+￼
+Coleoptera: Staphylinidae
+￼
+The species epithet ‘dio’ …
+refers to the heavy metal
+band Dio, founded by Ronnie
+James Dio (1942–2010), who
+popularised the ‘devil horns’
+hand gesture in heavy metal
+culture.
+The name ‘Daimophyllon’ is derived from two Greek
+words: daimonion meaning ‘demon’ … and phyllon
+(φύλλον), meaning‘leaf’, referencing its habitat in
+leaf litter where it was collected. Thus, the name can
+be translated as ‘leafdwelling demon’
+.
+=== SLIDE 49 ===
+￼
+￼
+(Sao Paulo,
+Brazil)
+Nomenclature– scientific names
+Curious names in zoology:
+Daimophyllon ozzyosbournei
+Moreno et al., 2025
+￼
+Coleoptera: Staphylinidae
+The species epithet
+‘ozzyosbournei‘ honours the
+late British musician Ozzy
+Osbourne (1948–2025),
+legendary singer of the
+heavy metal band Black
+Sabbath, known as the
+‘Prince of Darkness’
+.
+￼
+=== SLIDE 50 ===
+￼
+(Brazil,
+cave)
+Nomenclature– scientific names
+Curious names in zoology:
+Copelatus smaug
+Martins et al., 2026
+Smaug the Golden
+Coleoptera: Dytiscidae
+The species is named after
+Smaug the Golden, the last
+of the great dragons of
+Middle-earth and the
+main antagonist of J. R. R.
+Tolkien’s The Hobbit.
+￼
+=== SLIDE 51 ===
+Conclusions
+Taxonomy
+cladistic classification preferred
+modern classification not available for many groups
+Nomenclature
+Complex rules
+Ask taxonomist for an advice when publishing names
+(even in ecology papers!)

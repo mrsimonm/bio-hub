@@ -1,0 +1,290 @@
+
+--- page 1
+Cell cycle and cell division
+--- page 2
+How cells reproduce?
+• Cells reproduce by duplication and division
+• Cell cycle
+• Main task: to pass the genetic information into the daughter
+cell
+• Replication of the cells genetic information
+• Distribution of the copies of genetic information into the
+daughter cells
+• Duplication of the cell organelles and macromolecules to
+maintain the cell size in the next generation of cells
+• Coordination of cell growth and division
+--- page 3
+Cell cycle
+• The most basic function of the cell cycle is to duplicate the
+vast amount of DNA in the chromosomes and segregate the
+copies into two genetically identical daughter cells
+• Two major phases
+• S phase
+– chromosome duplication (DNA Synthesis)
+• M phase
+– chromosome segregation and cell division (Mitosis)
+– nuclear division (mitosis)
+– cytoplasmatic division (cytokinesis)
+--- page 4
+￼
+￼
+--- page 5
+￼
+Interphase
+• The time between two mitoses
+• Cells require more time to grow than they need for
+chromosome duplication and division
+• Gap phases
+• Eukaryotic cell cycle has four phases
+--- page 6
+Gap phases
+• Allow cell grow
+• Provide time for the cell to monitor the internal and external
+environment to ensure that conditions are suitable for S
+phase and meiosis
+• G1 phase
+– unfavorable conditions = transition to G0 phase
+– favorable conditions = transition to start point where cells are
+committed to DNA replication
+• G2 phase
+– favorable conditions = transition to meiosis
+--- page 7
+Regulation of cell cycle
+• Cell cycle control system
+• In case of unfavorable conditions delays the start of the next
+phase
+• Based on a connected series of biochemical switches, each of
+which initiates a specific cell-cycle event
+• Launch events in a complete, irreversible fashion
+• Operates effectively under a variety of conditions and even if
+some components fail
+• Highly adaptable and can be modified to suit specific cell
+types or to respond to specific intracellular or extracellular
+signals
+--- page 8
+Regulation of cell cycle
+• At each of the three major nodes
+• Start (late G1)
+– cell cycle entry
+– chromosome duplication
+• G2/M transition
+– early mitotic phases
+• Meta-to-anaphase
+– completion of mitosis
+• The cell cycle stops in these
+points, in case problems are
+detected
+￼
+--- page 9
+Cyclin dependent kinases (Cdk)
+• Enzymes able phosphorylate different target proteins
+• Their activities rise and fall as the cell progresses through the
+cycle, leading to cyclical changes in the phosphorylation of
+intracellular proteins that initiate or regulate the major events
+of the cell cycle
+• Cyclical changes in Cdk activity are controlled by regulatory
+proteins known as cyclins
+--- page 10
+Cyclins
+• Undergo a cycle of synthesis and degradation in each cell
+cycle
+• Four types
+– defined by the stage of the cell cycle at which they bind Cdks
+• Activate Cdks and direct them to specific proteins
+• Each cyclin–Cdk complex phosphorylates a different set of
+substrate proteins
+--- page 11
+Cyclins
+1. G1/S-cyclins
+• Triggers the cell cycle entry in the start point
+• Level decreases in S phase
+￼
+--- page 12
+Cyclins
+2. S-cyclins
+• Bind Cdks soon after progression through start
+• Stimulates chromosome duplication
+• High level until meiosis, regulates some functions during early stages of
+meiosis
+--- page 13
+Cyclins
+3. M-cyclins
+• Activate Cdks that stimulate entry into mitosis at the G2/M transition
+• Level falls in mid mitosis
+--- page 14
+Cyclins
+4. G1-cyclins
+• Helps the activity of G1/S cyclins
+--- page 15
+Cyclins
+The metaphase-to-anaphase transition is not cyclin dependent,
+it is regulated by a different protein complex APC/C
+--- page 16
+S phase
+• Chromosome duplication
+– replication of DNA
+– replication of protein structures
+Main challenges:
+1. Replicate the DNA without errors
+– reparatory mechanisms
+2. Replicate the DNA only once per cycle
+– each nucleotide in the genome should be copied only once
+– licensing of replication origin
+--- page 17
+￼
+In G1 phase
+• inactivated helicase is bind to
+the replication origin
+• The prereplicative complex is
+formed.
+In S phase
+• S-Cdk activates the helicase
+• replication begins
+• the helicase is removed
+• the replication origin could
+not be used again, because
+the DNA could not be
+unfolded without helicase
+--- page 18
+S phase
+• At the end of the S phase each replicated chromosome consists
+of a pair of identical sister chromatids glued together along their
+length
+• Cohesin
+– large protein complex
+– deposited in many locations along the sister chromatids during S phase
+￼
+--- page 19
+Mitosis
+• Separation and segregation of the sister chromatids (mitosis)
+• The split of the cell into two daughter cells (cytokinesis)
+• There are five stages of the mitosis described based on the
+chromosome behavior observed by microscopy:
+1. prophase
+2. prometaphase
+3. metaphase
+4. anaphase
+5. telophase
+--- page 20
+￼
+Prophase
+• Chromosome condensation
+• The mitotic spindle assembles (outside the nucleus), between
+the two centrosomes
+￼
+--- page 21
+Prometaphase
+• Nuclear envelope breaks down
+• Chromosomes attached to the spindle via their kinetochores
+￼
+￼
+--- page 22
+Metaphase
+• Chromosomes align at the equator of the spindle
+• Sister chromatids are attached to the opposite poles of the
+spindle
+￼
+￼
+--- page 23
+￼
+Anaphase
+• Sister chromatids separate and each are pulled to the opposite
+poles
+• Movement of the chromatids is caused by shortening of the
+kinetochore microtubule and movement of spindle poles
+￼
+--- page 24
+￼
+The movement of the spindle poles and kinetochore
+microtubule shortening during anaphase
+--- page 25
+￼
+metaphase anaphase
+--- page 26
+Telophase
+• The daughter chromosomes reach the spindle poles and
+decondense
+• Nuclear envelopes are formed around each chromosome set
+• Division of cytoplasm begins by contraction of the contractile
+ring of actin and myosin filaments
+￼
+￼
+--- page 27
+Cytokinesis
+• Two daughter cells are created
+￼
+￼
+--- page 28
+Meiosis
+• Sexual reproduction require production of specialized cells
+(gametes)
+• Cell division and reduction of the chromosome number
+• Chromosome duplication is followed by two rounds of
+segregation
+• Mitosis I
+– the homologous chromosomes are segregated towards the poles of the
+mitotic spindle
+• Mitosis II
+– the sister chromatids are separated in the anaphase
+--- page 29
+￼
+￼
+--- page 30
+￼
+Bivalent
+• The homologous
+chromosomes (one
+inherited from father one
+from mother) are tightly
+attached together in
+prophase I
+• Each chromosome from the
+pair is formed by two sister
+chromatids
+• Homolog pairs are then
+locked together by
+homologous recombination
+• Exchange of large portions
+of DNA - crossover
+--- page 31
+￼
+Prophase I
+• Five stages based on morphology of chromosome pairing
+• Leptotene, zygotene, pachytene, diplotene, diakinesis
+--- page 32
+Prophase I
+Leptotene
+• Chromosomes become condensed
+• Chromosome pairing begins
+• Recombination begins
+--- page 33
+Prophase I
+Zygotene
+• Synaptonemal complex begins to assembled
+• Recombination events are occuring
+--- page 34
+Prophase I
+Pachytene
+• Synaptonemal complex is completed
+• Homologs synapsed along their entire length
+• Could last for long time (several days)
+--- page 35
+Prophase I
+Diplotene
+• Synaptonemal complex is disassembled
+• Condensation and shortening of chromosomes
+• Cross overs could be seen as interhomolog connections
+(chiasmata)
+--- page 36
+￼
+￼
+￼
+￼
+￼
+￼
+Chiasmata
+￼
+--- page 37
+￼
+--- page 38
+￼

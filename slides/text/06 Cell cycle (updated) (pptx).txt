@@ -1,0 +1,120 @@
+--- ppt/slides/slide1.xml
+ 
+ Cell cycle and cell division 
+--- ppt/slides/slide2.xml
+ 
+ How cells reproduce? Cells reproduce by duplication and division Cell cycle Main task: to pass the genetic information into the daughter cell Replication of the cell genetic information Distribution of the copies of genetic information into the daughter cells Duplication of the cell organelles and macromolecules to maintain the cell size in the next generation of cells Coordination of cell growth and division 
+--- ppt/slides/slide3.xml
+ 
+ Cell cycle The most basic function of the cell cycle is to duplicate the total amount of DNA in the chromosomes and segregate the copies into two genetically identical daughter cells Two major phases S phase chromosome duplication (DNA S ynthesis) M phase chromosome segregation and cell division ( M itosis) nuclear division (mitosis) cytoplasmatic division (cytokinesis) 
+--- ppt/slides/slide4.xml
+ 
+ 
+--- ppt/slides/slide5.xml
+ 
+ Interphase The time between two mitoses Cells require more time to grow than they need for chromosome duplication and division Gap phases Eukaryotic cell cycle has four phases 
+--- ppt/slides/slide6.xml
+ 
+ Gap phases Allow cell grow Provide time for the cell to monitor the internal and external environment to ensure that conditions are suitable for S phase and m itosis G 1 phase unfavorable conditions = transition to G 0 phase In G₁, the cell evaluates nutrient availability, growth signals, cell size, and DNA status. Depending on the cell type, it may proceed past the restriction point, temporarily or permanently enter G₀, differentiate, or, in the event of severe damage, activate senescence or apoptosis. favorable conditions = transition to start point where cells are committed to DNA replication G 2 phase favorable conditions = transition to m itosis 
+--- ppt/slides/slide7.xml
+ 
+ Regulation of cell cycle Cell cycle control system In case of unfavorable conditions delays the start of the next phase Based on a connected series of biochemical switches, each of which initiates a specific cell-cycle event Launch events in a complete, irreversible fashion Operates effectively under a variety of conditions and even if some components fail Highly adaptable and can be modified to suit specific cell types or to respond to specific intracellular or extracellular signals 
+--- ppt/slides/slide8.xml
+ 
+ Regulation of cell cycle At each of the three major nodes Start (late G 1 ) cell cycle entry chromosome duplication G 2 /M transition early mitotic phases Meta-to-Anaphase completion of mitosis The cell cycle stops at these points, in case problems are detected 
+--- ppt/slides/slide9.xml
+ 
+ Cell cycle regulation what is controlled G₁/S: environment, growth signals and DNA damage, G₂/M: completion of replication and integrity of DNA,metaphase /anaphase: correct attachment of kinetochores and tension between sister chromatids. 
+--- ppt/slides/slide10.xml
+ 
+ Cyclin dependent kinases ( Cdk ) Enzymes able phosphorylate different target proteins Their activities rise and fall as the cell progresses through the cycle, leading to cyclical changes in the phosphorylation of intracellular proteins that initiate or regulate the major events of the cell cycle Cyclical changes in Cdk activity are controlled by regulatory proteins known as cyclins 
+--- ppt/slides/slide11.xml
+ 
+ Cyklin-dependentní kinázy ( Cdk ) Cyclin-dependent kinases (CDKs)  Enzymes capable of phosphorylating various target proteins Their activity changes during the cell cycle, leading to cyclic changes in the phosphorylation of cellular proteins that initiate or regulate major events of the cell cycle. Cyclic changes in Cdk activity are controlled by regulatory proteins known as cyclins Did you know? CDKs do not use ATP itself. The active substrate of kinases is usually the Mg-ATP complex. Mg²⁺ partially compensates for the negative charges of the phosphates and helps orient ATP in the active site of the enzyme. style.visibility 
+--- ppt/slides/slide12.xml
+ 
+ Cyclins Undergo a cycle of synthesis and degradation in each cell cycle Four types defined by the stage of the cell cycle at which they bind Cdks Activate Cdks and direct them to specific proteins Each cyclin– Cdk complex phosphorylates a different set of substrate proteins 
+--- ppt/slides/slide13.xml
+ 
+ Cyclins G 1 /S-cyclins Triggers the cell cycle entry in the start point Level decreases in S phase 
+--- ppt/slides/slide14.xml
+ 
+ Cyclins 2. S-cyclins Bind Cdks soon after progression through start Stimulates chromosome duplication High level until meiosis, regulates some functions during early stages of meiosis 
+--- ppt/slides/slide15.xml
+ 
+ Cyclins 3. M-cyclins Activate Cdks that stimulate entry into mitosis at the G 2 /M transition Level falls in mid mitosis 
+--- ppt/slides/slide16.xml
+ 
+ Cyclins 4. G 1 -cyclins Helps the activity of G1/S cyclins 
+--- ppt/slides/slide17.xml
+ 
+ Cyclins The metaphase-to-anaphase transition is not cyclin dependent, it is regulated by a different protein complex APC/C ( Anaphase-promoting complex  - cyclosome  ) The APC/C is a large complex of 11–13 subunit proteins . The transition from metaphase to anaphase is triggered by the ubiquitin-ligase complex APC/C–Cdc20. This tags securin and some mitotic cyclins for degradation. The released separase then cleaves cohesin , allowing the separation of sister chromatids. 
+--- ppt/slides/slide18.xml
+ 
+ S phase Chromosome duplication replication of DNA replication of protein structures Main challenges: Replicate the DNA without errors reparatory mechanisms Replicate the DNA only once per cycle each nucleotide in the genome should be copied only once licensing of replication origin Did you know? The cell separates the "permission" of replication in G₁ from its initiation in S phase. Therefore, the same origin cannot be licensed again during a single cycle. 
+--- ppt/slides/slide19.xml
+ 
+ In G1 phase inactivated helicase is bind to the replication origin The prereplicative complex is formed. In S phase S- Cdk activates the helicase replication begins the helicase is removed the replication origin could not be used again, because the DNA could not be unfolded without helicase 
+--- ppt/slides/slide20.xml
+ 
+ S phase At the end of the S phase each replicated chromosome consists of a pair of identical sister chromatids glued together along their length Cohesin large protein complex deposited in many locations along the sister chromatids during S phase. Cohesin is a circular complex of SMC family proteins that ensures the cohesion of sister chromatids from S phase to anaphase. It is also important for spatial organization of chromatin and DNA repair. 
+--- ppt/slides/slide21.xml
+ 
+ Mitosis Separation and segregation of the sister chromatids (mitosis) The split of the cell into two daughter cells (cytokinesis) There are five stages of the mitosis described based on the chromosome behavior observed by microscopy: prophase prometaphase metaphase anaphase telophase 
+--- ppt/slides/slide22.xml
+ 
+ Prophase Chromosome condensation T he mitotic spindle assembles (outside the nucleus), between the two centrosomes Condensin complexes ensure chromosome condensation Cohesin still holds sister chromatids together. 
+--- ppt/slides/slide23.xml
+ 
+ Prometaphase Nuclear envelope breaks down Chromosomes attached to the spindle via their kinetochores – large protein assemblies connecting chromosomes Centromere connected to the centrosome at the spindle pole via kinetochore (protein structure in centromeres ) Microtubules attach to kinetochores by dynamic search by the polymerization or depolymerization Misattachments must be repaired before anaphase. 
+--- ppt/slides/slide24.xml
+ 
+ Metaphase Chromosomes align at the equator of the spindle Sister chromatids are attached to the opposite poles of the spindle The spindle checkpoint not only verifies the position of chromosomes, but also the correct attachment of kinetochores to microtubules. 
+--- ppt/slides/slide25.xml
+ 
+ Anaphase Sister chromatids separate and each are pulled to the opposite poles Movement of the chromatids is caused by shortening of the kinetochore microtubule and movement of spindle poles 
+--- ppt/slides/slide26.xml
+ 
+ The movement of the spindle poles and kinetochore microtubule shortening during anaphase Anaphase A: shortening of kinetochore microtubules Anaphase B: moving away from the poles of the dividing spindle. 
+--- ppt/slides/slide27.xml
+ 
+ metaphase anaphase Did you know? Failure of the spindle checkpoint can cause aneuploidy, i.e. a missing or extra chromosome. Did you know? Some stem cells divide asymmetrically: one daughter cell retains the character of a stem cell, and the other begins to differentiate. 
+--- ppt/slides/slide28.xml
+ 
+ Telophase The daughter chromosomes reach the spindle poles and decondense Nuclear envelopes are formed around each chromosome set Division of cytoplasm begins by contraction of the contractile ring of actin and myosin filaments 
+--- ppt/slides/slide29.xml
+ 
+ Cytokinesis Two daughter cells are created In animal cells, the contractile ring is primarily composed of actin and myosin II. In plants, however, cytokinesis occurs through the formation of a cell plate (consisting mainly of pectins , with cellulose and hemicellulose being added later). The vesicles fuse in the center of the cell to form the precursor of a new cell wall, rather than by furrowing (cleavage) 
+--- ppt/slides/slide30.xml
+ 
+ Meiosis Sexual reproduction require production of specialized cells (gametes) Cell division and reduction of the chromosome number Chromosome duplication is followed by two rounds of segregation Mitosis ( Meiosis ) I the homologous chromosomes are segregated towards the poles of the mitotic spindle Mitosis ( Meiosis ) II the sister chromatids are separated in the anaphase Did you know? Meiotic recombination begins with programmed DNA double-strand breaks. So the cell intentionally damages DNA to create new combinations of alleles. 
+--- ppt/slides/slide31.xml
+ 
+ 
+--- ppt/slides/slide32.xml
+ 
+ Bivalent The homologous chromosomes (one inherited from father one from mother) are tightly attached together in prophase I Each chromosome from the pair is formed by two sister chromatids Homolog pairs are then locked together by homologous recombination Exchange of large portions of DNA - crossover bivalent = paired pair of homologous chromosomes, tetrad = four chromatids contained in a bivalent, chiasma = cytologically visible connection of homologs resulting from crossing-over. 
+--- ppt/slides/slide33.xml
+ 
+ Prophase I Five stages based on morphology of chromosome pairing Leptotene , zygotene , pachytene , diplotene , diakinesis 
+--- ppt/slides/slide34.xml
+ 
+ Prophase I Leptotene C hromosome condensation and initiation of programmed DNA breaks Chromosome pairing begins Recombination begins 
+--- ppt/slides/slide35.xml
+ 
+ Prophase I Zygotene Synaptonemal complex begins to assembled Recombination events are occuring 
+--- ppt/slides/slide36.xml
+ 
+ Prophase I Pachytene Synaptonemal complex is completed Homologs synapsed along their entire length ; homologous recombination continues Could last for long time (several days) 
+--- ppt/slides/slide37.xml
+ 
+ Prophase I Diplotene Synaptonemal complex is disassembled Condensation and shortening of chromosomes Cross overs could be seen as interhomolog connections ( chiasmata ) Diakinesis: maximum condensation and preparation for metaphase I 
+--- ppt/slides/slide38.xml
+ 
+ Chiasma Did you know? In human oocytes, a state corresponding to diplotene can persist for many years before the cell continues into meiosis. 
+--- ppt/slides/slide39.xml
+ 
+ 
+--- ppt/slides/slide40.xml
+ 
+ 

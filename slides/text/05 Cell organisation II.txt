@@ -1,0 +1,723 @@
+
+--- page 1
+￼
+Cells and their
+organisation II
+Panská Lucie
+panska@fzp.czu.cz
+--- page 2
+Basic cell structures
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Importance of membranes
+• biochemical processes take place in membranes
+(membrane bound proteins)
+• form enclosed compartments inside the cell
+• form semiautonomous organelles
+• Membrane enclosed organelles
+• endoplasmic reticulum (ER)
+• Golgi apparatus
+• endosomes
+• lysosomes
+• peroxisomes
+• mitochondria
+• chloroplasts
+• The abundance and shape of membrane-enclosed
+organelles are regulated to meet the needs of the
+cell
+• Specialized cells often contain different amounts of
+organelles
+￼
+￼
+￼
+￼
+--- page 3
+￼
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Evolution of enclosed compartments
+• Ancestor of eukaryotic cells were anaerobic
+archea, without internal mebranes
+• membrane dependent functions present only
+on plasma membrane in primitive cells
+• without nuclear membrane (nuclear envelope)
+– easy to damage
+• started to invaginate the plasma membrane to
+protect chromosomes (DNA) – advantage
+• finally this resulted in a nuclear envelope with
+double layer membrane
+• uptake of aerobic bacterium – evolution of
+mitchondrion => energy for the evolution of
+additional membranes
+Basic cell structures
+--- page 4
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Evolution of membrane-enclosed organelles
+with their own genomes
+(mitochondria and plastids)
+• a young eukaryotic cell used phagocytosis of
+nutrient-rich particles as a source of energy
+• ancient oxygen breathing bacterium and
+photosynthetic bacterium were phagocytosed and
+both were not digested
+• bacteria started to live in symbiosis
+• further they were incorporated into metabolic
+pathways
+• Parts of their genomes were transferred to the
+nucleus, thus both of them are „trapped“ in
+eukaryotic cells
+￼
+= endosymbiont hypothesis
+￼
+--- page 5
+Evidence for endosymbiont hypothesis
+• absence of de novo origin of organelles – the cell
+is not able to produce them by oneself (only by
+cell division)
+• organelles have their own ribosomes
+• organelles have two membranes with different
+characteristics– the inner plasmatic membrane
+like, the outer close to bacterial type of
+membranes
+• metabolic processes similar to those in
+prokaryots (proteins, rRNA structure, similar
+division as prokaryotes)
+• supported by existing present endosymbionts
+working on the same principle – they are still able
+to live separately (protozoan Paramecium with
+Chlorella algae and genus Hydra with Zoochlorella)
+￼
+￼
+Hydra and Zoochlorella
+Paramecium and Chlorella
+￼
+--- page 6
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+• ribosomes bound on its surface – synthesis of
+proteins
+• protein sorting to different organelles
+• basic modifications of proteins (such as
+glycosylation – adding of sugar residues, N-type)
+￼
+Rough endoplasmic reticulum
+￼
+--- page 7
+• without ribosomes
+• synthesis of lipids (almost all kinds of cell lipids),
+including membrane lipids such as phospholipids
+and cholesterol
+• lipids and protein transport to Golgi apparatus
+• detoxification – carries out products of
+metabolism
+• regulates calcium (Ca2+) ions concentration in
+cytosol (especially in muscle cells) – release and
+reuptake of Ca2+ ions cause myofibril contraction
+and relaxation
+Smooth endoplasmic reticulum
+￼
+￼
+--- page 8
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Synthesis of proteins
+• starts on ribosomes in the cytosol/ER attached (if
+mRNA from nucleus and ribosome present)
+• destiny of new protein depends on the amino acid
+sequence containing sorting signal (usually at the
+beginning of AA sequence)
+• directs its transport from the cytosol to the nucleus,
+the ER, mitochondria, plastids, peroxisomes or outside
+the cytosol
+￼
+Transport of proteins
+￼
+￼
+--- page 9
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+General transport of proteins
+1) gated transport – between cytosol and nucleus
+using nuclear pores
+2) transmembrane transport – using
+transmembrane protein translocators –selected
+proteins from the cytosol into the ER lumen or
+mitochondria
+3) vesicular transport – transport of soluble proteins
+from ER to the Golgi apparatus - using vesicles
+Transport of proteins
+￼
+--- page 10
+Transport between the nucleus and the cytosol
+￼
+￼
+￼
+Nuclear envelope consists of two concentric membranes:
+• Inner nuclear membrane – contains proteins binding chromosomes, and
+nuclear lamina – a protein meshwork – structural support for the nuclear
+envelope
+• Outer nuclear membrane – is continuous with the ER lumen, studded
+with ribosomes
+• Bidirectional traffic between the cytosol and the nucleus
+• Selective import in the nuclear compartment from the cytosol –
+histones, DNA polymerases, RNA polymerases, transcriptional
+regulators, RNA-processing proteins
+• Export to cytosol –almost all RNAs (mRNAs, rRNAs, tRNAs,
+miRNAs, snRNAs)
+--- page 11
+• Export and import processes are selective
+• Large nuclear pore complexes (NPCs) perforate the nuclear envelope
+• NPCs composed of a set of app. 30 different proteins - nucleoporins
+• Small molecules → diffuse passively through the NPCs X large macromolecules →actively
+transported
+• Proteins containing nuclear localization signals →actively transported into the nucleus
+through NPCs
+• Proteins containing nuclear export signals are transported out of the nucleus to the
+cytosol.
+￼
+￼
+--- page 12
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+General transport of proteins
+1) gated transport – between cytosol and nucleus
+using nuclear pores
+2) transmembrane transport – using
+transmembrane protein translocators –selected
+proteins from the cytosol into the ER lumen or
+mitochondria
+3) vesicular transport – transport of soluble proteins
+from ER to the Golgi apparatus - using vesicles
+Transport of proteins
+￼
+--- page 13
+• Produce only a small proportion of their own proteins
+• Import most of their proteins from the cytosol
+• Proteins transported in an unfolded state across both outer and inner
+membranes simultaneously into the matrix space or stroma
+• Both ATP hydrolysis and a membrane potential across the inner
+membrane drive translocation into mitochondria
+• GTP and ATP hydrolysis drive translocation into chloroplasts
+• Only proteins that contain a specific signal sequence are translocated
+• The signal sequence can either be located at the N-terminus and
+cleaved off after import or be internal and retained
+Transport of proteins into mitochondria and chloroplasts
+￼
+￼
+--- page 14
+• In the ER - the production of almost all of the cell’s lipids
+• A major portion of the cell’s protein synthesis occurs on the cytosolic surface of the rough ER
+• Only proteins that carry a special ER signal sequence are imported into the ER
+• The signal sequence recognized by a signal-recognition particle (SRP)
+• Binding of both the growing polypeptide chain and the ribosome
+• Directing them to a receptor protein on the cytosolic surface of the rough ER membrane
+• Binding to the ER membrane initiates the translocation process of polypeptide chain across the ER
+membrane through the hydrophilic channels of a protein translocator
+Intracellular protein sorting
+￼
+￼
+￼
+--- page 15
+• Protein translocation across the ER membrane
+• The ER signal sequence emerges from the ribosome it directs the ribosome to a
+translocator on the ER membrane it forms a pore in the membrane through which
+the polypeptide is translocated
+￼
+￼
+• A signal peptidase closely associated with the
+translocator and clips off the signal sequence
+during translation
+• The mature protein released into the lumen of
+the ER immediately after its synthesis is
+completed
+• The translocator closed until the ribosome has
+bound, so that the permeability barrier of the ER
+membrane is maintained at all times
+￼
+The signal hypothesis
+--- page 16
+￼
+--- page 17
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+General transport of proteins
+1) gated transport – between cytosol and nucleus
+using nuclear pores
+2) transmembrane transport – using
+transmembrane protein translocators –selected
+proteins from the cytosol into the ER lumen or
+mitochondria
+3) vesicular transport – transport of soluble proteins
+from ER to the Golgi apparatus - using vesicles
+Transport of proteins
+￼
+--- page 18
+￼
+￼
+￼
+￼
+Vesicular transport
+--- page 19
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Intracellular membrane traffic – transport of particles using vesicles
+o exocytosis – secretory pathway, which delivers molecules towards
+plasmatic membrane or to the extracellular space using secretory
+vesicles
+o endocytosis – molecules outside the plasma membrane are
+absorbed in transport vesicles
+o can be recycled or degraded by lysosomes
+o supply of important nutrients (vitamins, cholesterol, iron...)
+o pinocytosis if liquids are absorbed
+￼
+Transport of proteins
+￼
+￼
+--- page 20
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Intracellular membrane traffic – transport of particles using vesicles
+o exocytosis – secretory pathway, which delivers molecules towards
+plasmatic membrane or to the extracellular space using secretory
+vesicles
+o endocytosis – molecules outside the plasma membrane are
+absorbed in transport vesicles
+o can be recycled or degraded by lysosomes
+o supply of important nutrients (vitamins, cholesterol, iron...)
+o pinocytosis if liquids are absorbed
+o Works similarly between cell organelles using budding off vesicles
+– transport is selective (both content and destination)
+￼
+￼
+Transport of proteins
+Transport vesicles bud of from one
+membrane and fuse with another.
+￼
+--- page 21
+￼
+￼
+--- page 22
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Intracellular membrane traffic
+Vesicular transport highly organized in
+eukaryotic cells
+three basic transport pathways:
+o secretory pathway – leads
+outwards from the ER towards GA
+and cell surface – proteins
+o endocytic pathway – leads inwards
+from the plasma membrane –
+vesicle fuse in endosomes and
+later with lysosomes
+o retrieval pathway – return
+components of membranes (lipids
+and proteins) on their correct place
+o Destination of each vesicle is
+addressed by exhibited molecular
+markers (as sorting signal)
+￼
+Basic cell structures
+--- page 23
+COP I and COP II coat proteins
+• Direct protein and membrane trafficking between early compartments of the
+secretory pathway in eukaryotic cells
+Essential tasks:
+• selecting appropriate cargo proteins
+• deforming the lipid bilayer of appropriate donor membranes into buds and vesicles
+• COP II proteins - selective export of newly synthesized proteins from the endoplasmic
+reticulum (ER)
+• COP I proteins - retrograde transport pathway - selectively recycle proteins from the
+cis-Golgi complex to the ER
+• COP I proteins - complex functions in intra-Golgi trafficking
+￼
+--- page 24
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o disclike compartments or cisterns
+o cis (entry) and trans (exit) face, medial cisternae
+o place of protein modification and dispatching (to
+endosomes, secretory vesicles, cell surfaces)
+o major place of carbohydrate synthesis and
+modification – incl. those for outside of plasmatic
+membrane (pectins, hemicelulose of plant cell walls
+and glycosaminoglycans for the extracellular matrix of
+animal cells)
+o receive proteins (or lipids) from ER – cis face
+o covalent modification of proteins (sugar remnants
+added) – medial cisternae
+o many sorting steps:
+o control – packing (incl. labelling) – transport – exit
+on trans face
+￼
+cis cisternae trans cisternae
+￼
+￼
+Golgi apparatus
+￼
+cis Golgi
+network
+trans Golgi
+network
+medial
+cisterna
+￼
+￼
+￼
+￼
+￼
+secretory vesicle
+￼
+Golgi vesicle
+￼
+cis FACE
+trans FACE
+--- page 25
+￼
+cis tran
+s
+cisterna
+￼
+Mitochondrion
+￼
+Golgi apparatus
+￼
+--- page 26
+￼
+• Vesicular tubular clusters move along microtubules to carry proteins from the ER to the Golgi
+apparatus.
+• COPI-coated vesicles mediate the budding of vesicles that return to the ER from these clusters (and
+from the Golgi apparatus).
+--- page 27
+￼
+Pathways of protein sorting in the trans Golgi network
+• Specific signals to direct secretory proteins into sercretory vesicles and lysosomal proteins into different
+specialized transport vesicles
+--- page 28
+￼
+￼
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o membrane-enclosed organelles
+o filled with a solution of hydrolytic enzymes (app. 40
+types – e.g. proteases, nucleases, glycosidases,
+lipases, phospholipases, phosphatases, and
+sulfatases)
+o acid pH inside (pH 4,5 – 5 maintained by H+ pump)
+o digestion of macromolecules incl. breakdown of
+intra- and extracellular debris (incl. degradation of
+proteins), the destruction of phagocytosed
+microorganisms
+o production of basic nutrients for the cell
+o molecules for lysosomes are first fused in
+endosomes, then transported to form lysosomes
+￼
+Lysosomes
+--- page 29
+￼
+--- page 30
+Basic cell structures
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+macromolecules
+taken up from
+extracellular space
+large particles and
+microorganisms
+uptake of liquids
+digest cytosol and
+worn-out organelles
+degradation in lysosome
+--- page 31
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o simple small organelles
+o organelles with only a single membrane
+o DNA not present (proteins coded by nucleus)
+Function
+o contain oxidative enzymes, e.g. Catalase and Urate oxidase in high
+concentrations
+o major sites for oxygen utilization (similarly as in mitochondria)
+o they reduced the concentration of O2 in primitive anaerobic cells – O2 was
+toxic for them
+o important in liver and kidney cells – detoxify harmful molecules
+o produce hydrogen peroxide (H2O2) – used by enzyme Catalase to
+oxidise other organic substrates (e.g. alcohol, formaldehyde, formic
+acid)
+o e.g. ca. 25% of ethanol is oxidised to acetaldehyde in this way
+o important in plants – participates photorespiration in leaves and lipid
+conversion to sugars in germinating seeds
+￼
+￼
+￼
+Peroxisomes
+--- page 32
+Biological Order
+￼
+• The second law of thermodynamics
+• Systems will change spontaneously toward arrangements with greater entropy
+• The living organisms use the energy from their environment in the form of
+food, or as photons from the sun, and generate order within themselves
+• To maintain their high degree of organization, cells need a plentiful supply of
+ATP
+--- page 33
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o cells need energy in form of ATP (adenosine
+triphosphate)
+o ATP is produced by two membrane-enclosed,
+energy-converting organelles – mitochondria
+and chloroplasts
+o mitochondria - burn nutritions to produce ATP by
+oxidative phosphorylation
+o chloroplasts – use solar energy to produce ATP
+by photosynthesis
+o prokaryotic origin of both organelles
+o lost part of their genomes and are partly
+dependent on proteins encoded by genes in
+the nucleus and synthetized in cytosol
+￼
+Energy conversion in cell
+--- page 34
+￼
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o production of ATP is described as chemiosmotic
+coupling – synthetizing of ATP from ADP fueled
+by proton (H+) gradient
+Chemiosmotic coupling has two stages:
+o Stage 1) High-energy electrons are transferred
+along specialized membrane protein complexes
+o During the transfer, they are releasing a couple
+of energy.
+o Released energy is used for proton pumps,
+generating H+ electrochemical gradient across
+the membrane
+o high energy electrons are a result of either
+oxidation of food molecules or excitation of
+pigments by sunlight stage 1 – production of H+ gradient
+ATP production
+--- page 35
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+o Stage 2) protons (H+) flow back down the
+gradient and serve as fuel for
+transmembrane protein ATP synthase,
+working as turbine driven by protons
+ADP+Pi → ATP
+o Principle of chemiosmotic coupling - The
+energy from sun or food is converted into
+chemical energy of phosphate bond (ATP)
+￼
+stage 2 –using
+proton gradient
+as a fuel for ATP
+synthase
+ATP production
+￼
+https://youtu.be/k_DQ1FjFuYM
+--- page 36
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+High-energy level electron as a result of citric acid cycle generates energy-rich NADH (nicotinamide adenine
+dinucleotide) – electrons and then flow down an energy gradient as they pass from one complex to the next in
+the electron-transport chain. Finally, they are used with molecular O2 in the last complex to produce water.
+￼
+￼
+￼
+increasing energy of electron
+￼
+ATP production in mitochodrion
+--- page 37
+￼
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+High-energy electrons are extracted from water (using light in the photosystem II). They pass through
+several complexes, which use some of their energy to pump H+. Low energy electron enters the
+photosystem I, where sunlight „charge“ them again – energy is used for reduction of NADP+ to NADPH
+2H+ +NADP+
+---> NADPH + H+
+￼
+increasing energy of electron
+￼
+increasing energy of electron
+￼
+ATP production in chloroplast
+--- page 38
+￼
+o occupy up to 20% of the cytoplasmic volume of a
+eukaryotic cell, hundreds in metabolically active cell
+o associated with the microtubular cytoskeleton -
+orientation and location, usually fixed at the position of
+high-energy demand
+o using mitochondria for ATP synthesis is 15times more
+effective than synthesizing ATP without them (e.g. by
+glucose to pyruvate conversion)
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Mitochondrion
+--- page 39
+The relationship between mitochondria and
+microtubules
+￼
+￼
+--- page 40
+￼
+o occupy up to 20% of the cytoplasmic volume of a
+eukaryotic cell, hundreds in metabolically active cell
+o associated with the microtubular cytoskeleton -
+orientation and location, usually fixed at the position of
+high-energy demand
+o using mitochondria for ATP synthesis is 15times more
+effective than synthesizing ATP without them (e.g. by
+glucose to pyruvate conversion)
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Mitochondrion
+--- page 41
+￼
+Structure
+o two distinct membranes - outer and inner
+o inner membrane is folded, many invaginations - cristae
+(contains membranes with proteins of electron-
+transport chain.)
+o inner membrane surrounds mitochondrial matrix
+o the gap between membranes 20-30nm -
+intermembrane space
+o crista membrane is continuous with inner boundary
+membrane, often with tight connection (crista
+junctions)
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Mitochondrion
+--- page 42
+Mitochondrion
+Structure
+o membranes of cristae contains ATP
+synthase (produces most of the cell’s ATP)
+and proteins of respiratory chain
+(electron-transport chain)
+o folding of cristae greatly increases the
+membrane area for oxydative
+phosporylation (total area of human
+mitochondrial cristae is approx. size of a
+football field)
+o the matrix contains the genetic system of
+the mitochondrion, including the
+mitochondrial DNA and the ribosomes.
+DNA in compact bodies - nucleoids (similar
+as bacterial ones)
+Basic cell structures
+￼
+￼
+--- page 43
+o outer membrane is more permeable than inner
+membrane - allows fast distribution of molecules
+(e.g. O2, CO2)
+o citric acid cycle is performed inside - in the
+mitochondrial matrix
+o presence of H+ gradient on outer side of inner
+membrane, ATP is synthesized on inner part of inner
+membrane
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+￼
+Mitochondrion
+--- page 44
+￼
+o 1) It generates a pH gradient across the inner
+mitochondrial membrane, with a higher pH in the
+matrix (close to 8) and a lower pH in the
+intermembrane space
+o 2) It generates a voltage gradient across the inner
+mitochondrial membrane, creating a membrane
+potential with the matrix side negatively and the
+crista space side positively charged
+o The pH gradient and the membrane potential
+together make up the electrochemical gradient,
+which may be measured in units of milivolts (mV).
+Both forces are combined to generate the proton-
+motive force, which pulls H+ back into the
+mitochondrial matrix and fuels the ATP synthase
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Consequences of H+ movement across inner
+mitochondrial membrane
+--- page 45
+￼
+https://s-media-cache-ak0.pinimg.com/originals/be/4e/60/be4e604e091c2887b2bca23894db2bf3.jpg
+http://www.biologyreference.com/Ce-Co/Chloroplast.html
+Structure
+o perform chemiosmotic coupling in a similar way as
+mitochondria do
+o similar organization - again two basic membranes
+o highly permeable outer membrane
+o much less permeable inner membrane
+o inner chloroplast membrane surrounds a space called
+the stroma (analogous to the mitochondrial matrix),
+contains metabolic enzymes, is the place where ATP is
+made by ATP synthase
+o own genome and genetic system, incl. chloroplast DNA,
+ribosomes, RNAs.
+Chloroplast
+￼
+--- page 46
+￼
+￼
+https://s-media-cache-ak0.pinimg.com/originals/be/4e/60/be4e604e091c2887b2bca23894db2bf3.jpg
+http://www.biologyreference.com/Ce-Co/Chloroplast.html
+Structure
+o inner membrane is not folded in cristae and does not
+contain electron-transport chains
+o the electron-transport chains, photosynthetic light-
+capturing systems, and ATP synthase are all contained
+in the thylakoid membrane (the third membrane
+system)
+o the thylakoids - system of disc-like sacs, its membrane
+highly folded into flattened vesicles called grana
+Chloroplast
+￼
+--- page 47
+￼
+1) The photosynthetic electron-transfer
+reactions (light reactions) - contains
+photosystem I and photosystem II, ends
+with molecule NADPH and ATP
+2) The carbon-fixation reactions (dark
+reactions) - carbon-fixation cycle which
+produces carbohydrates from CO2
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+Photosynthesis has two major parts
+--- page 48
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+o resulting carbohydrates from photosynthesis may be converted in starch (polymer of glucose)
+and stored or used as a substrate for ATP production (in mitochondria using citric acid cycle,
+leading to the production of ATP by oxidative phosphorylation)
+Chloroplast and mitochondria collaborates to
+supply cells both with metabolites and ATP
+--- page 49
+Chloroplast and mitochondrion
+produce H+ gradient on different places
+o H+ gradient is produced inside the
+thylakoid of chloroplasts – resulting in a
+high pH difference
+o H+ gradient is produced in crista space
+(connected with intermembrane space)
+of mitochondria where only a small
+difference of pH is present
+o ATP is synthesized by ATP synthase in the
+stroma of chloroplast or matrix of
+mitochondria
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼

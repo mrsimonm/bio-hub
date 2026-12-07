@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "L01-Q01",
+    "lecture": "L01",
+    "q": "How many questions does the Fundamentals of Biology exam test have?",
+    "options": [
+      "12",
+      "30",
+      "24",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Slide 3: the exam is a test of 24 questions based only on the lectures.",
+    "src": "p.3"
+  },
+  {
+    "id": "L01-Q02",
+    "lecture": "L01",
+    "q": "Which type of chromatin is transcriptionally active?",
+    "options": [
+      "Centromeric chromatin",
+      "Heterochromatin",
+      "Nucleolar chromatin",
+      "Euchromatin"
+    ],
+    "answer": 3,
+    "explanation": "Euchromatin is active; heterochromatin is very dense and inactive.",
+    "src": "p.7"
+  },
+  {
+    "id": "L01-Q03",
+    "lecture": "L01",
+    "q": "A diploid organism that has lost a whole homologous pair of chromosomes is:",
+    "options": [
+      "tetrasomic",
+      "nullisomic",
+      "monosomic",
+      "trisomic"
+    ],
+    "answer": 1,
+    "explanation": "Nullisomy = 2n − 2, loss of a homologous pair.",
+    "src": "p.19"
+  },
+  {
+    "id": "L01-Q04",
+    "lecture": "L01",
+    "q": "Galeopsis tetrahit (2n = 4x = 32) arose from G. pubescens × G. speciosa. This is an example of:",
+    "options": [
+      "autopolyploidy",
+      "aneuploidy",
+      "allopolyploidy",
+      "monosomy"
+    ],
+    "answer": 2,
+    "explanation": "Hybridisation of two species followed by genome doubling = allopolyploidy.",
+    "src": "p.26"
+  },
+  {
+    "id": "L01-Q05",
+    "lecture": "L01",
+    "q": "The C-value is defined as:",
+    "options": [
+      "the number of chromosomes in a somatic cell",
+      "the number of genes in a genome",
+      "the ratio of coding to non-coding DNA",
+      "the amount of DNA in a haploid nucleus"
+    ],
+    "answer": 3,
+    "explanation": "C-value = DNA amount in a haploid nucleus (gamete).",
+    "src": "p.14"
+  },
+  {
+    "id": "L01-Q06",
+    "lecture": "L01",
+    "q": "The C-value paradox refers to the fact that:",
+    "options": [
+      "all eukaryotes have the same genome size",
+      "polyploids always have smaller genomes",
+      "prokaryotes have larger genomes than eukaryotes",
+      "genome size does not correlate with organismal complexity"
+    ],
+    "answer": 3,
+    "explanation": "Some protists have much larger genomes than humans.",
+    "src": "p.16"
+  },
+  {
+    "id": "L01-Q07",
+    "lecture": "L01",
+    "q": "How many hydrogen bonds form between cytosine and guanine?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "C–G has 3 H-bonds, A–T has 2.",
+    "src": "p.37"
+  },
+  {
+    "id": "L01-Q08",
+    "lecture": "L01",
+    "q": "Which of the following is a purine?",
+    "options": [
+      "Thymine",
+      "Uracil",
+      "Guanine",
+      "Cytosine"
+    ],
+    "answer": 2,
+    "explanation": "Purines are A and G; pyrimidines are C, T and U.",
+    "src": "p.32"
+  },
+  {
+    "id": "L01-Q09",
+    "lecture": "L01",
+    "q": "Which RNA transfers a specific amino acid to the growing polypeptide chain?",
+    "options": [
+      "mRNA",
+      "tRNA",
+      "rRNA",
+      "snRNA"
+    ],
+    "answer": 1,
+    "explanation": "tRNA (transfer RNA) brings amino acids to the ribosome.",
+    "src": "p.40"
+  },
+  {
+    "id": "L01-Q10",
+    "lecture": "L01",
+    "q": "Who received the 1962 Nobel Prize for the structure of nucleic acids?",
+    "options": [
+      "Crick, Wilkins and Franklin",
+      "Watson, Crick and Franklin",
+      "Watson, Franklin and Gosling",
+      "Watson, Crick and Wilkins"
+    ],
+    "answer": 3,
+    "explanation": "The prize went to Crick, Watson and Maurice Wilkins.",
+    "src": "p.29"
+  },
+  {
+    "id": "L01-Q11",
+    "lecture": "L01",
+    "q": "In animals, which change in genome size is always lethal?",
+    "options": [
+      "loss of more than 1 %",
+      "excess of more than 50 %",
+      "loss of more than 5 % or excess of more than 10 %",
+      "any trisomy"
+    ],
+    "answer": 2,
+    "explanation": "Loss > 5 % or excess > 10 % of the genome is always lethal.",
+    "src": "p.20"
+  },
+  {
+    "id": "L01-Q12",
+    "lecture": "L01",
+    "q": "The phosphodiester bond in the DNA backbone links:",
+    "options": [
+      "the 3′-OH of one sugar and the 5′-phosphate of the next",
+      "two nitrogenous bases",
+      "the 1′ and 2′ carbons",
+      "the 5′-OH of one sugar and the 3′-phosphate of the next base"
+    ],
+    "answer": 0,
+    "explanation": "The 3′ hydroxyl and 5′ phosphate of adjacent sugars.",
+    "src": "p.35"
+  },
+  {
+    "id": "L02-Q01",
+    "lecture": "L02",
+    "q": "Which enzyme synthesises the RNA primer during DNA replication?",
+    "options": [
+      "Primase",
+      "Ligase",
+      "DNA polymerase",
+      "Helicase"
+    ],
+    "answer": 0,
+    "explanation": "Primase, a specialised RNA polymerase, makes the RNA primer.",
+    "src": "p.7"
+  },
+  {
+    "id": "L02-Q02",
+    "lecture": "L02",
+    "q": "Okazaki fragments are formed on:",
+    "options": [
+      "the leading strand",
+      "both strands equally",
+      "mRNA during transcription",
+      "the lagging strand"
+    ],
+    "answer": 3,
+    "explanation": "The lagging strand is made discontinuously, away from the fork.",
+    "src": "p.8"
+  },
+  {
+    "id": "L02-Q03",
+    "lecture": "L02",
+    "q": "Which enzyme relaxes supercoiled DNA during replication?",
+    "options": [
+      "Telomerase",
+      "Primase",
+      "Topoisomerase",
+      "Helicase"
+    ],
+    "answer": 2,
+    "explanation": "Topoisomerase relaxes supercoiling; helicase separates strands.",
+    "src": "p.6"
+  },
+  {
+    "id": "L02-Q04",
+    "lecture": "L02",
+    "q": "DNA polymerase synthesises new DNA in which direction?",
+    "options": [
+      "5′ → 3′",
+      "3′ → 5′",
+      "both directions",
+      "depends on the strand"
+    ],
+    "answer": 0,
+    "explanation": "Only 5′→3′, which is why the lagging strand is discontinuous.",
+    "src": "p.8"
+  },
+  {
+    "id": "L02-Q05",
+    "lecture": "L02",
+    "q": "Telomerase is active mainly in:",
+    "options": [
+      "mitochondria",
+      "the germ cell line",
+      "prokaryotes",
+      "all somatic cells"
+    ],
+    "answer": 1,
+    "explanation": "In the germ line, telomerase extends telomere repeats.",
+    "src": "p.9"
+  },
+  {
+    "id": "L02-Q06",
+    "lecture": "L02",
+    "q": "The DNA template strand reads TAC. The mRNA will be:",
+    "options": [
+      "UAC",
+      "TAC",
+      "ATG",
+      "AUG"
+    ],
+    "answer": 3,
+    "explanation": "T→A, A→U, C→G.",
+    "src": "p.15"
+  },
+  {
+    "id": "L02-Q07",
+    "lecture": "L02",
+    "q": "Which statement about introns is correct?",
+    "options": [
+      "They are removed from pre-mRNA by splicing",
+      "They are added after translation",
+      "They are translated into protein",
+      "They occur in prokaryotic genes"
+    ],
+    "answer": 0,
+    "explanation": "Introns are non-coding and spliced out.",
+    "src": "p.20"
+  },
+  {
+    "id": "L02-Q08",
+    "lecture": "L02",
+    "q": "Which codon starts translation?",
+    "options": [
+      "UGA",
+      "UAG",
+      "UAA",
+      "AUG"
+    ],
+    "answer": 3,
+    "explanation": "AUG is the start codon.",
+    "src": "p.30"
+  },
+  {
+    "id": "L02-Q09",
+    "lecture": "L02",
+    "q": "Which is NOT a stop codon?",
+    "options": [
+      "UAA",
+      "UAG",
+      "UGA",
+      "AUG"
+    ],
+    "answer": 3,
+    "explanation": "Stops are UAA, UAG and UGA; AUG is start.",
+    "src": "p.32"
+  },
+  {
+    "id": "L02-Q10",
+    "lecture": "L02",
+    "q": "\"Degenerate\" genetic code means that:",
+    "options": [
+      "several codons can code for the same amino acid",
+      "codons overlap",
+      "the code differs between organisms",
+      "the code is read 3′→5′"
+    ],
+    "answer": 0,
+    "explanation": "Degeneracy softens the effect of mutations.",
+    "src": "p.25"
+  },
+  {
+    "id": "L02-Q11",
+    "lecture": "L02",
+    "q": "Which enzyme attaches amino acids to tRNA?",
+    "options": [
+      "Peptidyl transferase",
+      "Aminoacyl-tRNA synthetase",
+      "RNA polymerase",
+      "Primase"
+    ],
+    "answer": 1,
+    "explanation": "Aminoacyl-tRNA synthetase uses ATP to load tRNAs.",
+    "src": "p.29"
+  },
+  {
+    "id": "L02-Q12",
+    "lecture": "L02",
+    "q": "The most common post-translational modification is:",
+    "options": [
+      "Methylation",
+      "Phosphorylation",
+      "Ubiquitination",
+      "Glycosylation"
+    ],
+    "answer": 1,
+    "explanation": "Phosphorylation regulates enzyme activity and is the most common PTM.",
+    "src": "p.33"
+  },
+  {
+    "id": "L03-Q01",
+    "lecture": "L03",
+    "q": "Viruses are best described as:",
+    "options": [
+      "simple eukaryotes",
+      "unicellular prokaryotes",
+      "non-cellular obligate intracellular parasites",
+      "free-living organisms with their own metabolism"
+    ],
+    "answer": 2,
+    "explanation": "Viruses are non-cellular, obligate intracellular parasites.",
+    "src": "p.14"
+  },
+  {
+    "id": "L03-Q02",
+    "lecture": "L03",
+    "q": "Who first showed that the tobacco mosaic agent passes through bacterial filters (1892)?",
+    "options": [
+      "Ivanovsky",
+      "Mayer",
+      "Beijerinck",
+      "Pasteur"
+    ],
+    "answer": 0,
+    "explanation": "Dmitri Ivanovsky, 1892.",
+    "src": "p.32"
+  },
+  {
+    "id": "L03-Q03",
+    "lecture": "L03",
+    "q": "The first vaccination was performed by:",
+    "options": [
+      "Edward Jenner in 1796",
+      "Louis Pasteur in 1885",
+      "Robert Koch in 1882",
+      "Martinus Beijerinck in 1898"
+    ],
+    "answer": 0,
+    "explanation": "Jenner vaccinated James Phipps on 14 May 1796.",
+    "src": "p.30"
+  },
+  {
+    "id": "L03-Q04",
+    "lecture": "L03",
+    "q": "Capsid + genomic nucleic acid together form the:",
+    "options": [
+      "matrix",
+      "nucleocapsid",
+      "envelope",
+      "capsomer"
+    ],
+    "answer": 1,
+    "explanation": "Nucleocapsid = capsid + genome.",
+    "src": "p.43"
+  },
+  {
+    "id": "L03-Q05",
+    "lecture": "L03",
+    "q": "Influenza virus and Ebola virus belong to Baltimore class:",
+    "options": [
+      "V (−ssRNA)",
+      "VI (ssRNA-RT)",
+      "III (dsRNA)",
+      "IV (+ssRNA)"
+    ],
+    "answer": 0,
+    "explanation": "Both are negative-sense ssRNA viruses.",
+    "src": "p.54"
+  },
+  {
+    "id": "L03-Q06",
+    "lecture": "L03",
+    "q": "Which is the correct order of viral replication steps?",
+    "options": [
+      "attachment, penetration, uncoating, replication, assembly, release",
+      "attachment, uncoating, penetration, replication, release, assembly",
+      "uncoating, attachment, penetration, replication, assembly, release",
+      "penetration, attachment, uncoating, assembly, replication, release"
+    ],
+    "answer": 0,
+    "explanation": "Attachment → penetration → uncoating → replication → assembly → release.",
+    "src": "p.57"
+  },
+  {
+    "id": "L03-Q07",
+    "lecture": "L03",
+    "q": "Which is NOT a mode of virus release?",
+    "options": [
+      "Uncoating",
+      "Exocytosis",
+      "Cell lysis",
+      "Budding"
+    ],
+    "answer": 0,
+    "explanation": "Uncoating releases the genome inside the cell; release is budding, exocytosis or lysis.",
+    "src": "p.62"
+  },
+  {
+    "id": "L03-Q08",
+    "lecture": "L03",
+    "q": "DNA viruses usually replicate in the:",
+    "options": [
+      "nucleus",
+      "Golgi apparatus",
+      "mitochondria",
+      "cytoplasm"
+    ],
+    "answer": 0,
+    "explanation": "DNA viruses usually replicate in the nucleus, RNA viruses in the cytoplasm.",
+    "src": "p.61"
+  },
+  {
+    "id": "L03-Q09",
+    "lecture": "L03",
+    "q": "Approximate size of a coronavirus particle:",
+    "options": [
+      "3 µm",
+      "30 µm",
+      "120 nm",
+      "1.2 nm"
+    ],
+    "answer": 2,
+    "explanation": "~120 nm (10⁻⁷ m); E. coli is ~3 µm.",
+    "src": "p.16–17"
+  },
+  {
+    "id": "L03-Q10",
+    "lecture": "L03",
+    "q": "Viruses that infect bacteria are called:",
+    "options": [
+      "retroviruses",
+      "bacteriophages",
+      "arboviruses",
+      "prions"
+    ],
+    "answer": 1,
+    "explanation": "Bacterial viruses = bacteriophages.",
+    "src": "p.51"
+  },
+  {
+    "id": "L03-Q11",
+    "lecture": "L03",
+    "q": "Which statement about genes in viruses is true?",
+    "options": [
+      "Viruses have no genes",
+      "No gene is universal for all viruses",
+      "All viruses have at least 100 genes",
+      "All viruses share the polymerase gene"
+    ],
+    "answer": 1,
+    "explanation": "Slide 41: no genes universal for all viruses.",
+    "src": "p.41"
+  },
+  {
+    "id": "L03-Q12",
+    "lecture": "L03",
+    "q": "Retroviruses such as HIV are in Baltimore class:",
+    "options": [
+      "IV",
+      "V",
+      "VI",
+      "VII"
+    ],
+    "answer": 2,
+    "explanation": "Class VI: ssRNA viruses using reverse transcription.",
+    "src": "p.54"
+  },
+  {
+    "id": "L04-Q01",
+    "lecture": "L04",
+    "q": "Prokaryotic ribosomes are:",
+    "options": [
+      "70S (30S + 50S)",
+      "60S (20S + 40S)",
+      "90S (40S + 50S)",
+      "80S (40S + 60S)"
+    ],
+    "answer": 0,
+    "explanation": "Prokaryotes have 70S, eukaryotes 80S ribosomes.",
+    "src": "p.20"
+  },
+  {
+    "id": "L04-Q02",
+    "lecture": "L04",
+    "q": "Who stated that living cells arise only from other living cells?",
+    "options": [
+      "Antonie van Leeuwenhoek",
+      "Rudolf Virchow",
+      "Robert Hooke",
+      "Theodor Schwann"
+    ],
+    "answer": 1,
+    "explanation": "Virchow (~1850).",
+    "src": "p.2"
+  },
+  {
+    "id": "L04-Q03",
+    "lecture": "L04",
+    "q": "Peptidoglycan (murein) is found in the cell wall of:",
+    "options": [
+      "animals",
+      "fungi",
+      "plants",
+      "bacteria"
+    ],
+    "answer": 3,
+    "explanation": "Prokaryotic walls contain murein; eukaryotic walls never do.",
+    "src": "p.10"
+  },
+  {
+    "id": "L04-Q04",
+    "lecture": "L04",
+    "q": "Which organelle is the main site of rRNA synthesis?",
+    "options": [
+      "Nucleolus",
+      "Rough ER",
+      "Golgi apparatus",
+      "Lysosome"
+    ],
+    "answer": 0,
+    "explanation": "The nucleolus synthesises rRNA.",
+    "src": "p.17"
+  },
+  {
+    "id": "L04-Q05",
+    "lecture": "L04",
+    "q": "The thickest cytoskeletal filaments, made of tubulin, are:",
+    "options": [
+      "actin filaments",
+      "microfilaments",
+      "intermediate filaments",
+      "microtubules"
+    ],
+    "answer": 3,
+    "explanation": "Microtubules, 25 nm.",
+    "src": "p.30"
+  },
+  {
+    "id": "L04-Q06",
+    "lecture": "L04",
+    "q": "Which organelle protects the cell from hydrogen peroxide?",
+    "options": [
+      "Vacuole",
+      "Phagosome",
+      "Lysosome",
+      "Peroxisome"
+    ],
+    "answer": 3,
+    "explanation": "Peroxisomes break down H₂O₂.",
+    "src": "p.24"
+  },
+  {
+    "id": "L04-Q07",
+    "lecture": "L04",
+    "q": "Mitochondria are thought to originate from:",
+    "options": [
+      "an aerobic bacterium engulfed by an archaeal cell",
+      "the nuclear envelope",
+      "invagination of the plasma membrane",
+      "a photosynthetic bacterium engulfed by a plant cell"
+    ],
+    "answer": 0,
+    "explanation": "Endosymbiosis of an aerobic bacterium into an archaeal cell.",
+    "src": "p.26"
+  },
+  {
+    "id": "L04-Q08",
+    "lecture": "L04",
+    "q": "Which feature is typical of plant but not animal cells?",
+    "options": [
+      "Many small vacuoles",
+      "Centrioles",
+      "Lysosomes",
+      "Large central vacuole"
+    ],
+    "answer": 3,
+    "explanation": "Plant cells have a large central vacuole, plastids, a wall and glyoxysomes.",
+    "src": "p.35"
+  },
+  {
+    "id": "L04-Q09",
+    "lecture": "L04",
+    "q": "Which statement about ion channels is true?",
+    "options": [
+      "They need ATP",
+      "They are always open",
+      "They allow only passive transport down the gradient",
+      "They perform active transport"
+    ],
+    "answer": 2,
+    "explanation": "Channels are passive, selective and gated.",
+    "src": "p.50"
+  },
+  {
+    "id": "L04-Q10",
+    "lecture": "L04",
+    "q": "The Na⁺/K⁺ pump per ATP hydrolysed transports:",
+    "options": [
+      "3 K⁺ out and 2 Na⁺ in",
+      "3 Na⁺ out and 2 K⁺ in",
+      "2 Na⁺ out and 3 K⁺ in",
+      "1 Na⁺ out and 1 K⁺ in"
+    ],
+    "answer": 1,
+    "explanation": "3 Na⁺ out, 2 K⁺ in.",
+    "src": "p.55"
+  },
+  {
+    "id": "L04-Q11",
+    "lecture": "L04",
+    "q": "Which type of ATP-driven pump makes most of the cell's ATP?",
+    "options": [
+      "F-type ATPase",
+      "V-type",
+      "P-type",
+      "ABC transporter"
+    ],
+    "answer": 0,
+    "explanation": "F-type ATPase in mitochondria.",
+    "src": "p.54"
+  },
+  {
+    "id": "L04-Q12",
+    "lecture": "L04",
+    "q": "Glycolipids in the plasma membrane are located:",
+    "options": [
+      "only on the cytosolic side",
+      "on both sides equally",
+      "only on the non-cytosolic (outer) side",
+      "inside the hydrophobic core"
+    ],
+    "answer": 2,
+    "explanation": "The bilayer is asymmetric; glycolipids face away from the cytosol.",
+    "src": "p.42"
+  },
+  {
+    "id": "L05-Q01",
+    "lecture": "L05",
+    "q": "Which coat protein mediates transport from the ER to the Golgi?",
+    "options": [
+      "Clathrin",
+      "COP II",
+      "COP I",
+      "SRP"
+    ],
+    "answer": 1,
+    "explanation": "COP II = ER export; COP I = retrograde Golgi → ER.",
+    "src": "p.23"
+  },
+  {
+    "id": "L05-Q02",
+    "lecture": "L05",
+    "q": "The signal-recognition particle (SRP) directs ribosomes to:",
+    "options": [
+      "peroxisomes",
+      "mitochondria",
+      "the rough ER",
+      "the nucleus"
+    ],
+    "answer": 2,
+    "explanation": "SRP binds the ER signal sequence and docks on the SRP receptor of the rough ER.",
+    "src": "p.14"
+  },
+  {
+    "id": "L05-Q03",
+    "lecture": "L05",
+    "q": "Which is NOT evidence for the endosymbiont hypothesis?",
+    "options": [
+      "Organelles can be made de novo by the cell",
+      "Organelles have two membranes",
+      "Organelles have their own ribosomes",
+      "Organelles divide like prokaryotes"
+    ],
+    "answer": 0,
+    "explanation": "Organelles cannot be made de novo, only by division.",
+    "src": "p.5"
+  },
+  {
+    "id": "L05-Q04",
+    "lecture": "L05",
+    "q": "Lysosomes keep an internal pH of about:",
+    "options": [
+      "2",
+      "7.4",
+      "4.5–5",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "pH 4.5–5, maintained by an H⁺ pump.",
+    "src": "p.28"
+  },
+  {
+    "id": "L05-Q05",
+    "lecture": "L05",
+    "q": "Which organelle has a single membrane, no DNA, and contains catalase?",
+    "options": [
+      "Peroxisome",
+      "Chloroplast",
+      "Mitochondrion",
+      "Lysosome"
+    ],
+    "answer": 0,
+    "explanation": "Peroxisomes.",
+    "src": "p.31"
+  },
+  {
+    "id": "L05-Q06",
+    "lecture": "L05",
+    "q": "In chemiosmotic coupling, ATP synthase is driven by:",
+    "options": [
+      "direct transfer of electrons to ADP",
+      "Na⁺ gradient",
+      "the flow of H⁺ down its electrochemical gradient",
+      "hydrolysis of GTP"
+    ],
+    "answer": 2,
+    "explanation": "H⁺ flows back through ATP synthase.",
+    "src": "p.35"
+  },
+  {
+    "id": "L05-Q07",
+    "lecture": "L05",
+    "q": "In mitochondria, the final electron acceptor is:",
+    "options": [
+      "O₂",
+      "NADP⁺",
+      "H₂O",
+      "CO₂"
+    ],
+    "answer": 0,
+    "explanation": "Electrons combine with O₂ to form water.",
+    "src": "p.36"
+  },
+  {
+    "id": "L05-Q08",
+    "lecture": "L05",
+    "q": "In chloroplasts, the electron-transport chain and ATP synthase are located in the:",
+    "options": [
+      "stroma",
+      "inner membrane",
+      "thylakoid membrane",
+      "outer membrane"
+    ],
+    "answer": 2,
+    "explanation": "The thylakoid membrane is the third membrane system.",
+    "src": "p.46"
+  },
+  {
+    "id": "L05-Q09",
+    "lecture": "L05",
+    "q": "Uptake of liquids by vesicles is called:",
+    "options": [
+      "phagocytosis",
+      "exocytosis",
+      "pinocytosis",
+      "autophagy"
+    ],
+    "answer": 2,
+    "explanation": "Pinocytosis.",
+    "src": "p.19"
+  },
+  {
+    "id": "L05-Q10",
+    "lecture": "L05",
+    "q": "Which transport type moves proteins between the cytosol and the nucleus?",
+    "options": [
+      "Active symport",
+      "Transmembrane transport",
+      "Gated transport",
+      "Vesicular transport"
+    ],
+    "answer": 2,
+    "explanation": "Gated transport through nuclear pores.",
+    "src": "p.9"
+  },
+  {
+    "id": "L05-Q11",
+    "lecture": "L05",
+    "q": "The Nobel Prize 2013 was awarded for discoveries concerning:",
+    "options": [
+      "telomeres",
+      "the ribosome",
+      "vesicle traffic",
+      "DNA structure"
+    ],
+    "answer": 2,
+    "explanation": "Schekman, Rothman and Südhof, vesicle traffic.",
+    "src": "p.21"
+  },
+  {
+    "id": "L05-Q12",
+    "lecture": "L05",
+    "q": "The smooth ER is responsible for:",
+    "options": [
+      "ATP synthesis",
+      "rRNA synthesis",
+      "lipid synthesis and Ca²⁺ regulation",
+      "N-glycosylation of proteins"
+    ],
+    "answer": 2,
+    "explanation": "Smooth ER: lipids, detoxification, Ca²⁺.",
+    "src": "p.7"
+  },
+  {
+    "id": "L06-Q01",
+    "lecture": "L06",
+    "q": "The metaphase-to-anaphase transition is triggered by:",
+    "options": [
+      "S-cyclin–Cdk",
+      "G1/S-cyclin",
+      "M-cyclin–Cdk",
+      "APC/C"
+    ],
+    "answer": 3,
+    "explanation": "It is not cyclin-dependent; APC/C(–Cdc20) triggers it.",
+    "src": "s.17"
+  },
+  {
+    "id": "L06-Q02",
+    "lecture": "L06",
+    "q": "Which protein complex holds sister chromatids together until anaphase?",
+    "options": [
+      "Condensin",
+      "Cohesin",
+      "Separase",
+      "Kinetochore"
+    ],
+    "answer": 1,
+    "explanation": "Cohesin; separase cleaves it at anaphase.",
+    "src": "s.17, s.20"
+  },
+  {
+    "id": "L06-Q03",
+    "lecture": "L06",
+    "q": "In which phase does the nuclear envelope break down?",
+    "options": [
+      "Prophase",
+      "Telophase",
+      "Metaphase",
+      "Prometaphase"
+    ],
+    "answer": 3,
+    "explanation": "Prometaphase.",
+    "src": "s.23"
+  },
+  {
+    "id": "L06-Q04",
+    "lecture": "L06",
+    "q": "Anaphase B is characterised by:",
+    "options": [
+      "moving apart of the spindle poles",
+      "condensation of chromosomes",
+      "shortening of kinetochore microtubules",
+      "formation of the nuclear envelope"
+    ],
+    "answer": 0,
+    "explanation": "A = kinetochore microtubules shorten; B = poles move apart.",
+    "src": "s.26"
+  },
+  {
+    "id": "L06-Q05",
+    "lecture": "L06",
+    "q": "Which cyclins trigger entry into mitosis?",
+    "options": [
+      "G1-cyclins",
+      "M-cyclins",
+      "S-cyclins",
+      "G1/S-cyclins"
+    ],
+    "answer": 1,
+    "explanation": "M-cyclins act at G2/M.",
+    "src": "s.15"
+  },
+  {
+    "id": "L06-Q06",
+    "lecture": "L06",
+    "q": "In plant cells, cytokinesis occurs by:",
+    "options": [
+      "a contractile ring of actin and myosin",
+      "budding",
+      "formation of a cell plate",
+      "binary fission"
+    ],
+    "answer": 2,
+    "explanation": "Plants form a cell plate from fused vesicles.",
+    "src": "s.29"
+  },
+  {
+    "id": "L06-Q07",
+    "lecture": "L06",
+    "q": "Which is the correct order of prophase I stages?",
+    "options": [
+      "leptotene, zygotene, pachytene, diplotene, diakinesis",
+      "leptotene, pachytene, zygotene, diplotene, diakinesis",
+      "pachytene, zygotene, leptotene, diplotene, diakinesis",
+      "zygotene, leptotene, pachytene, diakinesis, diplotene"
+    ],
+    "answer": 0,
+    "explanation": "L-Z-P-D-D.",
+    "src": "s.33"
+  },
+  {
+    "id": "L06-Q08",
+    "lecture": "L06",
+    "q": "The synaptonemal complex is completed in:",
+    "options": [
+      "zygotene",
+      "leptotene",
+      "pachytene",
+      "diplotene"
+    ],
+    "answer": 2,
+    "explanation": "Pachytene: full synapsis.",
+    "src": "s.36"
+  },
+  {
+    "id": "L06-Q09",
+    "lecture": "L06",
+    "q": "In meiosis I the following separate:",
+    "options": [
+      "homologous chromosomes",
+      "bivalents of sister chromatids",
+      "centrioles only",
+      "sister chromatids"
+    ],
+    "answer": 0,
+    "explanation": "Meiosis I separates homologs; meiosis II separates sisters.",
+    "src": "s.30"
+  },
+  {
+    "id": "L06-Q10",
+    "lecture": "L06",
+    "q": "A cell that leaves the cycle under unfavourable conditions in G1 enters:",
+    "options": [
+      "G0",
+      "S",
+      "M",
+      "G2"
+    ],
+    "answer": 0,
+    "explanation": "G0 = resting state.",
+    "src": "s.6"
+  },
+  {
+    "id": "L06-Q11",
+    "lecture": "L06",
+    "q": "What is checked at the G2/M checkpoint?",
+    "options": [
+      "Cell size only",
+      "Completion of DNA replication and DNA integrity",
+      "Kinetochore attachment",
+      "Nutrients and growth signals"
+    ],
+    "answer": 1,
+    "explanation": "G2/M checks replication completion and DNA integrity.",
+    "src": "s.9"
+  },
+  {
+    "id": "L06-Q12",
+    "lecture": "L06",
+    "q": "A tetrad consists of:",
+    "options": [
+      "2 bivalents",
+      "4 homologous chromosomes",
+      "4 chromatids of a bivalent",
+      "2 chromatids"
+    ],
+    "answer": 2,
+    "explanation": "Tetrad = the four chromatids of a bivalent.",
+    "src": "s.32"
+  },
+  {
+    "id": "L07-Q01",
+    "lecture": "L07",
+    "q": "The net ATP yield of glycolysis per glucose is:",
+    "options": [
+      "30",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "2 ATP used, 4 produced → net 2 ATP (+2 NADH).",
+    "src": "s.21"
+  },
+  {
+    "id": "L07-Q02",
+    "lecture": "L07",
+    "q": "Glycolysis takes place in the:",
+    "options": [
+      "mitochondrial matrix",
+      "cytosol",
+      "nucleus",
+      "inner mitochondrial membrane"
+    ],
+    "answer": 1,
+    "explanation": "Glycolysis occurs in the cytosol.",
+    "src": "s.20"
+  },
+  {
+    "id": "L07-Q03",
+    "lecture": "L07",
+    "q": "Which statement about oxidation is correct?",
+    "options": [
+      "It increases the number of C–H bonds",
+      "It is the gain of electrons",
+      "It is the same as hydrogenation",
+      "It is the loss of electrons and always pairs with reduction"
+    ],
+    "answer": 3,
+    "explanation": "Oxidation = removal of electrons; always coupled with reduction.",
+    "src": "s.7, s.10"
+  },
+  {
+    "id": "L07-Q04",
+    "lecture": "L07",
+    "q": "NADPH is used mainly in:",
+    "options": [
+      "anabolism",
+      "the citric acid cycle",
+      "fermentation",
+      "catabolism"
+    ],
+    "answer": 0,
+    "explanation": "NADPH → anabolism; NADH → catabolism.",
+    "src": "s.19"
+  },
+  {
+    "id": "L07-Q05",
+    "lecture": "L07",
+    "q": "In the first step of the citric acid cycle, acetyl-CoA combines with:",
+    "options": [
+      "succinate",
+      "citrate",
+      "pyruvate",
+      "oxaloacetate"
+    ],
+    "answer": 3,
+    "explanation": "Acetyl + oxaloacetate (4C) → citric acid (6C).",
+    "src": "s.34"
+  },
+  {
+    "id": "L07-Q06",
+    "lecture": "L07",
+    "q": "One turn of the citric acid cycle produces:",
+    "options": [
+      "3 NADH, 1 FADH₂, 1 GTP, 2 CO₂",
+      "4 NADH, 0 FADH₂, 1 ATP, 3 CO₂",
+      "2 NADH, 2 FADH₂, 2 ATP, 1 CO₂",
+      "1 NADH, 1 FADH₂, 3 GTP, 2 CO₂"
+    ],
+    "answer": 0,
+    "explanation": "Net result shown in the cycle diagram.",
+    "src": "p.33"
+  },
+  {
+    "id": "L07-Q07",
+    "lecture": "L07",
+    "q": "The final electron acceptor of the respiratory chain is:",
+    "options": [
+      "ubiquinone",
+      "NAD⁺",
+      "cytochrome c",
+      "O₂"
+    ],
+    "answer": 3,
+    "explanation": "Electrons + O₂ + H⁺ → H₂O.",
+    "src": "s.40"
+  },
+  {
+    "id": "L07-Q08",
+    "lecture": "L07",
+    "q": "Cytochrome c oxidase contains:",
+    "options": [
+      "only ubiquinone",
+      "3 hemes and 1 Fe–S cluster",
+      "FMN and 8 Fe–S clusters",
+      "2 cytochrome hemes and 3 copper atoms"
+    ],
+    "answer": 3,
+    "explanation": "Cytochrome c oxidase = 2 hemes + 3 Cu.",
+    "src": "s.39"
+  },
+  {
+    "id": "L07-Q09",
+    "lecture": "L07",
+    "q": "Complete oxidation of one glucose yields about:",
+    "options": [
+      "15 ATP",
+      "4 ATP",
+      "2 ATP",
+      "30 ATP"
+    ],
+    "answer": 3,
+    "explanation": "~30 ATP vs 2 by glycolysis alone.",
+    "src": "s.41"
+  },
+  {
+    "id": "L07-Q10",
+    "lecture": "L07",
+    "q": "Skeletal muscle in oxygen shortage produces:",
+    "options": [
+      "lactate",
+      "citric acid",
+      "ethanol",
+      "acetyl-CoA"
+    ],
+    "answer": 0,
+    "explanation": "Lactate fermentation.",
+    "src": "s.26, p.26"
+  },
+  {
+    "id": "L07-Q11",
+    "lecture": "L07",
+    "q": "The ETC pumps protons:",
+    "options": [
+      "into the thylakoid lumen",
+      "from the cytosol to the matrix",
+      "from the intermembrane space to the matrix",
+      "from the matrix to the intermembrane space"
+    ],
+    "answer": 3,
+    "explanation": "H⁺ pumped from the matrix to the intermembrane space.",
+    "src": "s.35"
+  },
+  {
+    "id": "L07-Q12",
+    "lecture": "L07",
+    "q": "Which carrier transfers electrons from Complex I to cytochrome b-c1?",
+    "options": [
+      "Cytochrome c",
+      "Ubiquinone (ubiquinol)",
+      "FADH₂",
+      "NADPH"
+    ],
+    "answer": 1,
+    "explanation": "Complex I reduces ubiquinone to ubiquinol, which passes electrons on.",
+    "src": "s.37"
+  },
+  {
+    "id": "L08-Q01",
+    "lecture": "L08",
+    "q": "The O₂ released during photosynthesis comes from:",
+    "options": [
+      "CO₂",
+      "RuBP",
+      "glucose",
+      "water"
+    ],
+    "answer": 3,
+    "explanation": "Water photolysis: 2 H₂O → 4 H⁺ + 4 e⁻ + O₂.",
+    "src": "p.37"
+  },
+  {
+    "id": "L08-Q02",
+    "lecture": "L08",
+    "q": "Photosystem II has an absorption maximum of:",
+    "options": [
+      "700 nm",
+      "680 nm",
+      "450 nm",
+      "750 nm"
+    ],
+    "answer": 1,
+    "explanation": "PSII = P680; PSI = P700.",
+    "src": "p.15"
+  },
+  {
+    "id": "L08-Q03",
+    "lecture": "L08",
+    "q": "The Calvin cycle takes place in the:",
+    "options": [
+      "thylakoid lumen",
+      "stroma",
+      "thylakoid membrane",
+      "cytosol"
+    ],
+    "answer": 1,
+    "explanation": "Light-independent reactions occur in the stroma.",
+    "src": "p.45"
+  },
+  {
+    "id": "L08-Q04",
+    "lecture": "L08",
+    "q": "Cyclic electron flow produces:",
+    "options": [
+      "NADPH only",
+      "O₂ and NADPH",
+      "ATP and NADPH",
+      "ATP only"
+    ],
+    "answer": 3,
+    "explanation": "Only PSI is involved; ATP is made, no NADPH.",
+    "src": "p.44"
+  },
+  {
+    "id": "L08-Q05",
+    "lecture": "L08",
+    "q": "The enzyme that fixes CO₂ onto RuBP is:",
+    "options": [
+      "Ferredoxin-NADP⁺ reductase",
+      "RuBisCO",
+      "PEP carboxylase",
+      "ATP synthase"
+    ],
+    "answer": 1,
+    "explanation": "RuBisCO (ribulose-1,5-bisphosphate carboxylase/oxygenase).",
+    "src": "p.47, p.53"
+  },
+  {
+    "id": "L08-Q06",
+    "lecture": "L08",
+    "q": "The first stable product of carbon fixation in C3 plants is:",
+    "options": [
+      "3-phosphoglycerate",
+      "malate",
+      "oxaloacetate",
+      "glucose"
+    ],
+    "answer": 0,
+    "explanation": "CO₂ + RuBP → 2 × 3-phosphoglycerate (3C).",
+    "src": "p.47, p.52"
+  },
+  {
+    "id": "L08-Q07",
+    "lecture": "L08",
+    "q": "Photorespiration occurs when RuBisCO binds:",
+    "options": [
+      "O₂ instead of CO₂",
+      "CO₂ at high concentration",
+      "PEP",
+      "NADPH"
+    ],
+    "answer": 0,
+    "explanation": "Low CO₂ and high O₂ favour oxygenation.",
+    "src": "p.53–54"
+  },
+  {
+    "id": "L08-Q08",
+    "lecture": "L08",
+    "q": "In C4 plants, the Calvin cycle runs in:",
+    "options": [
+      "guard cells",
+      "mesophyll cells",
+      "bundle-sheath cells",
+      "epidermal cells"
+    ],
+    "answer": 2,
+    "explanation": "Spatial separation: uptake in mesophyll, Calvin cycle in bundle sheath.",
+    "src": "p.57"
+  },
+  {
+    "id": "L08-Q09",
+    "lecture": "L08",
+    "q": "CAM plants open their stomata:",
+    "options": [
+      "never",
+      "at night",
+      "only in winter",
+      "during the day"
+    ],
+    "answer": 1,
+    "explanation": "Night: stomata open, CO₂ stored as malate.",
+    "src": "p.60"
+  },
+  {
+    "id": "L08-Q10",
+    "lecture": "L08",
+    "q": "Which electron carrier transfers electrons from cytochrome b6/f to PSI?",
+    "options": [
+      "Plastocyanin",
+      "Ferredoxin",
+      "Plastoquinone",
+      "Pheophytin"
+    ],
+    "answer": 0,
+    "explanation": "b6/f → plastocyanin → P700.",
+    "src": "p.37"
+  },
+  {
+    "id": "L08-Q11",
+    "lecture": "L08",
+    "q": "Photosynthetically active radiation covers:",
+    "options": [
+      "400–750 nm",
+      "200–600 nm",
+      "750–1000 nm",
+      "100–400 nm"
+    ],
+    "answer": 0,
+    "explanation": "PhAR = 400–750 nm.",
+    "src": "p.8"
+  },
+  {
+    "id": "L08-Q12",
+    "lecture": "L08",
+    "q": "Maize and sugar cane are examples of:",
+    "options": [
+      "C4 plants",
+      "CAM plants",
+      "non-photosynthetic plants",
+      "C3 plants"
+    ],
+    "answer": 0,
+    "explanation": "C4 plants of hot, dry climates.",
+    "src": "p.57"
+  },
+  {
+    "id": "L09-Q01",
+    "lecture": "L09",
+    "q": "Which plant tissue consists of dead cells with lignified walls?",
+    "options": [
+      "Collenchyma",
+      "Sclerenchyma",
+      "Parenchyma",
+      "Chlorenchyma"
+    ],
+    "answer": 1,
+    "explanation": "Sclerenchyma is dead at maturity, with lignified walls.",
+    "src": "p.12"
+  },
+  {
+    "id": "L09-Q02",
+    "lecture": "L09",
+    "q": "Which element is a central component of chlorophyll?",
+    "options": [
+      "Magnesium",
+      "Iron",
+      "Potassium",
+      "Calcium"
+    ],
+    "answer": 0,
+    "explanation": "Mg is essential for chlorophyll.",
+    "src": "p.19"
+  },
+  {
+    "id": "L09-Q03",
+    "lecture": "L09",
+    "q": "Which is a micronutrient?",
+    "options": [
+      "Sulfur",
+      "Phosphorus",
+      "Boron",
+      "Nitrogen"
+    ],
+    "answer": 2,
+    "explanation": "Micronutrients: Fe, B, Cl, Mn, Zn, Cu, Mo, Ni.",
+    "src": "p.18"
+  },
+  {
+    "id": "L09-Q04",
+    "lecture": "L09",
+    "q": "The Hartig net is characteristic of:",
+    "options": [
+      "root nodules",
+      "arbuscular mycorrhizae",
+      "orchid mycorrhizae",
+      "ectomycorrhizae"
+    ],
+    "answer": 3,
+    "explanation": "In ECM, hyphae grow between root cortex cells forming the Hartig net.",
+    "src": "p.24"
+  },
+  {
+    "id": "L09-Q05",
+    "lecture": "L09",
+    "q": "The most common type of mycorrhiza is:",
+    "options": [
+      "arbuscular mycorrhiza",
+      "ectomycorrhiza",
+      "orchid mycorrhiza",
+      "ericoid mycorrhiza"
+    ],
+    "answer": 0,
+    "explanation": "AM ~72 % of plants; Glomeromycota.",
+    "src": "p.28"
+  },
+  {
+    "id": "L09-Q06",
+    "lecture": "L09",
+    "q": "Nitrogen-fixing Rhizobium bacteria form symbiosis mainly with:",
+    "options": [
+      "Poaceae",
+      "Fabaceae",
+      "Ericaceae",
+      "Orchidaceae"
+    ],
+    "answer": 1,
+    "explanation": "Root nodules typical of Fabaceae.",
+    "src": "p.33"
+  },
+  {
+    "id": "L09-Q07",
+    "lecture": "L09",
+    "q": "Which statement about xylem is correct?",
+    "options": [
+      "It consists of sieve tubes and companion cells",
+      "It transports water and minerals upward and is dead at maturity",
+      "It is living tissue",
+      "It transports sugars bidirectionally"
+    ],
+    "answer": 1,
+    "explanation": "Xylem: water + minerals, unidirectional, dead, lignified.",
+    "src": "p.37"
+  },
+  {
+    "id": "L09-Q08",
+    "lecture": "L09",
+    "q": "Which hormone closes stomata under water stress?",
+    "options": [
+      "Cytokinin",
+      "Gibberellin",
+      "Auxin",
+      "Abscisic acid"
+    ],
+    "answer": 3,
+    "explanation": "ABA causes guard cells to lose turgor.",
+    "src": "p.61"
+  },
+  {
+    "id": "L09-Q09",
+    "lecture": "L09",
+    "q": "Which phytohormone is a gas involved in fruit ripening?",
+    "options": [
+      "Salicylic acid",
+      "Auxin",
+      "Ethylene",
+      "Brassinosteroid"
+    ],
+    "answer": 2,
+    "explanation": "Ethylene.",
+    "src": "p.62"
+  },
+  {
+    "id": "L09-Q10",
+    "lecture": "L09",
+    "q": "Gibberellins were first isolated from:",
+    "options": [
+      "the fungus Gibberella fujikuroi",
+      "human urine",
+      "yeast",
+      "rapeseed pollen"
+    ],
+    "answer": 0,
+    "explanation": "Gibberella fujikuroi, causing abnormal rice growth.",
+    "src": "p.60"
+  },
+  {
+    "id": "L09-Q11",
+    "lecture": "L09",
+    "q": "Positive gravitropism is shown by:",
+    "options": [
+      "roots",
+      "shoots",
+      "leaves opening at night",
+      "flowers closing in the dark"
+    ],
+    "answer": 0,
+    "explanation": "Roots grow toward gravity; shoots are negatively gravitropic.",
+    "src": "p.67"
+  },
+  {
+    "id": "L09-Q12",
+    "lecture": "L09",
+    "q": "Red light converts phytochrome:",
+    "options": [
+      "into chlorophyll",
+      "from Pfr to Pr",
+      "from Pr to Pfr (active form)",
+      "into cryptochrome"
+    ],
+    "answer": 2,
+    "explanation": "Red → Pfr (active); far-red → Pr (inactive).",
+    "src": "p.69"
+  },
+  {
+    "id": "L09-Q13",
+    "lecture": "L09",
+    "q": "Betalains are found only in:",
+    "options": [
+      "Caryophyllales",
+      "Fabaceae",
+      "Poaceae",
+      "Ericaceae"
+    ],
+    "answer": 0,
+    "explanation": "Betalains occur only in Caryophyllales and never with anthocyanins.",
+    "src": "p.55"
+  },
+  {
+    "id": "L09-Q14",
+    "lecture": "L09",
+    "q": "Which hormone was first isolated by Kögl in 1933 from human urine?",
+    "options": [
+      "Cytokinin",
+      "Ethylene",
+      "Abscisic acid",
+      "Auxin (IAA)"
+    ],
+    "answer": 3,
+    "explanation": "Indole-3-acetic acid.",
+    "src": "p.59"
+  },
+  {
+    "id": "L10-Q01",
+    "lecture": "L10",
+    "q": "Which is NOT one of the four basic animal tissue types?",
+    "options": [
+      "Nervous",
+      "Vascular",
+      "Epithelial",
+      "Connective"
+    ],
+    "answer": 1,
+    "explanation": "The four are epithelial, connective, muscle and nervous.",
+    "src": "p.9"
+  },
+  {
+    "id": "L10-Q02",
+    "lecture": "L10",
+    "q": "The correct order of early embryonic stages is:",
+    "options": [
+      "fertilised egg, blastula, morula, gastrula",
+      "fertilised egg, morula, blastula, gastrula",
+      "morula, fertilised egg, gastrula, blastula",
+      "gastrula, blastula, morula, fertilised egg"
+    ],
+    "answer": 1,
+    "explanation": "Egg → morula → blastula → gastrula.",
+    "src": "p.17"
+  },
+  {
+    "id": "L10-Q03",
+    "lecture": "L10",
+    "q": "Hydra is built from:",
+    "options": [
+      "two cell layers (gastrula level)",
+      "one cell layer",
+      "three germ layers",
+      "a coelom"
+    ],
+    "answer": 0,
+    "explanation": "Hydra stays at the gastrula level with two layers.",
+    "src": "p.19"
+  },
+  {
+    "id": "L10-Q04",
+    "lecture": "L10",
+    "q": "Roundworms have which type of body cavity?",
+    "options": [
+      "True coelom",
+      "Gastrovascular cavity only",
+      "Pseudocoelom",
+      "Acoelomate"
+    ],
+    "answer": 2,
+    "explanation": "Roundworms are pseudocoelomates.",
+    "src": "p.22"
+  },
+  {
+    "id": "L10-Q05",
+    "lecture": "L10",
+    "q": "Insects exchange gases mainly through:",
+    "options": [
+      "gills",
+      "tracheae opening by spiracles",
+      "the epidermis only",
+      "lungs"
+    ],
+    "answer": 1,
+    "explanation": "Tracheal system with spiracles.",
+    "src": "p.40–41"
+  },
+  {
+    "id": "L10-Q06",
+    "lecture": "L10",
+    "q": "Which animals have an open circulatory system?",
+    "options": [
+      "Earthworms",
+      "Mammals",
+      "Cephalopods",
+      "Insects"
+    ],
+    "answer": 3,
+    "explanation": "Insects, crustaceans and mussels: open system with haemolymph.",
+    "src": "p.47–49"
+  },
+  {
+    "id": "L10-Q07",
+    "lecture": "L10",
+    "q": "An amphibian heart has:",
+    "options": [
+      "1 atrium and 2 ventricles",
+      "2 atria and 1 ventricle",
+      "1 atrium and 1 ventricle",
+      "2 atria and 2 ventricles"
+    ],
+    "answer": 1,
+    "explanation": "Amphibians: 2 atria + 1 ventricle with mixed blood.",
+    "src": "p.54"
+  },
+  {
+    "id": "L10-Q08",
+    "lecture": "L10",
+    "q": "The nervous system of cnidarians is a:",
+    "options": [
+      "ventral nerve cord",
+      "brain with spinal cord",
+      "radial nerve ring",
+      "nerve net"
+    ],
+    "answer": 3,
+    "explanation": "Cnidarians have a nerve net.",
+    "src": "p.62"
+  },
+  {
+    "id": "L10-Q09",
+    "lecture": "L10",
+    "q": "Malpighian tubules belong to the excretory system of:",
+    "options": [
+      "mussels",
+      "vertebrates",
+      "cnidarians",
+      "insects"
+    ],
+    "answer": 3,
+    "explanation": "They join the insect gut between midgut and hindgut.",
+    "src": "p.65"
+  },
+  {
+    "id": "L10-Q10",
+    "lecture": "L10",
+    "q": "Which is NOT a chamber of the ruminant stomach?",
+    "options": [
+      "Rumen",
+      "Gizzard",
+      "Reticulum",
+      "Omasum"
+    ],
+    "answer": 1,
+    "explanation": "Rumen, reticulum, omasum, abomasum; the gizzard is in birds.",
+    "src": "p.72, p.74"
+  },
+  {
+    "id": "L10-Q11",
+    "lecture": "L10",
+    "q": "Which organ stores and concentrates bile?",
+    "options": [
+      "Gall bladder",
+      "Liver",
+      "Stomach",
+      "Pancreas"
+    ],
+    "answer": 0,
+    "explanation": "The liver makes bile; the gall bladder stores and concentrates it.",
+    "src": "p.73"
+  },
+  {
+    "id": "L10-Q12",
+    "lecture": "L10",
+    "q": "Which animals have no definite respiratory system?",
+    "options": [
+      "Crayfish",
+      "Fish",
+      "Planarians and earthworms",
+      "Insects"
+    ],
+    "answer": 2,
+    "explanation": "Gas exchange through the epidermis.",
+    "src": "p.30"
+  },
+  {
+    "id": "L11-Q01",
+    "lecture": "L11",
+    "q": "Which classification groups organisms by shared derived characters?",
+    "options": [
+      "Cladistic (phylogenetic)",
+      "Intuitive",
+      "Alphabetical",
+      "Phenetic"
+    ],
+    "answer": 0,
+    "explanation": "Cladistic classification is based on shared advanced characters (synapomorphies).",
+    "src": "p.10"
+  },
+  {
+    "id": "L11-Q02",
+    "lecture": "L11",
+    "q": "A shared derived character state defining a lineage is a(n):",
+    "options": [
+      "autapomorphy",
+      "plesiomorphy",
+      "homoplasy",
+      "synapomorphy"
+    ],
+    "answer": 3,
+    "explanation": "Synapomorphy = derived state shared by a lineage.",
+    "src": "p.13"
+  },
+  {
+    "id": "L11-Q03",
+    "lecture": "L11",
+    "q": "The spines of cacti and euphorbs are an example of:",
+    "options": [
+      "synapomorphy",
+      "typification",
+      "homoplasy by convergence",
+      "homology"
+    ],
+    "answer": 2,
+    "explanation": "Not closely related; similarity by convergence.",
+    "src": "p.18–19"
+  },
+  {
+    "id": "L11-Q04",
+    "lecture": "L11",
+    "q": "The starting point of zoological nomenclature is:",
+    "options": [
+      "1758",
+      "1707",
+      "1753",
+      "1999"
+    ],
+    "answer": 0,
+    "explanation": "1758 (animals); 1753 (plants).",
+    "src": "p.26"
+  },
+  {
+    "id": "L11-Q05",
+    "lecture": "L11",
+    "q": "Which is correctly written according to zoological rules?",
+    "options": [
+      "homo sapiens Linnaeus, 1758 (both parts lowercase)",
+      "Homo Sapiens Linnaeus, 1758 (both parts capitalised)",
+      "Homo sapiens L. (no year required in zoology)",
+      "Homo sapiens Linnaeus, 1758"
+    ],
+    "answer": 3,
+    "explanation": "Genus capitalised, epithet lowercase, italics, author + year.",
+    "src": "p.23, p.25"
+  },
+  {
+    "id": "L11-Q06",
+    "lecture": "L11",
+    "q": "Brackets around the author in Pan troglodytes (Blumenbach, 1775) mean that:",
+    "options": [
+      "the author is unknown",
+      "the species was originally described in a different genus",
+      "the species is extinct",
+      "the name is a junior synonym"
+    ],
+    "answer": 1,
+    "explanation": "Originally Simia troglodytes.",
+    "src": "p.25"
+  },
+  {
+    "id": "L11-Q07",
+    "lecture": "L11",
+    "q": "The code for naming animals is the:",
+    "options": [
+      "ICNP",
+      "BioCode",
+      "ICN",
+      "ICZN"
+    ],
+    "answer": 3,
+    "explanation": "International Code of Zoological Nomenclature (1999).",
+    "src": "p.27"
+  },
+  {
+    "id": "L11-Q08",
+    "lecture": "L11",
+    "q": "Under the principle of priority, the valid name is:",
+    "options": [
+      "the most widely used one",
+      "the name chosen by the museum",
+      "the oldest available name",
+      "the newest name"
+    ],
+    "answer": 2,
+    "explanation": "The first (oldest) name is used; later ones are junior synonyms.",
+    "src": "p.30"
+  },
+  {
+    "id": "L11-Q09",
+    "lecture": "L11",
+    "q": "The name-bearing type of a genus is:",
+    "options": [
+      "a holotype",
+      "a syntype",
+      "a type species",
+      "a type genus"
+    ],
+    "answer": 2,
+    "explanation": "Species → holotype; genus → type species; family → type genus.",
+    "src": "p.33"
+  },
+  {
+    "id": "L11-Q10",
+    "lecture": "L11",
+    "q": "Iris is used for a plant genus and an insect genus. This is:",
+    "options": [
+      "allowed, because homonymy applies only within one code",
+      "a synonym",
+      "an unavailable name",
+      "forbidden; one must be renamed"
+    ],
+    "answer": 0,
+    "explanation": "Homonyms can be duplicated between plants, animals and bacteria.",
+    "src": "p.36"
+  },
+  {
+    "id": "L11-Q11",
+    "lecture": "L11",
+    "q": "Which is NOT one of Linnaeus' seven ranks?",
+    "options": [
+      "Domain",
+      "Family",
+      "Class",
+      "Order"
+    ],
+    "answer": 0,
+    "explanation": "The seven: kingdom, phylum, class, order, family, genus, species (domain is a later, higher rank).",
+    "src": "p.5, p.7"
+  },
+  {
+    "id": "L11-Q12",
+    "lecture": "L11",
+    "q": "Similarity resulting from common ancestry is called:",
+    "options": [
+      "reversal",
+      "homoplasy",
+      "convergence",
+      "homology"
+    ],
+    "answer": 3,
+    "explanation": "Homology, e.g. vertebrate forelimb bones.",
+    "src": "p.18"
+  },
+  {
+    "id": "L12-Q01",
+    "lecture": "L12",
+    "q": "Lamarck's theory is based on:",
+    "options": [
+      "genetic drift",
+      "Mendelian laws",
+      "inheritance of acquired traits",
+      "natural selection of random mutations"
+    ],
+    "answer": 2,
+    "explanation": "Lamarck: tendency to perfection + inheritance of acquired traits.",
+    "src": "p.3"
+  },
+  {
+    "id": "L12-Q02",
+    "lecture": "L12",
+    "q": "On the Origin of Species was published in:",
+    "options": [
+      "1838",
+      "1900",
+      "1858",
+      "1859"
+    ],
+    "answer": 3,
+    "explanation": "1859; 1858 was the joint paper with Wallace.",
+    "src": "p.5"
+  },
+  {
+    "id": "L12-Q03",
+    "lecture": "L12",
+    "q": "Mendel's laws were rediscovered in:",
+    "options": [
+      "1866",
+      "1859",
+      "1900",
+      "1930"
+    ],
+    "answer": 2,
+    "explanation": "Proposed 1865–66, rediscovered 1900.",
+    "src": "p.6"
+  },
+  {
+    "id": "L12-Q04",
+    "lecture": "L12",
+    "q": "Which is NOT a condition for natural selection?",
+    "options": [
+      "Heritability of the trait",
+      "Variation in a trait",
+      "The environment creates the favourable trait",
+      "Differential reproduction"
+    ],
+    "answer": 2,
+    "explanation": "Selection acts only on existing variation.",
+    "src": "p.12, p.21"
+  },
+  {
+    "id": "L12-Q05",
+    "lecture": "L12",
+    "q": "Human birth weight is an example of:",
+    "options": [
+      "sexual selection",
+      "directional selection",
+      "stabilising selection",
+      "disruptive selection"
+    ],
+    "answer": 2,
+    "explanation": "Intermediate weights are favoured.",
+    "src": "p.14"
+  },
+  {
+    "id": "L12-Q06",
+    "lecture": "L12",
+    "q": "Industrial melanism in the peppered moth is an example of:",
+    "options": [
+      "disruptive selection",
+      "stabilising selection",
+      "genetic drift",
+      "directional selection"
+    ],
+    "answer": 3,
+    "explanation": "Shift toward dark forms due to pollution and bird predation.",
+    "src": "p.17"
+  },
+  {
+    "id": "L12-Q07",
+    "lecture": "L12",
+    "q": "According to the lecture, the long neck of giraffes results from:",
+    "options": [
+      "reaching high trees",
+      "genetic drift",
+      "inheritance of acquired traits",
+      "sexual selection (male fights)"
+    ],
+    "answer": 3,
+    "explanation": "Long neck = sexual selection, not adaptation to high trees.",
+    "src": "p.18"
+  },
+  {
+    "id": "L12-Q08",
+    "lecture": "L12",
+    "q": "Random change of allele frequencies, strongest in small populations, is:",
+    "options": [
+      "genetic drift",
+      "mutation",
+      "gene flow",
+      "natural selection"
+    ],
+    "answer": 0,
+    "explanation": "Genetic drift.",
+    "src": "p.24–25"
+  },
+  {
+    "id": "L12-Q09",
+    "lecture": "L12",
+    "q": "A new population founded by a few individuals loses genetic variation. This is the:",
+    "options": [
+      "founder effect",
+      "adaptive radiation",
+      "gene flow",
+      "bottleneck effect"
+    ],
+    "answer": 0,
+    "explanation": "Founder effect.",
+    "src": "p.27"
+  },
+  {
+    "id": "L12-Q10",
+    "lecture": "L12",
+    "q": "Rapid diversification of a single ancestral line (e.g. Galápagos finches) is called:",
+    "options": [
+      "gradualism",
+      "extinction",
+      "convergence",
+      "adaptive radiation"
+    ],
+    "answer": 3,
+    "explanation": "Adaptive radiation.",
+    "src": "p.32"
+  },
+  {
+    "id": "L12-Q11",
+    "lecture": "L12",
+    "q": "The punctuated equilibrium model proposes:",
+    "options": [
+      "no change at all",
+      "continuous, slow change",
+      "change only by drift",
+      "long stasis interrupted by rapid change"
+    ],
+    "answer": 3,
+    "explanation": "Discontinuous change vs gradualism.",
+    "src": "p.34"
+  },
+  {
+    "id": "L12-Q12",
+    "lecture": "L12",
+    "q": "A mass extinction is defined as the loss of:",
+    "options": [
+      "> 10 % of species",
+      "> 50 % of species",
+      "> 75 % of organisms in a short time",
+      "all species"
+    ],
+    "answer": 2,
+    "explanation": "Five mass extinctions, each > 75 %.",
+    "src": "p.37"
+  }
+]

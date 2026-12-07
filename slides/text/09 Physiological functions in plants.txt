@@ -1,0 +1,1387 @@
+
+=== SLIDE 1 ===
+Physiological functions
+in plants
+Jana Kocourková
+kocourkovaj@fzp.czu.cz
+=== SLIDE 2 ===
+Plant Physiology Introduction and Definition
+➢ A biological science, a subdiscipline of botany, concerned with the general
+patterns governing the life processes of plants
+￼
+By EncycloPetey - https://commons.wikimedia.org/w/index.php?curid=2944554
+Five key areas of
+study within plant
+physiology
+=== SLIDE 3 ===
+What Plant Physiology studies
+❑ Main life processes of plants at many levels of scale of size and time
+(from molecular processes to organs and seconds to years)
+• Respiration
+• Photosynthesis
+• Plant nutrition
+• Accumulation of substances
+• Biosynthesis
+➢ These processes enable plants to grow and develop, and flower and
+fruit – to reproduce themselves
+• On basis of genetic and molecular mechanisms
+• Plant hormone functions, tropisms, nastic movements, photoperiodism,
+photomorphogenesis, circadian rhythms, environmental stress physiology,
+seed germination, dormancy and stomata function and transpiration, both
+parts of plant water relations
+=== SLIDE 4 ===
+Phytochemistry
+• principally the same as for all other life forms
+• differ only in the details of the molecules into which they are assembled
+The chemical elements of plants – carbon (C), oxygen (O), hydrogen (H), nitrogen
+N), phosphorus (P), potassium (K), sulfur (S), etc.
+Secondary metabolic compounds (phytohormons)
+Wide array of chemical compounds not found in other organisms used to function
+and survive. Plants use them to cope with their environment.
+▪ Photosynthesis – requires a large array of pigments, enzymes, and other
+compounds to function
+▪ Chemical defense (plant cannot move) – from herbivores, pathogens and
+competition from other plants (toxins and foul-tasting or smelling chemicals)
+• Some compounds defend plants against disease, permit survival during
+drought, and prepare plants for dormancy, while other compounds are used
+to attract pollinators or herbivores to spread ripe seeds.
+=== SLIDE 5 ===
+Molecullar & Cell biology
+At the smallest scale are molecular
+interactions of photosynthesis and
+internal diffusion of water, minerals,
+and nutrients.
+￼
+The basic processes of higher plants
+such as reproduction, flowering, sex
+determination, incompatible systems
+and resistance to biotic and abiotic
+environmental stress factors are
+determined by molecular and genetic
+mechanisms.
+=== SLIDE 6 ===
+Cell signaling
+• Plants are sessile organisms need to respond to surroundings
+• Multicellular organisms coordination of internal processes
+• The need to obtain information from both the external and internal environment
+signals: physical (light, tissue pressure changes, temperature changes)
+chemical (phytohormones, sugars, ion gradients, pathogens ...)
+• Part of any communication process that governs basic activities of cells and coordinates all cell
+actions
+• The ability of cells to perceive and correctly respond to their microenvironment –the basis of
+development, tissue repair, and immunity, as well as normal tissue homeostasis
+• Errors in signaling interactions and cellular information processing are responsible for diseases
+Cellular interactions
+A cell’s function is influenced by the environment, or niche, in which it resides.
+Cell–cell interaction
+• refers to the direct interactions between cell surfaces –crucial role in the development and function of
+multicellular organisms
+• allow cells to communicate with each other in response to changes in their microenvironment
+• being able to send and receive signals is essential for the survival of the cell
+￼
+￼
+=== SLIDE 7 ===
+Cellular interactions
+Plant cell walls – barriers for cell-cell communication (solid polysaccharide wall, low permeability).
+➢ Specialized channels–plasmodesmata connect of cytosol of adjacent cells
+• small molecules (<1,000 Da) – ions, amino acids, and sugars, can diffuse freely through and they include
+signaling molecule and transcription factors.
+• the size of the channel is also regulated to allow molecules up to 10,000 Da in size – the permeability of these
+channels is dependent on many factors, including Ca2+ concentration
+• Symplastic transport system x symplastic barriers
+The cell-cell interactions facilitated by plasmodesmata play an important role in development of plant cells and
+tissues and defense against viral infection.
+➢ Apoplastic transport system between microfibrils of the cell wall–4 nm, transport of water and minerals
+￼
+￼
+￼
+￼
+=== SLIDE 8 ===
+Plant Anatomy and Morphology
+Anatomy –Internal Structure and Development of Plants, Overview
+￼
+• The Origin of Multicellularity
+• Development of the Shoot System in Vascular Plants
+• Apical Meristem
+• Location of Primary Tissue in Roots, Stems, and Their Outgrowths (e.g., Leaves)
+• Types of vascular bundles
+• Xylem cells
+• Phloem cells
+• Secondary growth
+• The effect of hormones on cell growth and development
+=== SLIDE 9 ===
+•Growth and development of plants, the origin of multicellularity
+￼
+Cell and plant polarity –given by directed cell division and directed cell growth,
+correlation with orientation of cell division, meristem formation and transport of
+substances
+￼
+Fig.: The arrangement of cellulose microfibrils interacting
+with the cytoskeleton in the cortical cytoplasm,
+perpendicular to the direction of cell elongation
+http://kfrserver.natur.cuni.cz/lide/lhotakova/MB130P74/prednasky/2012_prednaska08.pdf
+Symetric
+cell
+division
+Asymetric
+cell
+division
+The plane and symmetry of cell division influence the direction of
+growth and the development of plant structure
+=== SLIDE 10 ===
+Growth and development of plant organism
+is based on interaction of cells
+• Growth–acquisition of size, volume, area or weight of cells or
+whole organs
+• Differentiation–functional differentiation of cells or organs
+according to their specialization
+• Morphogenesis–development of cell or whole plant shape
+• Development (ontogeny) –given by the sum of processes of
+growth and differentiation, it must be firmly set in time and
+spatially oriented
+• Totipotency–ability of plant cells to regenerate whole plant
+under appropriate conditions
+From a totipotent ("all-powerful") non-specialized cell
+(meristematic), a cell becomes structurally and functionally
+specialized
+• Dedifferentiation–regaining the ability of cells to implement
+multiple development programs, cells that have already
+earned their specialization hardly lose it and cannot
+specialize in another type of cell.
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 11 ===
+Plant Physiology on different levels of plant organism
+Plant physiology deals with interactions
+between cells, tissues, and organs within a
+plant.
+On the level of cell –
+• streaming cytoplasm is enable the transport and
+exchange of nutrients among various parts of the
+cell or between cells
+On the level of tissues (multicellularity)
+• Meristematic tissue – dividing tissue. In the early
+stages of embryonic development, all cells divide
+(protomeristem)
+• Different cells and tissues are physically and
+chemically specialized to perform different functions
+• Permanent tissues
+a/ Parenchyma
+b/ Collenchyma
+c/ Sclerenchyma
+￼
+https://www.youtube.com/watch?v=BB5rvjZzgFU
+Elodea sp. streaming cytoplasm
+￼
+=== SLIDE 12 ===
+Plant tissues
+CHARACTERISTICS FUNCTION LOCATION
+PARENCHYMA• basic packaging tissue, fills the
+spaces between other tissues
+unspecialized/ undifferentiated
+cells with thin cell walls made of
+cellulose
+• large intercellular spaces
+• cells have dense cytoplasm and
+nucleus and large vacuole
+• provide support to plants
+• STORAGE PARENCHYMA – parenchyma of
+stem and roots stores nutrients and water
+• CHLORENCHYMA – contains chloroplast
+with chlorophyll, performs photosynthesis
+• AERENCHYMA – aquatic plants, large air
+spaces, provide buoyancy to plants to
+help them float and exchange gases
+• in non woody or soft parts of
+roots, stem, flowers, leaves
+and fruits
+COLLENCHYMA• living, elongated and
+irregularly thickened cells at
+the corners
+• made of cellulose or pectin
+• very less of no intercellular
+spaces, cells with a nucleus,
+dense cytoplasm and large
+vacuole
+• cells provide flexibility (elasticity) and
+mechanical support to the aerial parts
+of the plants and allows them to bend
+• type of tissue found below
+epidermis of leaves, outer
+layer of cells in young stem,
+and in leaf stalks
+SCLERENCHYMA• long cells, narrow thick-walled
+due to deposition of lignin –
+lignified walls with pits
+• lack intercellular spaces due to
+deposition of lignin
+• do not have a nucleus and
+cytoplasm and are dead
+• provides rigidity and strength to plants
+and makes it hard
+• can bear stress and strains
+• this type of cells are found in
+stems, around vascular
+bundles
+=== SLIDE 13 ===
+Plant Physiology on different levels of plant organism
+On the level of organs
+• Roots and rhizoids function to
+anchor the plant and acquire
+minerals in the soil. Leaves catch
+light in order to manufacture
+nutrients.
+For both of these organs to remain
+living, minerals that the roots acquire
+must be transported to the leaves, and
+the nutrients manufactured in the
+leaves must be transported to the roots.
+• vascular tissue
+￼
+https://www.omicsonline.org/plant-physiology-and-phytochemistry-journal-of-horticulture-peer-reviewed-open-
+access-journals.php
+￼
+￼
+=== SLIDE 14 ===
+￼
+￼
+Four basic parts of plants – Plant morphology and anatomy
+Leaves – Shape and size of leaves vary among plants
+• Leaf Base
+• Petiole
+• Lamina (blade)
+• Midrib
+• Veins
+• Margins (edges)
+Veins - Systems of tubes (xylem and phloem) for the
+transport of nutrients and water
+Flowers – the seed-bearing part of a plant
+• Consist of reproductive organs (stamens and carpels)
+that are typically surrounded by a brightly colored
+corolla (petals) and a green calyx (sepals)
+•Vary in size, shape, and colors
+•Stamens – male part of flower has
+2 parts –
+• filament, anther
+• pistil – female part of flower
+has 3 parts – stigma, style, ovary
+Flowering plants are called angiosperms
+￼
+Roots – underground or above ground
+Functions – anchor plant and hold upright,
+• absorb water and minerals from soil and
+conduct to stem
+• store food
+Stem – functions, external and internal
+morphology
+• Movement of water and minerals from
+the roots upward
+• Movement of manufactured food down
+• Used for food storageand reproduction of plants
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 15 ===
+Roots
+￼
+TAPROOT FIBROUS ROOT
+One large, long root There is not one large, long root
+Penetrates deeply into the soil Does not penetrate deeply, is
+shallow
+Is the differentiated primary root Is not the differentiated primary
+root
+Primary root becomes the
+taproot Primary root is eliminated
+Does not develop from the stem Develops from the stem
+Has lateral roots developing from
+main root
+Does not have lateral roots
+developing from one main root
+Found in dicots Found in monocots
+Found in gymnosperms Not found in gymnosperms
+Not found in most grasses Is found in most grasses
+Can act as a storage organ for
+food in some cases
+Never acts as a storage organ for
+food
+Does not form a net to hold soil
+particles together at the surface
+Does form a network to hold
+many soil particles together at
+the surface
+Can reach water at great depths Can’t reach water at great depths
+￼
+Side roots–uptake mainly nutrition and water. Hair
+roots uptake oxygen and micronurients and water
+=== SLIDE 16 ===
+Roots
+￼
+=== SLIDE 17 ===
+Plant-Soil Interactions: Nutrient Uptake
+Chemical elements and compounds – necessary for plant growth, plant metabolism and their
+external supply.
+➢ In its absence, the plant is unable to complete a normal life cycle–
+Justus von Liebig's law of the minimum.
+• The total essential plant nutrients include seventeen different elements.
+• Plants must obtain the following mineral nutrients from their growing medium:
+• The macronutrients: nitrogen (N), phosphorus (P), potassium (K), calcium (Ca), sulfur (S),
+magnesium (Mg), carbon (C), oxygen (O), hydrogen (H)
+• The micronutrients (or trace minerals): iron (Fe), boron (B), chlorine (Cl), manganese (Mn),
+zinc (Zn), copper (Cu), molybdenum (Mo), nickel (Ni)
+Macronutrients –building blocks of crucial cellular components like proteins and nucleic acids; as the
+name suggests, they are required in large quantities.
+• Carbon, hydrogen, and oxygen are also considered macronutrients as they are required in large quantities to
+build the larger organic molecules of the cell; however, they represent the non-mineral class of
+macronutrients, plants obtain C and O from the air, H almost entirely from the water.
+Micronutrients, including iron, zinc, manganese, and copper, are required in very small amounts.
+• Often required as cofactors for enzyme activity
+￼
+=== SLIDE 18 ===
+Plant-Soil Interactions: Nutrient Uptake
+Plant growth and development largely depend on the combination and concentration of mineral
+nutrients available in the soil. A deficiency of any one of them may result in decreased plant
+productivity and/or fertility.
+• Symptoms of nutrient deficiency may include stunted growth, death of plant tissue, or yellowing
+of the leaves caused by a reduced production of chlorophyll, a pigment needed for photosynthesis.
+➢ significant impact on agriculture,
+➢ reduced crop yield or reduced plant quality.
+➢ Nutrient deficiency can also lead to reduced overall biodiversity since plants serve as the
+producers that support most food webs.
+Changes in the climate and atmosphere can have serious effects on plants.
+• e.g. changes in the availability of certain nutrients.
+In a world of continual global climate change, it is important to understand the strategies that plants
+have evolved to allow them to cope with some of these obstacles.
+Plant physiology serves as the theoretical basis for increasing the total productivity of plants,
+improving their nutritional value and raising the quality of tissue and organs for using in industry.
+Research in Plant Physiology provides a scientific basis for the rational planting of crops in regard to
+soil and climatic conditions.
+https://www.cropnutrition.com/efu-plant-analysis
+=== SLIDE 19 ===
+Macronutrients – necessary in large quantities
+Element Form of uptake Notes
+Nitrogen NO3
+−, NH4
++ Nucleic acids, proteins, hormones, etc.
+Oxygen O2 H2O Cellulose, starch, other organic
+compounds
+Carbon CO2
+Cellulose, starch, other organic
+compounds
+Hydrogen H2O Cellulose, starch, other organic
+compounds
+Potassium K+ Cofactor in protein synthesis, water
+balance, etc.
+Calcium Ca2+ Membrane synthesis and stabilization
+Magnesium Mg2+ Element essential for chlorophyll
+Phosphorus H2PO4− Nucleic acids, phospholipids, ATP
+Sulfur SO4
+2− Constituent of proteins
+=== SLIDE 20 ===
+Micronutrients – necessary in small quantities
+Element Form of uptake Notes
+Chlorine Cl− Photosystem II and stomata function
+Iron Fe2+, Fe3+ Chlorophyll formation and nitrogen fixation
+Boron H3BO3 Crosslinking pectin
+Manganese Mn2+ Activity of some enzymes and photosystem II
+Zinc Zn2+ Involved in the synthesis of enzymes and chlorophyll
+Copper Cu+ Enzymes for lignin synthesis
+Mineral nutrients – usually obtained from the soil through plant roots
+–many factors can affect the efficiency of nutrient acquisition
+• The chemistry and composition of certain soils can make it harder for plants to absorb
+nutrients.
+• Soil properties like water content, pH, and compaction may exacerbate these problems.
+One of the most universal adaptations to nutrient-limited soils is a change in root structure
+that may increase the overall surface area of the root to increase nutrient acquisition or
+may increase elongation of the root system to access new nutrient sources.
+=== SLIDE 21 ===
+￼
+The majority of Vascular Plants form Symbiosis with Fungi
+https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.14976 Brundrett & Tedersoo, 2018
+=== SLIDE 22 ===
+￼
+Symbiotic relationships between plants and mycorrhizal
+fungi are around 475 million years old.
+https://www.spun.earth/networks/mycorrhizal-fungi
+￼
+￼
+￼
+=== SLIDE 23 ===
+Root – types of mycorrhizes
+￼
+Bückinget al., 2012
+The soil mycorrhizae are
+important for plant growth
+development and health.
+Mycorrhizaes require
+synchronized plant-fungal
+development, since hyphae
+only colonize young roots
+(except mycorrhizal orchids
+and exploitive VAM).
+=== SLIDE 24 ===
+Ectomycorrhizae – most conspicuous, easily recognized
+￼
+• Plant roots are enclosed
+by a sheath of fungal
+hyphae – fungal mycelium
+penetrates between cells
+in cortex of the root.
+• Fungal tissue forms up to
+40% mass of root
+￼
+• Parenchyma of root cortex is surrounded by
+hyphae – Hartig net.
+• Roots become thicker and repeatedly
+branched, miss small own hairs which are
+substituted with fungal hyphae
+• Hyphae also extend out into the soil –
+extramatrical hyphae
+=== SLIDE 25 ===
+￼
+￼
+Repeatly branched infected roots (left),
+nearly non-branched roots without
+mycorrhizae
+Ectomycorrhizae – most conspicuous, easily recognized
+=== SLIDE 26 ===
+Examplesofectomycorrhizalfungi
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+Ectomycorrhizae – most conspicuous, easily recognized
+=== SLIDE 27 ===
+Ectomycorrhizae – most conspicuous, easily recognized
+• Mycorrhizal association important in forestry – 2000 plant species with over 5000
+species of fungi – evolved during the period of rapid angiosperm radiation in the
+Cretaceous
+• Primarily temperate trees and eucalyptus, majority species of coniferous and deciduous trees
+• 14CO2 from plants appears as 14C in fungus. Sucrose from plant converted into trehalose,
+mannitol by fungus. Estimates that up to 10% (or more) of photosynthate produced by trees is
+passed to mycorrhizae and other rhizosphere organisms
+Benefits to trees
+• Fungi increase supply of inorganic nutrients to tree – tree growth is better when mycorrhizae are
+present.
+• Extramatrical hyphae extend over a larger volume of soil than roots can – it increases ability to
+absorb insoluble nutrients such as P (phosfate is commonly defficient in natural soil).
+• Plant hormones produced by fungus changes the physiological state of roots – physiologically
+active root area for nutrient and water absorption is increased
+• Increases tolerance of plant to drought, high temperatures, pH extremes, heavy metals
+• Increases resistance to infection by root pathogens – provides a physical barrier
+Benefits to fungus
+In return for their beneficial effect on nutrient uptake, the host plant transfers between 4
+and 20% of its photosynthetically fixed carbon to the mycorrhizal fungus
+=== SLIDE 28 ===
+• The most common type of mycorrhizal association, ca 72%,
+high number of plant species (300,000), but only few species
+of fungi, ca 230 species (Glomeromycota)
+• Found in species in all divisions of terrestrial plants – widely
+distributed in annuals, perennials, temperate and tropical trees,
+crop and wild plants, estimated to occur on 300,000 plant spp.
+• Very old, fossils of spores found as old as first land plants – 460
+mya
+• Glomeromycota are very low specific – one fungal species may
+form association with many different plant species, but obligate
+(cannot survive without symbiosis)
+• Instead of forming a sheath around the root, in endomycorrhizae,
+the hyphae of the fungi penetrate between the cell walls and also
+penetrate the cells of the root, forming arbuscules and branched
+structures. The fungi along with root hairs aid in transferring
+water and nutrients from the soil to the plant.
+• AM – much less known about these associations than about
+ectomycorrhizae
+￼
+￼
+• Intracellular hyphae analogous to haustoria
+– arbuscules – tree like branching pattern
+• Typically disintegrate after ca 2 weeks in
+plant cell and release nutrients
+￼
+Arbuscular mycorrhizae (AM) -
+Endomycorrhizae
+=== SLIDE 29 ===
+Weat plant profites from AM
+￼
+￼
+Later stage of colonization. The arbuscules
+contract and degenerate, and more vesicles
+develop.
+Arbuscular mycorrhizae(AM) -Endomycorrhizae
+￼
+Glomus mosseae, větvenýarbusculus
+Brundrett et al. 1984 Can. J. Bot. 62: 2128
+￼
+• Compared to ectomycorrhiza, we find arbuscular
+representatives mainly in herbal communities and
+abundantly in tropical areas.
+• Ecto- and endomycorrhiza are not mutually exklusive!
+A team of scientists from the Czech Republic, the USA and the Netherlands has discovered genes that allow plants to
+symbiosis with soil fungi that provide them with water and mineral nutrients. It works through plant hormones called
+strigolactones. "These hormones can be used, for example, in agriculture to fight weeds," said Markéta Růžičková from
+the Academy of Sciences of the Czech Republic., September 15, 2019 5:49
+Lidovky.cz > Relax > Věda Zdroj: https://www.lidovky.cz/relax/veda/vedci-objevili-geny-ktere-umoznuji-rostlinam-symbiozu-s-
+houbami.A190912_104954_ln_veda_ape
+=== SLIDE 30 ===
+Orchid mycorrhizae (Endomycorrhizae)
+• Orchids – orchid seeds are very small and do not contain enough
+organic reserves to allow development of the plant. Must be infected
+soon after germination – fungus provides seedling with carbohydrates.
+• Orchid keeps fungus in check by digesting intracellular hyphal coils,
+production of antifungal substances so fungus doesn’t kill the orchid
+• Mycorrhizal fungi isolated from the roots of orchids are
+predominantly Basidiomycetes - most commonly genus Rhizoctonia
+(teleomorphic stages - Tulasnella, Sebacina, Thanatephorus,
+Ceratobasidium, Armillaria, Fomes, etc.).
+• The root system of orchids consists of strong, low-branched or
+completely non-branched roots. This symbiosis is essential for the
+plant life cycle. The mycorrhizal fungi of the roots receive nutrients
+from the soil solution and pass them on to the plant.
+• Completely mycotrophic (= plants dependent on the intake of energy-
+rich carbonaceous substances, most often trehalose disaccharide,
+from mycorrhizal fungi) are ungreen heterotrophic species, such as the
+Neottia nidus-avis and the key stages of all orchid species.
+￼
+=== SLIDE 31 ===
+Ericoid mycorrhizae (Endomycorrhizae)
+• Mutualistic relationship between members of the plant family
+Ericaceae and several lineages of mycorrhizal fungi. Ericoid mycorrhizal
+fungi form symbiosis with several crops and ornamental species such
+as heath, heather, blueberries, cranberries and Rhododendron. The
+most common is mycorrhiza with the ascomycetous fungus
+Hymenoscyphus ericae.
+• Is and important adaptation to acidic and
+nutrient poor soils that species in the Ericaceae
+typically inhabit, including boreal forests, bogs,
+and heathlands.
+• Characteristic structure are thin hair primitive
+roots of ericoid plants. Fungal coils are formed
+in the epidermal cells of the fine hair roots is
+characteristic; the site where fungi exchange
+nutrients obtained from the soil for
+carbohydrates fixed through photosynthesis by
+the plant.
+• Inoculation with ericoid mycorrhizal fungi can
+influence plant growth and nutrient uptake.
+￼
+￼
+https://cs.wikipedia.org/wiki/V%C5%99es_ob
+ecn%C3%BD
+https://en.wikipedia.org/wiki/Erica_tetralix
+=== SLIDE 32 ===
+Arbutoid and Monotropoid mycorrhizae
+• Arbutoid mycorrhizae– at
+Arctostaphyllos, Arbutus and
+Pyrolaceae shows extensive
+intracellular penetration,
+with coils of hyphae filling
+large volumes in many cells.
+All Monotropaceae plants (10 genera) are free of chlorophyll. They all
+use minerals, water and carbon through the fungus from the host plant
+instead of photosynthesis products. Nonchlorophyllous plants like
+Monotropa depend on basidiomycetes – boletes that form
+ectomycorrhizae with other plants (conifers) for its organic nutrients as
+well as.
+• Monotropoid mycorrhizae
+– fungi colonising
+achlorophylous plants in the
+Monotropaceae, such as
+Monotropa hypopitys (in
+Europe) and M. uniflora
+(North America), never
+actually penetrate the plant
+cell walls. This feature was
+sufficiently distinct to warrant
+the creation of a new class of
+mycorrhizas: the
+monotropoid mycorrhizae.
+￼
+https://www.biolib.cz/cz/image/id69608/
+(Foto S. Krejčík)
+￼
+=== SLIDE 33 ===
+Symbiosiswithbacteria
+• This type of symbiosis is typical of the
+vast majority of the Fabaceae family.
+• Symbionts are bacteria of the genera
+Rhizobium, Bradyrhizobium and others - so
+called nodullar bacteria;
+• They are capable of receiving molecular nitrogen
+(N2) from air and converting it into organic
+compounds.
+￼
+• Bacteria enter the roots through the root hair, causing the cells to grow
+and multiply, creating a nodullae into which the bacteria are released.
+The bacteria are separated from the host cytoplasm by a host cell
+membrane. The host plant supplies carbohydrates to the bacteria and
+extracts the nitrogenous organic substances (amino acids, amides,
+ureids) from the bacteria.
+￼
+Root nodule symbiosis
+A – plant with root nodulae, B - initial stage of symbiosis, bacteria (1)
+concentrate near the root hair that curves, C –penetration of infectious fiber
+with bacteria (2) through the root hair, the beginning of formation tubers by
+dividing the cells of the primary cortex
+=== SLIDE 34 ===
+• Semi-parasitic plant mistletoe (Viscum album) on Pinus
+sylvestris.
+• Haustoria - inside of
+various tissues
+of the host plant
+￼
+￼
+￼
+Roots are transformed in parasitic or semi-parasitic plants in so called haustoria.
+Parasitic plants
+￼
+￼
+The stunted leaves
+attach to the host plant
+by tiny "suckers" –
+haustoria. They connect
+to the vascular bundles
+of the host, thus
+obtaining the necessary
+nutrients and water.
+• ParasiticCuscutafromConvolvulaceae
+family
+=== SLIDE 35 ===
+Stem
+Anatomy of stem
+Xylem is formed by
+tracheary elements like
+tracheids and vessels
+predominantly.
+• Primary xylem originates
+from the procambium
+during primary growth
+• Secondary xylem has its
+origin in vascular cambium
+during secondary growth.
+Phloem has sieve tubes,
+companion cells, bast fibers
+as its elements.
+• Primary phloem originates
+from apical meristem
+• Secondary phloem
+originates from vascular
+cambium.
+￼
+￼
+￼
+=== SLIDE 36 ===
+Vascular system – Transport in plants
+They are two essential functions performed by the vascular system:
+1/ the delivery of resources (water, essential mineral nutrients, sugars and
+amino acids) to the various plant organs and
+2/ provision of mechanical support
+Moreover, it serves as a long-distance comunication system
+• Phloem and xylem is serving to input information relating to abiotic and biotic
+conditions above and below ground, respectively.
+• This combination of resource supply and delivery of information, including
+hormones, peptide hormones, proteins and RNA, allows the vascular system to
+engage in the coordination of developmental and physiological processes at the
+whole-plant level.
+https://onlinelibrary.wiley.com/doi/pdf/10.1111/jipb.12041
+=== SLIDE 37 ===
+Phloem Xylem
+Function
+Transportation of food and nutrients such as sugar and amino
+acids from leaves to storage organs and growing parts of
+plant (translocation).
+Water and mineral transport from roots to aerial parts of the plant.
+Movement Bidirectional (Moves up or down the plant's stem from "source
+to sink") Unidirectional (Moves up the plant's stem)
+Occurrence
+Roots, stems and leaves. transports sucrose to growth (roots
+and shoots) and storage regions of the plant (seeds fruit and
+swollen roots)
+Roots, stems and leaves
+Additional
+Functions Forms vascular bundles with xylem
+Forms vascular bundles with phloem and gives mechanical strength to
+plant due to presence of lignin cells. The lignified secondary wall also
+makes the xylem waterproof and prevent it from collapsing under the
+pressure of water transpiration
+Structure
+Elongated, tubular shape with thin-walled sieve tubes. The
+sieve tubes have pores at each end in the cross walls and
+microtubules that extend between sieve elements allowing
+longitudinal flow of material.
+Tubular shape with no cross walls which allows a continuous column of
+water + facilitates more rapid transport within the xylem vessels. There
+are two types - protoxylem (first formed xylem) + metaxylem (mature
+xylem) depending on pattern of lignin.
+Elements
+Sieve tubes, companion cells, phloem parenchyma (loosely
+packed resulting in intercellular spaces which allows gas
+exchange), bast fibers, intermediary cells
+Tracheids, vessel elements, xylem parenchyma (loosely packed
+resulting in intercellular spaces which allows gas exchange), xylem
+sclerenchyma
+Nature of
+tissue Living tissue with little cytoplasm but no nucleus/ tonoplast. Dead tissue at maturity so it is hollow with no cell contents
+Shape Phloem is not star shaped. Xylem is star shaped.
+Location in
+vascular
+bundle
+Phloem occurs on outer side of the vascular bundle. Xylem occupies the center of the vascular bundle.
+=== SLIDE 38 ===
+Lamina (blade)
+￼
+• Lamina (blade) is the most important
+part of the leaf (food manufacturer)
+• Midrib and structural framework of
+the leaf
+￼
+Internal structure of the leaf –
+tissues with specialized cells
+Mesophyll
+￼
+Most functions of the leaf and plant take place in the
+mesophyll. It is the part of the plant that converts sunlight and
+nutrients into chemical energy that is later released. Rubisco
+carboxylasa bears more than 50% of all proteins in the leaf.
+=== SLIDE 39 ===
+Leaf cell and tissue types
+￼
+￼
+￼
+=== SLIDE 40 ===
+Xylem and Phloem – Transpiration and translocation
+Both Xylem and Phloem are made of rows of cells forming tubes and running through whole
+plant
+• in roots, situated in the center (mechanic stability of plant in soil)
+• in stem, situated near the edge (against squeezing and damage of the plant)
+Xylem – is build of two types of cells:
+• Vessels – several cells long, much longer than tracheids – lignin in the walls and no end walls
+between cells
+• Tracheids – single celled shorter in length, long dead hollow cells
+In xylem, vessels and tracheids of root, stem and leaves are interconnected to facilitate
+continuous water conduction system to all parts of plant.
+<a href="http://science.jrank.org/kids/pages/70/PLANT-TRANSPORT.html">PLANT
+TRANSPORT - Xylem, Phloem, Roots and Stems</a>
+￼
+￼
+https://www.youtube.com/watch?v=bvPM6sfidY4
+Xylem
+=== SLIDE 41 ===
+￼
+=== SLIDE 42 ===
+Xylem
+Absorption of water
+• High concentration of water in soil cells of roots in contact to soil, root hairs soak up
+water – xylem vessels actively absorb the water ions (osmosis) steadily or continuous
+movement of water.
+• Xylem moves water and minerals soaked in and under the pressure pull up from roots to
+the leaves (transpiration stream, one way process) against gravity.
+Transpiration is an evaporation of water from the aerial
+parts of the plant – leaves and stems to the atmosphere.
+By water evaporating out of these parts - mostly the
+leaves, a suction pressure is created which draws water
+from roots up through the plant. This is called the
+transpiration pull. Cells in leaves keep turgor of water.
+• Transpiration rate is not constant, depends
+on environmental conditions (temperature, wind,
+humidity, etc.) and physical conditions (e.g. number
+of stomata, smooth or rough surface of the leaf, etc.).
+• Evaporation of water through stomata also helps temperature regulation.
+￼
+Transpiration stream
+￼
+￼
+=== SLIDE 43 ===
+Stoma
+• Allows the plant to breath and transpire – gives off
+moisture
+• Small hole opened and closed by 2 guard cells
+• When a stoma is open – CO2 can diffuse into the leaf
+– H2O can diffuse out of the leaf
+• The concentration gradient between the concentration of
+water vapor inside a leaf (essentially 100%) and outside
+of a leaf is much great than the concentration gradient
+between CO2 inside and outside the leaf
+• Water is a smaller molecule than carbon dioxide – thus
+rate diffusion of CO2 out of the leaf is much faster than
+rate of diffusion of H2O into the leaf
+￼
+￼
+￼
+http://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tomato_leaf_stomate
+_cropped_and_scaled.jpg/330px-Tomato_leaf_stomate_cropped_and_scaled.jpg
+Open stomata. Coloured scanning electron micrograph (SEM) tobacco leaf (Nicotiana tabacum)
+=== SLIDE 44 ===
+Regulation of evaporation
+1. Chloroplasts produce
+sugar during day (8 hours),
+it lowers water potential
+of guard cells
+￼
+2. Guard cells take in water
+by osmosis – this makes them
+turgid, their shape is changing
+in sausage shape and stomata
+are opening
+Guard cells regulate evaporation –when root is damaged water is not
+absorbed plant is decreasing transpiration by closing stomata
+￼
+￼
+￼
+3. During night all the sugar is
+used up – so water potential
+is getting increased – guard
+cells are loosing water by
+osmosis, flattens and stomata
+are getting closed
+￼
+=== SLIDE 45 ===
+Xylem and Phloem – Transpiration and translocation
+Phloem
+Living cells, elongated, tubular shape with thick-walled sieve tubes. The sieve tubes have pores at each end in
+the cross walls and microtubules that extend between sieve elements allowing longitudinal flow of material.
+• Products of photosynthesis prepared in the leaves are to be transported to the rest of the plant by the
+food carrying tubes – phloem.
+Glucose is changed in leaves in the sucrose.
+• Sucrose, nutrients, carbohydrates, and amino acids are water
+soluble products – transport up and down with sieve tubes to all
+parts of plant is called translocation
+• Active movement – by using ATP energy from photosynthesis
+• Amino acids are specially transported to fruits and seeds for storage;
+food to roots for requirement of energy in the process of absorption
+of water from soil to roots; sucrose is transferred in the phloem by
+using energy ATP what leads to increase osmotic pressure of the
+tissues, water moves to the phloem and material to tissues with less
+pressure (e.g. sugar from roots to buds)
+• Generally, in tall plants the transport takes more energy than in
+the low plants.
+https://www.youtube.com/watch?v=bvPM6sfidY4, https://www.youtube.com/watch?v=QXdujo4PZ7c
+￼
+=== SLIDE 46 ===
+Plant biomechanics – the application of biomechanical principles to plants, plant
+organs and cells
+• Ranges from studying the resilience of crops to environmental stress to
+development and morphogenesis at cell and tissue scale, overlapping with
+mechanobiology.
+Mechanobiology focuses on how physical forces and changes in the mechanical
+properties of cells and tissues contribute to development, cell differentiation,
+physiology, and disease.
+• A major challenge in the field is understanding mechanotransduction—the
+molecular mechanisms by which cells sense and respond to mechanical signals.
+Plant Biomechanics and Mechanobiology
+=== SLIDE 47 ===
+Environmental interactions
+Plant physiology includes the study of plant response to environmental
+conditions and their variation, a field known as environmental physiology.
+Changes in the way a plant functions
+•stress from water loss
+•changes in air chemistry
+•crowding by other plants
+These changes may be affected by genetic, chemical, and physical factors.
+￼
+￼
+￼
+=== SLIDE 48 ===
+C3 Plants
+• C3 carbon fixation is one of three metabolic pathways for carbon fixation in photosynthesis, along with
+C4 and CAM
+• Only with Calvin cycle
+• Primary product of carbon fixation is a 3C PGA substance (=C3 plants)
+• CO2 bound through Ribulose-1,5-bisphosphate (Rubisco) carboxylase (carboxylation)
+• Rubisco enzyme involved in the first major step of carbon fixation (but with low yield due to paralel
+oxygenation - old enzyme from period of low oxygen content in atmosphere)
+• Most of plants, usually plants distributed in the temperate area
+• Stomata opening regulation based on environmental
+conditions
+• Drought and high temperatures
+• Opened stomata: Water loss due to transpiration
+• Stomata are closed:
+• Increased level of O2
+• Lower intake of CO2
+• Calvin cycle slows down and stops completely
+￼
+http://www.wikiwand.com/cs/Kopretina
+=== SLIDE 49 ===
+C4 Plants
+• Plants adapted to hot, dry climate (e.g. sugar cane – Saccharum
+officinarum, maize – Zea mays, sugar beat – Beta vulgaris var. altissima)
+• Evolutionary adapted to oscillation of concentration of O2 and CO2, they
+inhibit photorespiration
+• Special leaf anatomy (Kranz leaf anatomy) – 2 photosynthetic cell types – below the mesophyll
+cells (M) bundle sheath cells (BS) in which Ribulose-bisphosphate-carboxylase is missing
+• CO2 uptake and fixation are separated spatially
+• Calvin Cycle in bundle sheath cells
+• Except of Calvin cycle also Hatch–Slack pathway
+• Primary CO2 uptake in mesophyll cells with PEP
+• Product malate with 4C through oxaloacetate
+deep in the leaf without contact with O2,
+release CO2 and then Calvin cycle starts – made
+by Rubisco but no photorespiration (no O2) –
+therefore strong production of sugar
+￼
+￼
+￼
+=== SLIDE 50 ===
+CAM Plants
+• CAM – crassulacean acid metabolism
+• Succulent plants
+• The uptake and fixation of CO2 separated
+temporally
+• Modification of the C4 fixation pathway
+• Drought and high temperatures,
+avoidance of photorespiration
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 51 ===
+Pigments
+• Are among the most important molecules for plant function.
+• Include a variety of different kinds of molecules, including porphyrins, carotenoids,
+and anthocyanins
+• Cyanobacteria also use fykoerythrin, fykocyanin a allofykocyanin.
+• All biological pigments selectively absorb
+certain wavelengths of light while
+reflecting others.
+• The light that is absorbed may be used by
+the plant to power chemical reactions.
+• The reflected wavelengths of light
+determine the color the pigment appears
+to the eye.
+￼
+￼
+Chlorophyll a
+Chlorophyll b Sun spectrum
+Carothenoids
+Fykoerythrin
+Fykocyanin
+=== SLIDE 52 ===
+Pigments – Chlorophyll
+• Primary pigment in plants; it is a porphyrin
+that absorbs red and blue wavelengths of
+light while reflecting green.
+• It is the presence and relative abundance
+of chlorophyll that gives plants their green
+color.
+• All land plants and green algae possess
+two forms of this pigment:
+chlorophyll a and chlorophyll b.
+Algae
+• Kelps, diatoms, and other photosynthetic
+heteroconts contain chlorophyll c instead
+of b,
+• Red algae possess chlorophyll a.
+All chlorophylls serve as the primary means plants use to intercept light to fuel
+photosynthesis.
+￼
+￼
+￼
+￼
+￼
+￼
+=== SLIDE 53 ===
+Pigments – Carotenoids
+•Are red, orange, or yellow tetraterpenoids
+•They function as accessory pigments in plants,
+helping to fuel photosynthesis by gathering
+wavelengths of light not readily absorbed by
+chlorophyll.
+•The most familiar carotenoids are carotene (an
+orange pigment found in carrots)
+•lutein (a yellow pigment found in fruits and
+vegetables),
+•and lycopene (the red pigment responsible for
+the color of tomatoes).
+•Carotenoids have been shown to act as
+antioxidants and to promote healthy eyesight in
+humans.
+￼
+￼
+￼
+￼
+=== SLIDE 54 ===
+Pigments – Anthocyanin
+￼
+• Anthocyanins are water soluble pigments found in most species in the plant
+kingdom
+• They are responsible for red, blue and violet colors
+• Blackberries, red and black raspberries, blueberries, cherries, etc.
+Mainly have three functions –
+• absorbers of harmful radiation,
+• as transport vehicles for monosaccharides
+• and as osmotic adjusters during periods of
+drought and low temperatures.
+•In general, anthocyanins are believed to increase
+the antioxidant response against biotic and
+abiotic stress factors.
+http://www.pathway27.eu/topstory/anthocyanins/
+=== SLIDE 55 ===
+• Red or yellow pigments
+• Like anthocyanins they are water-soluble
+• Unlike anthocyanins they are indole-derived compounds synthesized from
+tyrosine
+• This class of pigments is found only in the Caryophyllales (including cactus and
+amaranth)
+• Never co-occur in plants with anthocyanins
+• Deep red color of beets, are used commercially as food-coloring agents
+• Function of betalains uncertain, some preliminary evidence show that they may
+have fungicidal properties
+Pigments – Betalains
+￼
+=== SLIDE 56 ===
+• Plant products which act to signal a physiological response in their
+tissues.
+• Plant hormones control all aspects of growth and development, from
+embryogenesis, the regulation of organ size, pathogen defense, stress
+tolerance and through to reproductive development, seed
+development, dormancy, and germination.
+• They are naturally produced within plants in extremely low
+concentrations, and they are less specific than at animals
+• Plant hormones affect gene expression and transcription levels,
+cellular division, and growth.
+• Very similar chemicals are produced by fungi and bacteria that can also
+affect plant growth.
+• Unlike animals, plants lack specific hormone-producing tissues or
+organs, each plant cell is capable of producing hormones. Therefore,
+are often not transported to other parts of the plant.
+• Plants also produce compounds such as phytochrome that are
+sensitive to light, and which serve to trigger growth or development
+in response to environmental signals.
+• Plant growth regulators (PGRs) or phytohormones – regulation a
+plant's growth
+Signals and regulators, plant hormoneshttps://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Auxin.jpg/220px-Auxin.jpg
+￼
+A mutation that stops Arabidopsis
+thaliana responding to auxin
+causes abnormal growth (right)
+=== SLIDE 57 ===
+Regulate:
+• which tissues grow upwards, and which grow downwards
+• leaf formation and stem growth, fruit development and ripening, as well as leaf abscission and
+even plant death
+Plants
+➢ need hormones at very specific times during plant growth (meristem) and at specific
+locations
+➢ need to disengage the effects of hormones no longer needed
+➢ after productionof hormons, sometimes movethem to other parts of the plant
+➢ use different pathways to regulate internal hormone quantities and moderate their effects
+➢ they can regulate the amount of chemicals used to biosynthesize hormones and can store
+them in cells, inactivate them, also break down hormones chemically, effectively
+destroying them
+➢ also move hormones around the plant diluting their concentrations
+➢ Plant hormones frequently regulate the concentrations of other plant hormones and are affected
+by hormones produced by their pathogens
+Signals and regulators, plant hormones
+=== SLIDE 58 ===
+Main classes of hormones according to their chemistry
+• Auxins
+• Cytokinins
+• Gibberellins
+• Abscisic acid (ABA)
+• Ethylene
+• Brasinosteroids
+Plant hormones (phytohormones)
+Other hormones with regulation function
+Polyamins, jasmonates, salicylic acid, fenolic
+substances, peptid hormones, and derivates of
+carotenoids (strigolactones)
+￼
+=== SLIDE 59 ===
+Auxins
+They are indispensable for any developmental or tropisms process in plants
+• Positively influence cell enlargement, bud formation and root initiation.
+• They also support the production of other hormones and in conjunction with
+cytokinins, they control the growth of stems, roots, and fruits, and convert stems
+into flowers.
+• Kögl (Holland) 1933 - isolated this substance
+from human urine and subsequently identified
+as indolyl-3-acetic acid (IAA)
+• Only 1946 confirmed in higher plants
+• Natural phytohormone, the highest concentration
+in plants
+• Synthetic auxins NAA –for stimulation of growth of roots
+in cultivation of plants
+The auxin transport system provides positional and
+directional information for many aspects of adaptive plant
+development.
+￼
+The auxin,
+indole-3-acetic acid (IAA)
+Phytohormones
+￼
+=== SLIDE 60 ===
+Cytokinins(CKs)
+A group of chemicals that influence cell division and shoot formation.
+• First isolated from yeast cells
+• They help delay senescence of tissues, are responsible for mediating auxin transport
+throughout the plant, affect internodal length and leaf growth.
+• Cytokinins and auxins often work together, the ratios of these two groups affect most major
+growth periods during a plant's lifetime
+Gibberellins
+• Large range of chemicals produced naturally within plants and by fungi
+• First isolated from ascomycetous fungus Gibberella fujikuroi responsible
+for abnormal growth of rice; also produced by the plants themselves –
+they control multiple aspects of development across the life cycle
+• In seedlings and adults, GAs strongly promote cell elongation
+• as abscisic acid (ABA) levels decrease and do not more influence dormancy,
+gibberellinlevels increase
+Phytohormones
+￼
+Cytokinin zeatin
+￼
+￼
+Gibberellin A1
+=== SLIDE 61 ===
+Abscisic acid (ABA) –growth inhibitor
+One of the most important plant growth regulators that controls
+plant's ability to survive in a harsh, changing environment.
+Signaling pathway is conserved across all plants (including
+mosses), considered a very early adaptation to the terrestrial
+environment.
+• It mediates changes in apical meristem
+• It controls the growth of the roots and the drying of the seeds, induces the formation of storage proteins in the seeds
+It is formed in dormand buds, seeds, tubers, induces a period of dormancy of buds, tubers, leaf fall, etc.It inhibits prolonged growth, accelerates aging, inhibits metabolism
+Stress situations–
+Under water stress, ABA induces a decrease in the turgor in the stoma and closes it.
+ABA is translocated from the roots to the leaves by the vascular system, modulates the uptake of potassium and sodium inside the ventilate cell, which then loses turgidity and closes the stoma.
+Phytohormones
+￼
+Abscisic acid
+￼
+=== SLIDE 62 ===
+Ethylene
+Gas with very limited solubility in water, does not accumulate within the cell, diffuses out of the
+cell and escapes out of the plant.
+➢ Produced in rapidly growing and dividing cells, especially in darkness.
+➢ Inhibits leaf expansion under high concentration
+➢ Affects cell growth and cell shape; preventing cell elongation and causing the stem to swell.
+➢ In banner, flagged trees after lateral stress from wind – greater ethylene production –
+thicker, more sturdy tree trunks and branches.
+➢ Allows to grow plant around an object and do not hit it
+➢ Affects fruit-ripening: in mature seeds ethylene production increases – resulting in
+a climacteric event just before seed dispersal.
+https://www.youtube.com/watch?v=jpitvOxnM4A
+Phytohormones
+￼
+Ethylene
+=== SLIDE 63 ===
+Brassinosteroids
+A class of polyhydroxysteroids, the only example of steroid based
+hormones in plants.
+• They control – cell elongation and division, gravitropism, resistance to
+stress, and xylem
+differentiation.
+• They inhibit – root growth and leaf abscission.
+Brassinolide was the first identified brassinosteroid and was isolated
+from extracts of rapeseed (Brassica napus) pollen in 1979.
+Jasmonates (JAs)
+• Lipid-based hormones that were originally isolated from jasmine oil.
+• especially important in the plant response to attack from herbivores
+and necrotrophic pathogens
+• The most active JA in plants is jasmonic acid
+• JAs also plays roles in seed germination, the storage of protein in seeds
+and root growth.
+￼
+jasmonic acid
+￼
+Brassinolide, a major
+brassinosteroid
+￼
+￼
+￼
+Phytohormones
+=== SLIDE 64 ===
+Salicylic acid (SA)
+• Chemical structure related to phenol
+• Originally isolated from an extract of white willow bark (Salix alba)
+• In plants, SA plays a critical role in the defense against biotrophic pathogens.
+• When becomes methylated – methyl-JA methyl-SA are volatile, can act as a long distance signal to
+neighboring plants to warn of pathogen attack.
+• Other role in defense – involved in the response of plants to abiotic stress (particularly drought,
+temperature, heavy metal and osmotic stress).
+Human medicine – the precursor of the painkiller, aspirin.
+Strigolactones
+• Produced by a plant's roots
+• They promote the germination of parasitic organisms that grow in the host plant's
+roots –found first in Striga lutea germinating parasitic weed
+• Hormones exuded into the soil promote the growth of symbiotic arbuscular mycorrhizal (AM) fungi.
+• The inhibition of shoot branching
+• Plays important roles in leaf senescence, phosphate starvation response, salt tolerance and light signaling.
+The discovery of the role of SLs in shoot branching led to a dramatic increase in the interestin these hormones
+￼
+￼
+5-deoxystrigol,
+a strigolactone
+Salicylic acid
+￼
+￼
+Phytohormones
+=== SLIDE 65 ===
+￼
+PLANT MOVEMENT
+=== SLIDE 66 ===
+Plant movements
+➢ Fysical–alive and dead parts of plants
+• Hygroscopic–based on different swelling ability of the cell wall of different parts of the plant
+(the cones open dry).
+• Agile –based on the cohesion of water molecules
+➢ Vital – they can be performed only by living plants
+• Taxe – relocation of the whole organism by flagella or cilia due to the unilaterally acting
+factor (occurs in unicellular algae).
+• Tropismy – growth motions induced by one-sided environmental factor
+They only occur in growing parts
+• Positive – Movement towards the source of stimulation
+• Negative – movement in the opposite direction
+➢ Nastie – movement of plant organs that is not dependent on the direction of action of
+the stimulus may have a protective function.
+• Growth: different growth rates on both sides of the organ.
+• Turgors: change of turgor in specialized cells (sleep movements).
+➢ Passive–spores, pollen grains, seeds, mostly by wind, insects, water, animals ...
+=== SLIDE 67 ===
+Tropisms, nastic movements, photoperiodism
+Tropism–A biological phenomenon, indicating growth or turning movement of a
+biological organism, usually a plant, in response to an environmental stimulus.
+Tropism occurs in three sequential steps, movements are slow and usually in a specific
+direction.
+1/ a perception to a stimulus
+2/ signal transduction
+3/ the directional growth
+• Chemotropism–caused by chemical stimulation Geotropism
+• Phototropism–turning the body or its part behind the light
+• Geotropism (gravitropismus)
+• positive –growth of root in direction of gravity
+• negative –growth of aboveground stalks against gravity
+• Heliotropism–movements by the sun
+• Hygrotropism–movements in direction of humidity
+• Termotropism etc..
+￼
+￼
+￼
+Phototropism
+positive
+negative
+=== SLIDE 68 ===
+Tropisms, nastic movements, photoperiodism
+Nastic movements
+are directional responses to stimuli but in contrast to tropism they are faster and in all
+directions (non-oriented)
+The tropic movement is growth movement but nastic movement may or may not be growth movement.
+• Epinasty: downward-bending from growth at the top,
+for example, the bending down of a heavy flower.
+• Hyponasty: upward bending of leaves or other plant parts, resulting
+from growth of the lower side.
+• Photonasty: response to light (e.g. opening and closing of flowers)
+• Nyctinasty: movements at night or in the dark
+• Chemonasty: response to chemicals or nutrients
+• Hydronasty: response to water
+• Thermonasty: response to temperature
+• Seismonasty: response to shock
+• Geonasty/gravinasty: response to gravity
+• Thigmonasty/seismonasty/haptonasty: response to contact
+￼
+https://upload.wikimedia.org/wikipedia/commons/f/fe/
+Oxalis_Triangularis_Photonasty_Timelapse.ogv
+￼
+=== SLIDE 69 ===
+Tropisms, nastic movements, photoperiodism
+Photoperiodism
+It is the physiological reaction of organisms to the length of night or a dark period
+It is the developmental responses of plants to the relative lengths of light and dark periods.
+Angiosperms use a photoreceptor protein, such as phytochrome or cryptochrome, to sense seasonal
+changes in night length, or photoperiod, which they take as signals to flower.
+Three groups according to the photoperiods:
+• short-day plants,
+• long-day plants, and
+• day-neutral plants
+• Phytochrome –two forms: Pr and Pfr. Red light (which is present during the day) converts
+phytochrome to its active form (pfr). This then triggers the plant to grow. In turn, far-red light is
+present in the shade or in the dark and this converts phytochrome from pfr to pr. Pr is the inactive
+form of phytochrome and will not allow for plant growth. This system of Pfr to Pr conversion allows
+the plant to sense when it is night and when it is day.
+• Cryptochromes absorb blue light and UV-A. They entrain the circadian clock to light. It has been
+found that both cryptochrome and phytochrome abundance relies on light and the amount of
+cryptochrome can change depending on day-length. This shows how important both of the
+photoreceptors are in regards to determining day-length.
+=== SLIDE 70 ===
+Circadian rhythms
+Endogenous, entrainable oscillations in biological processes with periods that roughly
+correspond to the 24-hour day known at eukaryotes were found at prokaryotes
+• Plant circadian rhythms tell the plant what season it is and when to flower for the best
+chance of attracting pollinators.
+• Behaviors showing rhythms include leaf movement, growth, germination, stomatal/gas
+exchange, enzyme activity, photosynthetic activity, and fragrance emission, among others.
+• Known also at Prokaryotes – for example, discrete temporal separation of photosynthesis
+and nitrogen fixation observed in cyanobacteria is caused by circadian rhythms (study on
+Synechococcus)
+• One single gene cluster, kaiABC, was found to be rhythmic in nature
+• Light is the signal by which plants synchronize their internal clocks to their environment and
+is sensed by a wide variety of photoreceptors. Red and blue light are absorbed through
+several phytochromes and cryptochromes.
+• PhyA, is the main phytochrome in seedlings grown in the dark but rapidly degrades in light to
+produce Cry1.
+https://en.wikipedia.org/wiki/Circadian_rhythm#In_plants, Movements of plants - https://www.youtube.com/watch?v=QxXGZB_AzJI
+=== SLIDE 71 ===
+Model plant organisms
+• Arabidopsis thaliana – Small genome, easily grown in lab, self-fertile (does not require a
+pollinator)
+• Brachypodium distachyon – Small genome, small physical size, self-fertile, grass family,
+Monocot
+• Medicago truncatula – Nitrogen fixer, different symbiotic relationship from Lotus, small
+genome and physical size
+• Picea abies – Conifer, used for somatic embryogenesis
+• Selaginella moellendorffii – Smallest genome of any plant species, lycophyte–a primitive
+vascular plant
+• Populus trichocarpa – Tree, important in paper manufacturing
+• Physcomitrella patens – Non-vascular plant, used for investigating tip growth and cell polarity
+• Chlamydomonas reinhardtii – Single-celled alga. Study of its flagellar system has been
+important in revealing the basis of some human ciliary diseases.
+=== SLIDE 72 ===
+Usage of scientific results of Plant Physiology
+• By revealing the dependence of the life processes on environmental conditions,
+plant physiology serves as the theoretical basis for increasing the total
+productivity of plants, improving their nutritional value and raising the quality
+of tissue and organs for use in industry
+• Research in Plant Physiology provides a scientific basis for for the rational
+planting of crops in regard to soil and climatic conditions
+=== SLIDE 73 ===
+Morgan, J. B. & Connolly, E. L. (2013) Plant-Soil Interactions:
+Nutrient Uptake. Nature Education Knowledge 4(8):2
+•Changes in root architecture, induction of root-based transport
+systems and associations with beneficial soil microorganisms allow
+plants to maintain optimal nutrient content in the face of changing
+soil environments.
+•https://www.nature.com/scitable/knowledge/library/plant-soil-
+interactions-nutrient-uptake-105289112
+=== SLIDE 74 ===
+Ahmad I, Maathuis FJ (2014): Cellular and tissue distribution
+of potassium: physiological relevance, mechanisms and
+regulation. J Plant Physiol. 171(9): 708-14.
+Abstract
+• Potassium (K(+)) is the most important cationic nutrient for all living organisms. Its cellular levels are significant (typically around 100mM) and are highly regulated. In plants K(+) affects multiple aspects such as growth, tolerance to biotic and abiotic stress and movement of plant organs. These processes occur at the cell, organ and whole plant level and not surprisingly, plants have evolved sophisticated mechanisms for the uptake, efflux and distribution of K(+) both within cells and between organs. Great progress has been made in the last decades regarding the molecular mechanisms of K(+) uptake and efflux, particularly at the cellular level. For long distance K(+) transport our knowledge is less complete but the principles behind the overall processes are largely understood. In this chapter we will discuss how both long distance transport between different organs and intracellular transport between organelles works in general and in particular for K(+). Where possible, we will provide examples of specific genes and proteins that are responsible for these phenomena.
+• KEYWORDS:Nutrition; Phloem; Potassium; Transport; Xylem
+• PMID:24810768
+• DOI: 10.1016/j.jplph.2013.10.016
+• https://link.springer.com/article/10.1007%2Fs10265-015-0705-z
+=== SLIDE 75 ===
+Asahina M, Satoh S. (2015): Molecular and physiological
+mechanisms regulating tissue reunion in incised plant tissues.
+J Plant Res. 128(3): 381-8.
+Abstract
+• Interactions among the functionally specialized organs of higher plants ensure that the plant body develops and functions properly in response to changing environmental conditions. When an incision or grafting procedure interrupts the original organ or tissue connection, cell division is induced and tissue reunion occurs to restore physiological connections. Such activities have long been observed in grafting techniques, which are advantageous not only for agriculture and horticulture but also for basic research. To understand how this healing process is controlled and how this process is initiated and regulated at the molecular level, physiological and molecular analyses of tissue reunion have been performed using incised hypocotyls of cucumber (Cucumis sativus) and tomato (Solanum lycopersicum) and incised flowering stems of Arabidopsis
+thaliana. Our results suggest that leaf gibberellin and microelements from the roots are required for tissue reunion in the cortex of the cucumber and tomato incised hypocotyls. In addition, the wound-inducible
+hormones ethylene and jasmonic acid contribute to the regulation of the tissue reunion process in the upper and lower parts, respectively, of incised Arabidopsis stems. Ethylene and jasmonic acid modulate the
+expression of ANAC071 and RAP2.6L, respectively, and auxin signaling via ARF6/8 is essential for the expression of these transcription factors. In this report, we discuss recent findings regarding molecular and physiological mechanisms of the graft union and the tissue reunion process in wounded tissues of plants.
+• PMID: 25736731
+• DOI: 10.1007/s10265-015-0705-z
+• https://link.springer.com/article/10.1007%2Fs10265-015-0705-z

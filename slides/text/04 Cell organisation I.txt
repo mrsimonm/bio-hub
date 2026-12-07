@@ -1,0 +1,752 @@
+
+--- page 1
+￼
+￼
+Cells and their organisation I.
+Lucie Panská
+panska@fzp.czu.cz
+--- page 2
+￼
+• the 16th century - the invention of the
+microscope
+• Robert Hooke in 1665 (1635–1703) –the
+first used of the word cell when he looked at
+cork with a simple microscope
+• Antonie van Leeuwenhoek (Dutch,1673) -
+discovered blood cells, spermatozoa, and live „animacules“
+• In 1839, German scientists Matthias Jakob
+Schleiden and Theodor Schwann
+suggested that cells were the basic unit of life
+• Around 1850, a German doctor named Rudolf Virchow saw dividing and
+forming new cells and stated that living cells produce new cells through division
+• Virchow proposed that living cells arise only from other living cells
+￼
+Cell Theory
+--- page 3
+• The ideas of all three scientists —Schwann, Schleiden, and Virchow —led
+to cell theory, which is one of the fundamental theories unifying all of biology
+Cell Theory
+Principles of the Cell Theory:
+• All organisms are made of one or more cells.
+• All the life functions of organisms occur within cells; cells are the basic units
+of life
+• All cells come from existing cells.
+• Recognized that some organisms are unicellular and others multicellular
+• Described the common features of cells to be the membrane, nucleus, and
+cell body
+￼
+--- page 4
+Molecular basis of the life –from molecules to the first
+cell, from Procaryotes to Eucaryotes
+￼
+Formation of Earth First organic molecules First cells
+4.6 billions of years 4.0 - 4.2 billions of years 3.8 billions of years
+--- page 5
+The Evolution of the Cell
+All living creatures are made of cells –small membrane-bounded compartments filled with a
+concentrated aqueous solution of chemicals.
+All organisms, and all of the cells that constitute them, are believed to have descended from the
+Last Universal Common Ancestor (LUCA) through evolution by natural selection.
+LUCA emerged around 3.8 billion years ago and gave rise to two kinds of simple cells: bacteria and archaea
+￼
+--- page 6
+￼
+Alberts B. et al (2008),
+Molecular biology of the cell
+• most living organisms –single cells
+• multicellular organisms –generate by cell divisions from a single cell
+• single cell –vehicle for all the hereditary information (species definition)
+--- page 7
+Prokaryotic and Eukaryotic Cells
+Higher eukaryotes have multiple organs to perform specific functions
+Each organ has a specific tissue and each tissue is composed of cells
+Cell is the structural and functional unit of life
+Based on cellular structure, cells are classified as
+prokaryotic and eukaryotic cells
+￼
+￼
+--- page 8
+Prokaryotic and Eukaryotic Cells
+￼
+￼
+The distinction between prokaryotes and eukaryotes is considered to be the most
+important distinction among groups of organisms.
+Prokaryotes were the only form of life on Earth for millions of years until more complicated eukaryotic
+cells came into being through the process of evolution.
+--- page 9
+Prokaryotes vs. Eukaryotes
+Prokaryotes (from Old Greek pro- before + karyon- nut or kernel,
+referring to the cell nucleus)
+• organisms without a cell nucleus (= karyon) or any other membrane-
+bound organelles,
+• without proper compartmentalization
+• most are unicellular, but some prokaryotes are multicellular
+Eukaryotes (eu- good/true + karyon- nut, referring to the nucleus)
+• organisms whose cells are organized into complex structures by
+internal membranes and a cytoskeleton
+• the most characteristic membrane-bound structure is the nucleus
+￼
+￼
+--- page 10
+Prokaryotic and Eukaryotic Cells
+Feature Prokaryote Eukaryote
+Size Small, in μm range (0,1 –5 μm) Variable size, up to 40 μm in
+diameter
+Genetic material Circular DNA present in cytosol
+as free material
+DNA in the form of chromosome
+present in well defined double
+membrane nucleus, no direct
+connection with cytosol
+Replication Single origin of replication Multiple origin of replication
+Genes No Intron Presence of Intron
+Organelles No membrane bound organelles Membrane bound organelles with
+well defined function
+Cell walls Present –contain peptidoglycan
+murein
+Present in plant cells, absent in
+animal cells; never contain
+murein
+Ribosome 70S 80S
+Transcription and translation Occurs together Transcription in nucleus and
+translation in cytosol
+Difference between prokaryotic and eukaryotic cells
+--- page 11
+Cellular characteristics
+Organization
+• No true compartmentalization
+• Do not contain any membrane-bound organelles
+• Metabolic reactions occur freely in the cytosol.
+• Ribosomes are found free in the cytosol
+• Lack a cytoskeleton
+• Can have“inclusion bodies”: dense polymerized aggregates of proteins or nutrients
+￼
+Size: small, 0.1–5 μm in diameter
+Structure of Prokaryotic Cell
+• A prokaryotic cell is much simpler and smaller than
+eukaryotic cells.
+• It lacks membrane-bound organelles, including a nucleus.
+Cell division: binary fission
+Transport of matter across cell membrane: simple and facilitated diffusion
+--- page 12
+￼
+Outer Spiral Flagella
+• provides motion or locomotion
+• responsible for the chemotaxis
+→the movement of bacteria towards a chemical gradient (such
+as glucose)
+Bacterial surface layers
+3 anatomical barriers to protect the cells from external damage:
+• Cell membrane –phospholipid bilayer with embedded proteins and carbohydrates -
+semipermeable character
+• Cell wall - found in almost all cells
+- often composed of peptidoglycan –permeable character
+• Capsule - composed of various types of polysaccharides
+- protects the cell from external influences
+--- page 13
+Chromosome and extra-chromosomal DNA
+• circular DNA -
+“bacterial chromosome”.
+• Bacterial chromosome - a rolling circle mode of DNA
+replication
+• Chromosomes are haploid (unpaired)
+• The genes without non-coding region (introns)
+• Both transcription and translation in the cytosol
+• extra-chromosomal circular DNA -
+“plasmid”.
+• encode various additional (and important) properties
+• Exchange of extra-chromosomal DNA (plasmids) between different bacterial strains is
+one of the mechanisms responsible for spreading antibiotic resistance across the
+bacterial population.
+￼
+--- page 14
+Structure of Eukaryotic Cell
+The eukaryotic cell = much more complex,contains many membrane-bound
+organelles to perform specific functions.
+It contains a nucleus isolated from cytosol and enclosed in a well-defined
+double membrane.
+￼
+--- page 15
+Eukaryotic Cell
+￼
+Eukaryotic organisms:
+Protozoans
+Algae
+Fungi
+Plants
+Animals
+Cellular characteristics
+Size: Large, 0.5–100 μm in diameter
+Organization:
+• Compartmentalized in membrane-bound organelles
+• Shape determined by cytoskeleton
+• Endomembrane system (endoplasmic reticulum, Golgi
+apparatus, lysosomes)
+Cell membrane: lipid bilayer
+Cell wall:
+• Only present in some cells
+• Composed of cellulose (plants and algae) or chitin
+(mollusks, insects, crustaceans, fungi)
+--- page 16
+Cytoplasm
+• Slightly different in prokaryotes and eukaryotes
+• In prokaryotes - everything found inside the plasma
+membrane
+• In eukaryotic cells - everything between the plasma
+membrane and the nuclear envelope
+• Major component = the gel-like cytosol, a water-
+based solution that contains ions, small molecules,
+and macromolecules
+• In eukaryotes, also includes membrane-bound
+organelles
+• Many metabolic reactions, including protein
+synthesis
+￼
+￼
+--- page 17
+Nucleus
+• Nuclear envelope - double layer of membrane, the
+nuclear envelope continuous with the endoplasmic
+reticulum (ER)
+• Outer layer –ribosomes
+• Inner layer –lamins –fibrous proteins (structural
+function and transcriptional regulation; mutations in
+lamine genes result in several genetic laminopathies)
+￼
+• Nuclear pores - transfer of material between nucleus and cytosol; similarly protein
+from cytosol crosses nuclear pore to initiate replication, transcription and other
+processes
+• Nucleolus–rRNA synthesis
+• Nucleoplasm- gel-like matrix in which the nuclear components are suspended
+--- page 18
+￼
+Chromatin–a complex of macromolecules
+found in cells, consisting of DNA, proteins,
+and RNA
+• primary function - to package long DNA
+molecules into more compact, denser
+structures
+• Euchromatin (loose DNA)
+• Heterochromatin (highly coiled DNA)
+￼
+--- page 19
+￼
+DNA:
+• Linear
+• Structured in multiple rod-shaped
+chromosomes
+• Organized and packaged with histones
+• Chromosomes can be haploid (unpaired) or
+diploid (paired) or polyploid.
+• Stored in membrane-bound nucleus
+• Transcription - inside the nucleus
+• Translation - in the cytosol
+￼
+￼
+￼
+--- page 20
+Ribosomes
+• The site of translation where a polypeptide is synthesized from mRNA
+• Formed by a larger and smaller subunit
+• Subunits named after their number of Svedberg units (S)
+• The Svedberg unit = non-metric unit for sedimentation coefficient
+Eukaryotes –small 40S subunit and large 60S subunit
+Prokaryotes - small 30S subunit and large 50S subunit
+￼
+• Small granular structures formed from ribosomal
+proteins and rRNA
+• Assembled in the nucleus, transported to the
+cytoplasm through nuclear pores
+• Free in the cytoplasm or on the endoplasmic
+reticulum
+--- page 21
+The ribosome messenger RNA (mRNA) sequence translates
+the genetic code into a specified string of amino acids long chains
+that fold to form proteins
+￼
+￼
+￼
+￼
+--- page 22
+Endoplasmic reticulum (ER)
+• A membrane organelle formed by a system of
+flat vesicles
+• Rough (granular) ER –ribosomes present
+on the surface
+• A site of protein synthesis
+• A place of protein folding and glycosylation of
+proteins
+• Smooth (agranular) ER –involved, e.g., in
+metabolic processes (calcium metabolism,
+synthesis of lipids, hormones)
+￼
+--- page 23
+Golgi apparatus
+• Membranous organelle composed of flat
+cisternae and various vesicles
+• Modification of products synthesized by the
+cell (coming from the ER) is completed
+here
+• Subsequent transfer using transport bags
+(vesicles) to the destination
+• Structural and functional polarization of the
+organelle
+￼
+--- page 24
+Vesicles
+• Vacuoles - mainly in plants –often a storage
+function
+• Lysosomes- contain hydrolytic enzymes and
+participate in intracellular digestion
+• Phagosomes–membrane-like formations
+formed by endocytosis of material from the
+cell's external environment, usually merge with
+lysosomes
+• Peroxisomes- with the help of specific
+enzymes, they protect the cell from the harmful
+effects of hydrogen peroxide
+￼
+￼
+￼
+￼
+--- page 25
+￼
+Mitochondria
+•spherical to elongated organelles
+•energy centers of the cell
+•important metabolic processes take place here
+(citrate cycle, β-oxidation of fatty acids)
+•bounded by a double membrane - the inner
+membrane forms abundant projections –cristae
+•inner mass = mitochondrial matrix
+￼
+￼
+--- page 26
+￼
+Mitochondria
+•an archaeal cell engulfed an aerobic bacterium
+•belong to the so-called semi-autonomous organelles - they make part of their
+proteins thanks to their own circular DNA and their own proteosynthetic apparatus
+￼
+--- page 27
+Plastids
+• Leukoplasts –contain storage substances
+• Chromoplasts - contain various pigments - yellow, orange or red pigments
+(carotenes and xanthophylls)
+• Chloroplasts–contain the green pigment - chlorophyll
+• bounded by a double membrane, the inner membrane extends into flat sacs
+called thylakoids arranged in columns (grana)
+• photosynthesis
+￼
+--- page 28
+Plastids
+• organelles of plant cells
+• semi-autonomous organelles
+• almost certainly originated as symbiotic photosynthetic bacteria, acquired by
+eukaryotic cells that already possessed mitochondria
+￼
+￼
+--- page 29
+Cytosceleton
+• The cytosol of cells contains fibers
+that help to maintain cell shape and
+mobility
+• Gives cells structure and shape and
+allows them to move around
+• It’s also important for intracellular
+transport
+￼
+Components of the cytoskeleton:
+microtubules, microfilaments and intermediate filaments
+• 3 classes of such fibers in eukaryotic cells
+• All three filament systems are highly dynamic, altering their organization in
+response to the needs of the cell
+--- page 30
+• The thickest (25 nm in diameter)
+• Consist primarily of the tubulin protein
+Functions:
+• Form part of the cytoskeleton that gives structure and shape
+to a cell
+• Transportation of water, ions or small molecules.
+• Cytoplasmic streaming (cyclosis)
+• Formation of fibers or asters of the mitotic or meiotic spindle
+during cell division.
+• Formation of the structural units of the centrioles, basal
+granules, cilia, and flagella
+1. Microtubules:
+￼
+￼
+--- page 31
+Functions:
+• They maintain the shape of the cell
+• Designed to bear large amounts of tension
+• Form contractile components of cells, mainly of muscle cells
+• White blood cells can move to the site of an infection and engulf the pathogen due
+to microfilaments
+2. Microfilaments:
+￼
+• The thinnest (5 to 9 nm in diameter)
+• Solid and principally made of two intertwined strands of a globular protein called
+actin → known as actin filaments
+--- page 32
+• A very broad class of fibrous proteins
+• Play an important role as both structural and functional elements of the cytoskeleton
+• Diameter of 8-12 nm
+• Formed by polymers of various proteins
+Functions:
+• Intermediate filaments contribute to cellular structural elements and are often crucial in
+holding together tissues like skin
+• Help maintain cell shape and rigidity
+• Serves to anchor several organelles (nucleus, desmosomes)
+• Involved in formation of the nuclear lamina
+￼
+3. Intermediate filaments:
+--- page 33
+• In animal cells, which lack a rigid cell wall, the cytoskeleton determines cell shape
+• It allows cells to move
+• Engulf particles
+• Transport vesicles through the cytosol
+• Separate chromosomes during cell division
+• It allows muscles to contract
+Functions of Cytosceleton
+￼
+--- page 34
+Animal vs. plant cell
+￼
+--- page 35
+Animal vs. plant cell
+￼
+Feature Plant cell Animal cell
+Cell wall Present Mostly absent
+Size Large Comparatively small
+Plastids Present Absent
+Vacuole Large central Small and many in
+number
+Mitochondria Few More
+Lysosome Almost absent Present
+Glyoxysomes Present Absent
+--- page 36
+￼
+￼
+Varying appearance depending on cell age and function
+meristematic plant cell adult cell
+cell wall (1), plasmodesma (2), vacuole (3), proplastid (4),
+mitochondria (5), ER (6), nucleus (7), GA (8)
+cell wall (1), plasmodesma (2), intercelular space (3),
+chloroplast(4), mitochondria (5), smooth ER (6), GA (7),
+nucleus (8), rough ER (9), vacuole (10)
+Votrubová, Anatomie rostlin
+Eukaryotic cells
+--- page 37
+Differences are pronounced in the case of animal cells, which
+are highly specialized
+￼
+https://publications.nigms.nih.gov/insidethecell/pdf/inside_the_cell.pdf
+Eukaryotic cells
+--- page 38
+Basic cell structures
+￼
+http://figures.boundless-cdn.com/20157/full/figure-05-01-01.jpeg
+Membrane structures
+• crucial to the life of the cell
+• plasma membrane present in all living cells
+• allows transport of substances across the membrane
+• metabolism of eucaryotic cells relies on the membrane system
+TEM - a segment of the plasma
+membrane of a human red blood cell
+￼
+￼
+--- page 39
+Membranes functions
+• define the boundary of the cell and control the
+traffic of substances in and out of the cell
+• maintain the difference between cytosol and
+extracellular environment
+• separate organellar environments from the cytosol
+• contain specialized proteins responsible for:
+• transport of solutes across the membrane
+• maintaining of the ion gradient
+• production and transmission of electrical
+signals
+• perception of outside environment by
+receptors...
+• participate in organellar metabolic processes
+￼
+http://www.mun.ca/biology/desmid/brian/BIOL2060/BIOL2060-07-08/07_02.jpg
+Membrane structures
+Membranes = lipoprotein complexes
+→ various functions but general
+structure
+￼
+--- page 40
+• film of phospholipid molecules connected
+with noncovalent bonds
+• in solution are self-organized in a 5nm thick
+lipid double layer, but free in a move
+• integration of membrane proteins
+• dynamic and fluid structures –effective
+barrier for water solutions
+http://www.mun.ca/biology/desmid/brian/BIOL2060/BIOL2060-07-08/07_10.jpg
+￼
+Membrane structures
+Hydrophilic
+layer
+Hydrophobic
+layer
+￼
+￼
+Hydrophilic
+phosphate
+groups
+Hydrophobic
+fatty acids
+￼
+--- page 41
+￼
+￼
+Lipid molecules
+• two ends –polar (hydrophilic) and nonpolar
+(hydrophobic) = molecule is amphiphilic
+• hydrophilic molecules –„water loving“ –dissolve in
+water
+• hydrophobic molecules –„water fearing“ –
+insoluble in water –they force adjacent water
+molecules to reorganize into icelike cage
+structures –less energy demand when molecules
+cluster together
+Alberts B. et al. 2008: Molecular Biology of the Cell, Fifth edition.
+lipid molecule with polar and nonpolar part
+Membrane structures
+￼
+--- page 42
+Lipid molecules
+• several types –3 main:
+• phospholipids (the most abundant membrane type) -
+phosphate group + two hydrophobic hydrocarbon tails
+(usually fatty acids w/14-24 carbon atoms), breaks in
+the tails caused by cis-double bonds
+• glycolipids (sugars attached)
+• cholesterol (include sterol structure, frequent in
+eukaryotic cells)
+Lipid bilayer
+• is asymetric–different lipids on extracellular and
+intracellular side of the membrane –e.g. glycolipids
+exclusively on monolayer away from cytosol
+Alberts B. et al. 2014: Molecular Biology of the Cell, Sixth edition.
+￼
+￼
+￼
+Membrane structures
+--- page 43
+￼
+• aggregate spontaneously –into micelles or bilayers
+(based on shape)
+• bilayer tends to form a sealed compartment
+(energetically most favorable)
+Alberts B. et al. 2008: Molecular Biology of the Cell, Fifth edition.
+￼
+Membrane structures
+￼
+￼
+Cone-shaped
+Cylinder-shaped
+--- page 44
+￼
+• 30% of the proteins encoded in an animal’s genome are membrane proteins
+• perform most of the membrane’s specific tasks
+• associated with the lipid bilayer in various ways
+1) transmembrane proteins –extend through the lipid bilayer, with hydrophobic ends inside
+the bilayer, and hydrophilic ends on the other side of the membrane
+• it can work on both sides of the membrane or transfer molecules (or signals) across it.
+2) membrane-associated proteins –not embedded in the bilayer, bound to the membrane
+through transmembrane proteins (protein-protein interaction)
+Alberts B. et al. 2008: Molecular
+Biology of the Cell, Fifth edition.
+Membrane proteins
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+--- page 45
+• membrane hydrophobic (nonpolar) inside –impermeable for polar molecules
+→ enables maintaining of concentration gradient between intra/extracellular
+environment and intracellular/organellar environment –gradient may serve as an
+energy source
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Membrane transport
+--- page 46
+• only hydrophobic molecules pass freely
+• membranes impermeable for ions
+(charged molecules) –their charge is
+preventing them from entering the
+hydrophobic part of the membrane → need
+to be transported
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Membrane transport
+￼
+--- page 47
+• movement of solutes across membranes –two basic types:
+Passive diffusion
+• no additional energy source
+• results in the equilibrium across the membrane
+Simple passive diffusion:
+• solute crosses the membrane anywhere by simple dissolving
+into and diffusion through the lipid bilayer
+Facilitated passive diffusion:
+• solute crosses the membrane at specific locations with
+assistance by solute-specific facilitators or carriers
+Membrane transport
+￼
+Passive diffusion
+Active transport
+￼
+￼
+--- page 48
+Membrane transport
+• Two main classes of membrane transport proteins
+• Transporters (carriers) –bind molecules, undergo changes in
+conformation, release molecules
+• Channels –continuous pores, weak interaction with molecules, only
+specific molecules may pass
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+--- page 49
+￼
+Membrane transport
+• Channels and many transporters allow solutes to cross the membrane only
+passively down the concentration/electrochemical gradient = passive transport
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+￼
+--- page 50
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+• ion channels –extremely fast pass of molecules
+(only passive)
+• allow rapid diffusion of Na+, K+, Ca2+, or Cl–
+ions down their concentration gradient
+across membrane
+• are ion selective, only ions of appropriate
+size and charge can pass
+• are not continuously open → open after
+chemical or electrical stimulation
+• responsible for the electrical excitability of
+muscle cells, and mediate electrical signaling
+in the nervous system
+• K+ leak channels important in maintaining
+the membrane potential across all plasma
+membranes
+￼
+Membrane transport - channels
+--- page 51
+￼
+￼
+Membrane transport - transporters
+• active transport is mediated by transporters
+against concentration/electrochemical gradient
+and requires an input of metabolic energy
+• three main sources of energy for active
+transport: concentration/electrochemical
+gradient, ATP (adenosin triphosphate)
+hydrolysis, light
+• active transport similar to enzyme-substrate
+reaction, but without substrate modification
+(transported molecules)
+• transporters –specific binding sites for
+substrate (solute) –bind the substrate –hold the
+substrate and undergo conformational change –
+release the substrate
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+--- page 52
+￼
+• driven by gradient–transport depends on the
+transport of the second substrate along the
+concentration gradient (frequently Na+ grad.)
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+Glucose symport transport fueled by a sodium (Na+)
+gradient in intestinal and kidney epithelial cells
+gradient maintained by
+ATP-driven Na+/K+
+pump
+Membrane transport - transporters
+--- page 53
+Transcellular transport
+￼
+The transcellular transport of glucose across
+an intestinal epithelial cell
+• Depends on the nonuniform distribution of
+transporters in the cell’s plasma membrane
+• Glucose pumped into the cell by a Na+-powered
+glucose symporter
+• Glucose passes out by passive movement
+through a glucose uniporter (down its conc.
+gradient)
+• Na+ gradient maintained by Na+-K+ pump →
+keeps the internal conc. of Na+ low
+--- page 54
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+• Driven by ATP hydrolysis–ATP-driven pumps–three types:
+• P-type pumps- ion pumps maintaining gradients of Na+, K+, H+, Ca2+
+• ABC transporters (ATP-Binding Cassette transporters) - pump small
+molecules
+• V-type pumps- transfer H+ into organelles
+• F-type ATPase–reverse mode of V- type proton pump; in mitochondria;
+makes most of the cell‘sATP
+ATP hydrolysis
+ATP → ADP + energy
+Membrane transport - transporters
+--- page 55
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+• The function of the Na+-K+ pump
+ATP hydrolysis
+ATP → ADP + energy
+Membrane transport - transporters
+￼
+--- page 56
+Alberts B. et al. 2014: Molecular
+Biology of the Cell, Sixth edition.
+￼
+• Driven by ATP hydrolysis–ATP-driven pumps–three types:
+• P-type pumps- ion pumps maintaining gradients of Na+, K+, H+, Ca2+
+• ABC transporters (ATP-Binding Cassette transporters) - pump small
+molecules
+• V-type pumps- transfer H+ into organelles
+• F-type ATPase–reverse mode of V- type proton pump; in mitochondria;
+makes most of the cell‘sATP
+ATP hydrolysis
+ATP → ADP + energy
+Membrane transport - transporters
+--- page 57
+￼
+￼
+Next week:• Membrane-enclosed organelles
+• Protein transport
+• Vesicular transport
+• Mitochondria and chloroplasts
+--- page 58
+￼
+Literature and other resources:
+• Alberts B, Johnson A, Lewis J, et al. Molecular Biology of the Cell. 7th
+edition. Available from: https://dokumen.pub/qdownload/molecular-biology-of-
+the-cell-seventh-edition-2022-7nbsped-9780393884821-9780393884630.html
+• Stillwell W. Membrane Transport. An Introduction to Biological
+Membranes. 2016:423–51. doi: 10.1016/B978-0-444-63772-7.00019-1. Epub
+2016 Jul 15. PMCID: PMC7182109.
+• https://www.khanacademy.org/science/ap-biology/cell-structure-and-function
+• https://www.youtube.com/watch?v=t5DvF5OVr1Y

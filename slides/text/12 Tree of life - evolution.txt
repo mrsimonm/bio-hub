@@ -1,0 +1,454 @@
+
+--- page 1
+Evolution
+Jan Růžička,
+e-mail: ruzickajan@fzp.czu.cz
+￼
+Charles Darwin
+￼
+--- page 2
+Lecture
+Evolution
+History (Pre-Darwinian, Darwin, Mendel, modern synthesis,
+evo-devo etc.)
+Microevolution
+natural selection, mutation, gene flow, genetic drift
+Macroevolution
+speciation, extinction, evolution of life on Earth
+￼
+￼
+--- page 3
+Pre-Darwinian
+Lamarck’s theory of evolution
+1. Tendency towards perfection
+e.g.: birds kept trying to fly
+until their wings developer enough
+Giraffes continuously stretched their
+necks to reach tree tops
+2. Inheritance of acquired traits
+Giraffe’s offspring would be born with
+a longer neck
+￼
+￼
+Jean-Baptiste
+Lamarck
+(1744 – 1829)
+--- page 4
+Charles Darwin (1809 – 1882)
+English naturalist, theory of evolution: all species of life
+have descended over time from common ancestors
+1831–1836 voyage on HMS Beagle: Galapagos (finches),
+South America (fossil records) etc.
+￼
+￼
+Puzzled by the geographical
+distribution of wildlife and
+fossils he collected on the
+voyage, Darwin began detailed
+investigations, and in 1838
+conceived his theory of natural
+selection
+￼
+Charles
+Darwin
+~ 1880
+--- page 5
+Charles Darwin (1809 – 1882)
+1858– joint publication of preliminar verison with
+Alfred Russel Wallace
+1859– publication of
+On the Origin of Species by Means of Natural
+Selection
+With the development of the modern evolutionary
+synthesis in the 1930s and 1940s, Darwin's
+concept of evolutionary adaptation through
+natural selection became central to modern
+evolutionary theory, and it has now become the
+unifying concept of the life sciences.
+￼
+Alfred Russel
+Wallace
+Charles
+Darwin
+￼
+￼
+--- page 6
+Gregor Johann Mendel (1822 – 1884)
+scientist, Augustinian friar and abbot of St. Thomas' Abbey
+in Brno
+Mendelian inheritance is a type of biological inheritance
+that follows the laws originally proposed by Gregor Mendel
+in 1865 and 1866 and re-discovered in 1900
+became the core of
+classical genetics
+￼
+￼
+￼
+Gregor Johann Mendel
+￼
+perennial pea (Fabaceae)
+Brno
+--- page 7
+The 'modern synthesis'
+1920s and 1930s the so-called modern synthesis
+connected natural selection and population
+genetics, based on Mendelian inheritance, into a
+unified theory that applied generally to any branch
+of biology.
+Theodosius Dobzhansky (1973) penned that
+"nothing in biology makes sense except in the
+light of evolution"
+.
+￼
+Theodosius
+Dobzhansky
+￼
+model:
+Drosophila
+￼
+Julian Huxley
+￼
+--- page 8
+The 'modern synthesis' extended
+extension: known as evolutionary
+developmental biology and informally called
+"evo-devo"
+, emphasises how changes between
+generations (evolution) acts on patterns of
+change within individual organisms
+(development)
+extended evolutionary synthesis, which
+would account for the effects of non-genetic
+inheritance modes, such as epigenetics,
+parental effects, ecological and cultural
+inheritance (memes)
+hox
+genes
+(regularory)
+￼
+epigenetics
+￼
+￼
+memes
+--- page 9
+Evolution
+Microevolution
+small genetic changes in a population (within
+species)
+as spread of a mutation or change in frequency of
+a single allele due to selection
+not possible without genetic variation in a
+population
+Macroevolution
+long term, large scale evolutionary
+changes formation of new species etc.
+￼
+￼
+--- page 10
+Microevolution
+Change in heritable traits of biological organisms over generations due
+to natural selection, mutation, gene flow, and genetic drift.
+Also known as descent with modification.
+￼
+￼
+--- page 11
+Microevolution
+Perpendicular change
+in sexually reproducing organisms
+meiosis: offspring is genetically different
+from parents (recombination)
+￼
+￼
+￼
+--- page 12
+Microevolution: Natural selection
+￼
+Three conditions necessary for evolution
+by natural selection to occur:
+• Natural variability for a trait in a
+population
+• Trait must be heritable
+• Trait must lead to differential
+reproduction
+A heritable trait that enables organisms to
+survive AND reproduce is called an
+adaptation
+--- page 13
+Steps of Evolution by Natural Selection
+• Genetic variation is added to genotype by
+mutation (random occurrence!)
+• Mutations lead to changes in the phenotype
+• Phenotype is acted upon by natural
+selection
+• Individuals more suited to environment
+produce more offspring (contribute more to
+total gene pool of population)
+• Population’s gene pool changes over time
+• (Speciation may occur if geographic and
+reproductive isolating mechanisms exist…)
+￼
+mutation
+￼
+--- page 14
+￼
+￼
+Microevolution– Stabilizing Selection
+• Intermediate forms of a trait are favored
+• Alleles that specify extreme forms are
+eliminated from a population
+• Examples: Birth Weight ( ) and Clutch Size ( )
+￼
+￼
+--- page 15
+Microevolution– Disruptive Selection
+• Both forms at extreme ends are favored
+• Intermediate forms are eliminated; rare!
+• Example: bill size in African finches
+￼
+￼
+--- page 16
+Microevolution– Directional Selection
+• Shift in allele frequency in
+a consistent direction
+• Example: phenotypic
+variation in a population of
+butterflies
+￼
+￼
+--- page 17
+￼
+Microevolution– Directional Selection
+the peppered moth (Biston betularia)
+industrial melanism: more dark forms in populations in UK
+consequence of air pollution during the Industrial Revolution
+natural selection: different bird predation
+(controversial? – moths resting mostly on tree branches)
+￼
+￼
+--- page 18
+Microevolution– Selection
+Natural vs. sexual selection
+environmental factors vs. reproduction
+sexual selection: female choice or male vs. male competition
+￼
+giraffes– fighting males!
+￼
+￼
+￼
+long neck: result of sexual selection,
+not adaptation for high trees!
+--- page 19
+Microevolution– Sexual Selection
+birds: males more colorful than females (female choice)
+￼
+￼
+--- page 20
+Microevolution– Sexual Selection
+birds: males more colorful than females (female choice)
+￼
+￼
+￼
+blue peafowl (Pavo cristatus)
+male and female
+--- page 21
+Microevolution– summary
+Change in environmental condition a population of a species can
+• MIGRATE to a more favorable location
+• ALREADY be adapted
+• DIE (local extinction)
+Natural selection can only act on inherited alleles already present in the
+population– do not think that the environment creates favorable heritable
+characteristics!
+But, how do new alleles arise?
+￼
+--- page 22
+Microevolution
+Mutation
+• Changes in the structure of the DNA
+• Adds genetic diversity to the population
+• May or may not be adaptive
+• Depends on the environment!
+￼
+￼
+--- page 23
+Microevolution– Gene Flow
+Gene Flow
+• Flow of alleles
+• Emigration and
+immigration
+of individuals
+￼
+--- page 24
+Microevolution– Genetic Drift
+Genetic Drift
+• Random change in allele
+frequencies over
+generations brought about
+by chance
+• In the absence of other
+forces, drift leads to loss of
+genetic diversity
+￼
+￼
+Harmonia axyridis
+--- page 25
+Microevolution– Genetic Drift
+Genetic Drift– magnitude of drift is greatest in small populations
+￼
+￼
+Small population Large population
+--- page 26
+Microevolution– Genetic Drift
+Bottleneck
+sudden change
+in population size
+(not panmictic)
+changes in
+allele
+proportions
+￼
+￼
+￼
+--- page 27
+Microevolution– Genetic Drift
+Founder effect– loss of genetic variation that occurs when a new population
+is established by a very small number of individuals from a larger population
+￼
+￼
+Human populations:
+--- page 28
+Microevolution– Genetic Drift
+Bottleneck effect (environmental catastrophe) vs. founder effect (migration
+￼
+of a set belonging
+to the original
+population)
+--- page 29
+Microevolution– Domestification
+domestification of dog
+(no natural selection)
+￼
+￼
+Chihuahua (really a descendent of wolf?)
+￼
+--- page 30
+Macroevolution– Speciation
+Speciation is the process where
+a species diverges into two or
+more descendant species
+￼
+￼
+--- page 31
+Macroevolution– Speciation
+Example: Charis genus
+(Lepidoptera: Riodinidae)
+South America
+allopatric speciation
+￼
+￼
+￼
+--- page 32
+Macroevolution– Speciation
+Adaptive radiation
+rapid evolutionary diversification
+of a single ancestral line
+variety of beak types seen
+in the finches of the Galapagos Islands
+￼
+￼
+Geospizidae
+neoendemics
+￼
+￼
+--- page 33
+Macroevolution– Speciation
+Adaptive radiation
+cichlid fishes:
+discovering multiple
+instances of convergence in
+body and trophic morphology
+Lake Tanganyika
+(E Africa)
+￼
+￼
+--- page 34
+Macroevolution– Speciation
+Different models:
+• Gradualism
+• Puntuated equilibrium
+continuous or
+discontinuous change
+in morphology
+within lineagues
+￼
+--- page 35
+Extinction
+termination of an organism or
+of a group of organisms (taxon,
+lineage).
+Macroevolution
+￼
+￼
+￼
+￼
+Compressed fossils,
+amber inclusions
+￼
+--- page 36
+Evolution of
+life on Earth
+￼
+Fossils
+present but
+rare
+Evolution and expansion
+of life
+Fossils become
+abundant
+Plants invade
+the land
+Age of reptiles
+Age of mammals
+Insects and
+amphibians invade the
+land
+Modern humans (Homo sapiens)
+appear about 2 seconds before
+midnight
+Recorded human history begins
+1/4 second before midnight
+Origin of life (3.6–3.8 billion
+years ago)
+￼
+￼
+￼
+Macroevolution
+--- page 37
+Five Mass Extinctions
+Extinction of >75% of organisms
+during a short period of time
+Macroevolution
+￼
+￼
+￼
+￼
+--- page 38
+￼
+Ridley M. 2003:
+Evolution,
+3rd Ed. Wiley-
+Blackwell, 778 pp.
+ISBN: 978-1-405-10345-9
+Flégr J. 2018:
+Evoluční biologie,
+3rd Ed. Academia,
+Praha, 572 pp.
+ISBN: 978-80-200-2796-2
+this presentation largely based on:
+https://www.slideserve.com/Olivia/
+evolution-and-biodiversity
+Further reading
+￼
+￼
+￼
+￼

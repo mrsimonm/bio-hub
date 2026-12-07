@@ -1,0 +1,462 @@
+
+--- page 1
+The cell nucleus
+￼
+￼
+Chromosome and chromosome structure
+--- page 2
+1) The cell nucleus – chromosomal DNA, chromosome structure, replication
+(BM)
+2) Basic genetic mechanisms – DNA, RNA, transcription, translation (BM)
+3) Viruses (JC)
+4) Organelles and their functions I. (LP)
+5) Organelles and their functions II. (LP)
+6) Mitosis and Meiosis (JD)
+7) Respiratory chain (JD)
+8) Photosynthesis (KK)
+9) Physiological functions in plants (JK)
+10) Physiological functions in animals (MB)
+11) Taxonomy and nomenclature (JR)
+12) Tree of life – systematic biology and evolution (JR)
+Lectures
+Lecturers: Bohumil Mandák (BM), Karol Krak (KK), Jana Kocourková (JK), Michal Bílý (MB), Jan Růžička (JR), Jiří Černý (JC), Lucie Panská
+(LP), Jan Dvořák (JD)
+--- page 3
+Conditions to fulfill the course
+Only lectures without practices
+The course ended with an exam
+For the exam, it is necessary to write a test consisting of 24 questions, which will be
+based only on the lectures
+This is an exam, so each student has three terms available. However, if student comes for
+the first time on the last listed term, this does not mean that he/she has two more terms
+available in the event of failure.
+--- page 4
+Study literature
+Alberts B. (2014): Molecular Biology of the Cell. Taylor & Francis Books Ltd.
+￼
+￼
+Almost exclusively lectures will be
+required. If it is necessary to study
+the literature, it will be placed on
+moodle in time.
+--- page 5
+The cell nucleus The cell nucleus – chromosome and chromosome structure, DNA, RNA
+image-4
+￼
+￼
+Karyology– a branch of cytology dealing with the structure of cell nuclei,
+especially chromosomes
+Karyotype is the number and appearance of chromosomes in the nucleus of an eukaryotic cell.
+--- page 6
+Chromosome structure
+￼
+￼
+Melandrium album Homo sapiens
+Chromosomes were first observed in plant cells by Carl Wilhelm von Nägeli in 1842. Their behavior in animal
+(salamander) cells was described by Walther Flemming, the discoverer of mitosis, in 1882.
+￼
+--- page 7
+￼
+Chromosome structure
+DNA is packed into chromatin with help of histone proteins
+Euchromatin– DNA transciptionally active
+Heterochromatin – very dense DNA, transcriptionally inactive.
+--- page 8
+Observations on karyotypes
+1) Differences in basic number of chromosomes
+Number of chromosomes in somatic cell is designated as 2n
+Number of chromosomes in gametic cells is reffered to as n
+Mitosis
+￼
+￼
+Meiosis
+https://en.wikipedia.org/wiki/Karyotype
+--- page 9
+Observations on karyotypes
+1) Differences in basic number of chromosomes
+2n = 2x = 20 2n = 4x = 20
+￼
+￼
+x = 10 x = 5
+The number of chromosomes in the ancestral (non-homologous)
+set is called the monoploid number (x), and is (or is not)
+distinct from the haploid number (n)
+--- page 10
+Observations on karyotypes
+1) Differences in basic number of chromosomes
+The lowest somatic chromosome number detected in Haplopappus gracilis (2n = 4)
+High somatic chromosome number– ferns (e.g. Ophioglossum reticulatum has 2n
+higher than 1200).
+￼
+￼
+￼
+￼
+￼
+--- page 11
+Observations on karyotypes
+2) Differences in absolute sizes of chromosomes
+Chromosomes can vary in absolute size by as much as twenty-fold between genera of the same family (μm).
+Small chromosomes– size about 0.2 μm Cyperaceae (at the limit of optical
+microscope resolution)
+Big chromosome – Paeoniaceae or Liliaceae (chromosomes of
+some Lilium species reache lengths up to 25 μm
+￼
+--- page 12
+Observations on karyotypes
+3) Differences in chromosome shapes
+Differences in the position of centromeres. These differences probably came about through translocations
+￼
+￼
+Telocentric Acrocentric Submetacentric Metacentric
+image-4
+￼
+--- page 13
+Observations on karyotypes
+3) Differences in chromosome shapes
+The three major single-
+chromosome mutations:
+1) deletion
+2) duplication
+3) inversion
+The two major two-chromosome mutations:
+1) insertion
+2) translocation
+￼
+--- page 14
+Nuclear DNA amount
+DNA amount can be expressed as number of base pairs or as a weight of DNA in
+picograms (pg)
+C-value = is the amount of DNA contained within a haploid nucleus, i.e. a gamete, or
+one half the amount in a diploid somatic cell
+1 pg DNA = 978 Mbp
+Plants express immense variation in genome size
+0,065 pg/1C – Genlisea aurea ×
+￼
+File:Paris japonica-flower.jpg
+￼
+152,23 pg/1C – Paris japonica
+--- page 15
+Nuclear DNA amount
+￼
+--- page 16
+Nuclear DNA amount
+￼
+The C-value enigma or C-value paradox is the complex puzzle
+surrounding the extensive variation in nuclear genome size among
+eukaryotic species. At the center of the C-value enigma is the
+observation that genome size does not correlate with organismal
+complexity; for example, some single-celled protists have genomes
+much larger than that of humans.
+￼
+￼
+￼
+= =
+C
+-
+v
+a
+l
+u
+e
+p
+a
+r
+a
+d
+o
+x
+￼
+--- page 17
+￼
+Nuclear DNA amount
+Prokaryote = no intron (an
+intron is any nucleotide
+sequence within a gene that is
+removed by RNA splicing
+during maturation of the final
+RNA product.
+￼
+--- page 18
+File:Haploid, diploid ,triploid and tetraploid.svg
+￼
+Polyploidy
+Polyploid cells and organisms
+are those containing more
+than two paired
+(homologous) sets of
+chromosomes (n, 2n, 4n,
+6n…)
+--- page 19
+Aneuploidy– is the presence of an abnormal number of chromosomes in a cell
+Aneuploidy
+Hypoploidy Hyperploidy
+Monosomy
+(2n-1)
+Nullisomy
+(2n-2)
+Tetrasomy
+(2n+2)
+Trisomy
+(2n+1)
+￼
+￼
+￼
+￼
+￼
+￼
+Diploid organism in which
+there is lack of one
+chromosome of a single
+homologous pair of
+chromosome are called
+monosomics
+Diploid organism
+which have lost a
+pair of homologous
+chromosomes are
+called nullisomics
+A tri/tetrasomy is a form of aneuploidy
+with the presence of three/four copies,
+instead of the normal two, of a
+particular chromosome.
+--- page 20
+In plants aneuploidy has no significant consequences.
+Monozomic, or even nullizomic individuals, if survived, have lower vitality and
+fertility. Presence of additive chromosomes might not have any effect in some plant
+species.
+If any animal lack chromosomes in more than 5% of the total genome size or there is
+an excess of chromosomes more than 10% of the total genome size, than this stage is
+always lethal.
+If changes in total genome size are not so dramatic, than the individual is viable, but
+usually with some malformation like lowered intelligence and fertility.
+Aneuploidy– plants vs. animals
+--- page 21
+￼
+Aneuploidy– plants vs. animals
+--- page 22
+Down Syndrom
+Aneuploidy– plants vs. animals
+Výsledek obrázku pro down syndrom
+￼
+￼
+--- page 23
+Polyploidy
+￼
+--- page 24
+Polyploidy– autopolyploidy
+￼
+￼
+Dactylis polygama
+2n = 2x = 14 Dactylis glomerata
+2n = 4x = 28
+￼
+--- page 25
+￼
+Alnus glutinosa
+2n = 2x = 28
+￼
+Alnus rohlenae
+2n = 4x = 56
+￼
+Polyploidy– autopolyploidy
+--- page 26
+Polyploidy– allopolyploidy
+￼
+File:Galeopsis speciosa (Zellwald).jpg
+￼
+￼
+Galeopsis pubescens
+2n = 2x= 16
+Galeopsis speciosa
+2n = 2x= 16
+Galeopsis tetrahit
+2n = 4x= 32
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+--- page 27
+￼
+Majority of living biota are polyploids
+--- page 28
+The cell nucleus The cell nucleus – chromosome and chromosome structure, DNA, RNA
+DNA structure
+DNA (deoxyribonucleic acid) is a molecule composed of two chains (made of
+nucleotides) that coil around each other to form a double helix carrying the genetic
+instructions used in the growth, development, functioning and reproduction of all
+known living organisms and many viruses.
+￼
+DNA is located in nucleus and mitochondria and chloroplasts
+One human cell contains a double helix whose length exceeds
+4 m long chain packed in nucleus with a diameter of five
+thousandths of a millimeter.
+DNA and ribonucleic acid (RNA) are nucleic acids; alongside
+proteins, lipids and complex carbohydrates (polysaccharides),
+nucleic acids are one of the four major types of macromolecules
+that are essential for all known forms of life.
+It would take a person typing 60 words per minute, eight hours a
+day, around 50 years to type the human genome.
+--- page 29
+DNA – deoxyribonucleic acid
+￼
+The Nobel Prize in Physiology or Medicine 1962 was awarded jointly to Francis
+Crick, James Watson and Maurice Wilkins – “. . . for their discoveries concerning the molecular
+structure of nucleic acids and its significance for information transfer in living material . . .”
+In the journal Nature, on April 25, 1953, besides Watson and Cricka, the
+article of Wilkins and the English biophysics Rosalind Franklin who, using
+X-ray crystallography, examined the DNA and first discovered that it had
+a spiral structure.
+￼
+￼
+￼
+DNA molecular structure was first identified by James Watson and Francis Crick at the
+Cavendish Laboratory within the University of Cambridge in 1953, whose model-building
+efforts were guided by X-ray diffraction data acquired by Raymond Gosling, who was a
+post-graduate student of Rosalind Franklin.
+--- page 30
+￼
+￼
+--- page 31
+Nucleic acids
+DNA is located in nucleus, RNA in cytoplasm and nucleolus.
+There are two types of nucleic acids
+Deoxyribonucleic acid (DNA)
+Ribonucleic acid (RNA)
+￼
+--- page 32
+DNA and RNA are composed by nucleotides
+The two DNA strands are also known as polynucleotides since they are composed of simpler monomeric
+units called nucleotides.
+1. nitrogen-containing nucleobases
+￼
+￼
+￼
+￼
+￼
+thymin - T adenin - A guanin - G cytosin - C uracil - U
+￼
+￼
+DNA RNA
+￼
+￼
+Purines Pyrimidines
+Each nucleotide is composed of:
+--- page 33
+DNA and RNA are composed by nucleotides
+1. nitrogen-containing nucleobases
+Each nucleotide is composed of:
+2. sugar called deoxyribose or ribose
+￼
+--- page 34
+DNA and RNA are composed by nucleotides
+1. nitrogen-containing nucleobases
+Each nucleotide is composed of:
+2. sugar called deoxyribose or ribose
+3. a phosphate group
+￼
+DNA is a long polymer made from repeating units called
+nucleotides.
+--- page 35
+Phosphodiester bond
+Phosphodiester bonds between nucleotides on
+the same strand between 3’ hydroxil (OH) group
+on one sugar and the 5’ phosphate (P) on the
+next one
+￼
+The sugars are joined together by phosphate
+groups that form phosphodiester bonds between
+the third and fifth carbon atoms of adjacent
+sugar rings, which are known as the 3′ and 5′
+carbons.
+5‘-end
+3‘-end
+--- page 36
+Complementary base pairing
+￼
+In a DNA double helix, each type of nucleobase on one strand bonds with just one type of nucleobase on the other strand.
+Purines form hydrogen bonds to pyrimidines, with adenine bonding only to thymine in two hydrogen bonds, and
+cytosine bonding only to guanine in three hydrogen bonds.
+--- page 37
+The nitrogenous bases of the two separate polynucleotide strands are bound together, according to base pairing rules (A
+with T and C with G), with hydrogen bonds to make double-stranded DNA.
+The two types of base pairs form different numbers of hydrogen bonds:
+ADENIN THYMIN
+CYTOSIN GUANIN
+ADENIN URACIL
+CYTOSIN GUANIN
+2 binds, in DNA
+3 binds, in DNA
+2 binds, in RNA
+3 binds, in RNA
+i.e. adenin pairs either
+with thymin (in DNA) or
+with uracil (in RNA),
+guanin with cytosinem
+and vice versa.
+Complementary base pairing
+--- page 38
+￼
+DNA double helix
+The DNA double helix is stabilized primarily by two forces: hydrogen bonds between nucleotides and
+base-stacking interactions among aromatic nucleobases
+--- page 39
+Ribonucleic acid (RNA)
+￼
+The chemical structure of RNA is very similar to that
+of DNA, but differs in three primary ways:
+1) Unlike double-stranded DNA, RNA is a single-
+stranded molecule in many of its biological roles
+and consists of a much shorter chain of
+nucleotides.
+2) While the sugar-phosphate "backbone" of DNA
+contains deoxyribose, RNA contains ribose
+instead.
+3) The complementary base to adenine in DNA is
+thymine, whereas in RNA, it is uracil, which is an
+unmethylated form of thymine
+--- page 40
+Types of RNA
+tRNA
+(transfer RNA)
+rRNA
+(ribosomal RNA)
+mRNA
+(mesenger RNA)
+Transfers a
+specific amino
+acid to a growing
+polypeptide chain
+at the ribosomal
+site of protein
+synthesis during
+translation.
+In the cytoplasm,
+ribosomal RNA
+and protein
+combine to form
+a nucleoprotein
+called a
+ribosome.
+Carries information
+about a protein
+sequence to the
+ribosomes.
+￼
+￼
+￼
+--- page 41
+Basic genetics mechanisms DNA replication, transcription, translation
+DNA RNA protein
+DNA RNA
+￼
+￼
+￼
+￼
+￼
+TRANSCRIPTION TRANSLATION
+REPLICATION
+REPLICATION
+BACK TRANSCRIPTION
