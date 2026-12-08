@@ -152,6 +152,1098 @@
         "inside the hydrophobic core"
       ],
       "e": "The bilayer is asymmetric; glycolipids face away from the cytosol. (Slides: p. 42)"
+    },
+    {
+      "id": "t4-c1-01",
+      "q": "Who first used the word \"cell\"?",
+      "answer": "Robert Hooke",
+      "wrong": [
+        "Rudolf Virchow",
+        "Theodor Schwann",
+        "Leeuwenhoek"
+      ],
+      "e": "Cell theory history. 16th century: the microscope is invented. Robert Hooke, 1665: first used the word \"cell\" (cork).",
+      "m": true
+    },
+    {
+      "id": "t4-c1-02",
+      "q": "Who saw live \"animalcules\" in 1673?",
+      "answer": "Leeuwenhoek",
+      "wrong": [
+        "Hooke",
+        "Schleiden",
+        "Virchow"
+      ],
+      "e": "Antonie van Leeuwenhoek, 1673: discovered blood cells, spermatozoa and live \"animalcules\".",
+      "m": true
+    },
+    {
+      "id": "t4-c1-03",
+      "q": "What did Schleiden and Schwann state?",
+      "answer": "Cells are the basic unit of life",
+      "wrong": [
+        "Cells arise from non-living matter",
+        "Only plants are made of cells",
+        "Cells have no membrane"
+      ],
+      "e": "Schleiden & Schwann, 1839: cells are the basic unit of life.",
+      "m": true
+    },
+    {
+      "id": "t4-c1-04",
+      "q": "What did Virchow state?",
+      "answer": "Cells come only from cells",
+      "wrong": [
+        "Cells form from organic soup",
+        "Cells are visible by eye",
+        "Cells never divide"
+      ],
+      "e": "Rudolf Virchow, ~1850: living cells arise only from other living cells, by division.",
+      "m": true
+    },
+    {
+      "id": "t4-c1-05",
+      "q": "Which is a principle of cell theory?",
+      "answer": "All cells come from existing cells",
+      "wrong": [
+        "All cells have a cell wall",
+        "All organisms are multicellular",
+        "All cells have chloroplasts"
+      ],
+      "e": "Cell theory (p. 3): All organisms are made of one or more cells. All life functions happen within cells. All cells come from existing cells.",
+      "m": true
+    },
+    {
+      "id": "t4-c1-06",
+      "q": "Which is listed as a common feature of cells?",
+      "answer": "Membrane",
+      "wrong": [
+        "Chloroplast",
+        "Capsule",
+        "Flagellum"
+      ],
+      "e": "Some organisms are unicellular, others multicellular. Common features of cells: membrane, nucleus, cell body. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t4-c1-07",
+      "q": "When did the first cells appear?",
+      "answer": "3.8 billion years ago",
+      "wrong": [
+        "4.6 billion years ago",
+        "4.2 billion years ago",
+        "1 billion years ago"
+      ],
+      "e": "Origin of cells. Earth: 4.6 billion years ago. first organic molecules: 4.0–4.2 billion. first cells: 3.8 billion (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t4-c1-08",
+      "q": "What did LUCA give rise to?",
+      "answer": "Bacteria and archaea",
+      "wrong": [
+        "Plants and animals",
+        "Viruses and fungi",
+        "Only eukaryotes"
+      ],
+      "e": "All cells descend from LUCA by natural selection. LUCA gave rise to bacteria and archaea. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t4-c1-09",
+      "q": "What does a multicellular organism start from?",
+      "answer": "A single cell",
+      "wrong": [
+        "Many joined cells",
+        "A virus",
+        "A tissue"
+      ],
+      "e": "Most organisms are single cells. Multicellular ones grow by division from one cell, which carries all hereditary information. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-01",
+      "q": "What is the structural and functional unit of life?",
+      "answer": "The cell",
+      "wrong": [
+        "The tissue",
+        "The organ",
+        "The molecule"
+      ],
+      "e": "The cell is the structural and functional unit of life. Organs are made of tissues, tissues of cells. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-02",
+      "q": "Which organisms were alone on Earth for long?",
+      "answer": "Prokaryotes",
+      "wrong": [
+        "Eukaryotes",
+        "Animals",
+        "Fungi"
+      ],
+      "e": "Prokaryote vs eukaryote is the most important distinction among organisms. Prokaryotes were the only life for a very long time. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-03",
+      "q": "What does a prokaryote lack?",
+      "answer": "A nucleus",
+      "wrong": [
+        "Ribosomes",
+        "A cell membrane",
+        "DNA"
+      ],
+      "e": "Prokaryote (pro = before, karyon = kernel): no nucleus, no membrane-bound organelles, mostly unicellular. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-04",
+      "q": "What is typical of a eukaryote?",
+      "answer": "A nucleus",
+      "wrong": [
+        "A circular chromosome",
+        "Peptidoglycan",
+        "Binary fission"
+      ],
+      "e": "Eukaryote (eu = true): internal membranes + cytoskeleton. The nucleus is its typical structure. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-05",
+      "q": "How big is a prokaryotic cell?",
+      "answer": "0.1–5 µm",
+      "wrong": [
+        "10–100 µm",
+        "1–5 mm",
+        "5–50 nm"
+      ],
+      "e": "Prokaryotic cell. Size 0.1–5 µm. No compartments, reactions run in the cytosol. Free ribosomes, no cytoskeleton, sometimes inclusion bodies. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-06",
+      "q": "How does a prokaryote divide?",
+      "answer": "Binary fission",
+      "wrong": [
+        "Mitosis",
+        "Meiosis",
+        "Budding only"
+      ],
+      "e": "It divides by binary fission. Transport: simple and facilitated diffusion. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-07",
+      "q": "What is chemotaxis?",
+      "answer": "Moving along a chemical gradient",
+      "wrong": [
+        "Moving only toward a bright light",
+        "Splitting into two daughter cells",
+        "Taking up new plasmids from outside"
+      ],
+      "e": "Flagella give movement. Chemotaxis = moving along a chemical gradient, e.g. toward glucose. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-08",
+      "q": "What is the prokaryote membrane like?",
+      "answer": "Semipermeable bilayer",
+      "wrong": [
+        "Fully open mesh",
+        "A rigid sugar shell",
+        "A protein coat"
+      ],
+      "e": "3 surface barriers: cell membrane = phospholipid bilayer, semipermeable. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-09",
+      "q": "What is the bacterial wall usually made of?",
+      "answer": "Peptidoglycan",
+      "wrong": [
+        "Cellulose",
+        "Chitin",
+        "Cholesterol"
+      ],
+      "e": "Cell wall: usually peptidoglycan, permeable. Capsule: polysaccharides, protection. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-10",
+      "q": "What shape is the bacterial chromosome?",
+      "answer": "Circular",
+      "wrong": [
+        "Linear",
+        "Y-shaped",
+        "Branched"
+      ],
+      "e": "Bacterial chromosome: circular DNA, rolling-circle replication, haploid, no introns. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-11",
+      "q": "Where do bacteria translate?",
+      "answer": "In the cytosol",
+      "wrong": [
+        "In the nucleus",
+        "On the Golgi",
+        "In mitochondria"
+      ],
+      "e": "In bacteria, transcription and translation both happen in the cytosol. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t4-c2-12",
+      "q": "What spreads antibiotic resistance?",
+      "answer": "Exchange of plasmids",
+      "wrong": [
+        "Binary fission only",
+        "Flagella",
+        "Capsules"
+      ],
+      "e": "Plasmids = extra circular DNA with extra properties. Swapping them spreads antibiotic resistance. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-01",
+      "q": "How big are eukaryotic cells?",
+      "answer": "0.5–100 µm",
+      "wrong": [
+        "0.1–5 nm",
+        "1–10 mm",
+        "5–10 nm"
+      ],
+      "e": "Eukaryotic cell. Protozoa, algae, fungi, plants, animals. Size 0.5–100 µm. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-02",
+      "q": "Which belongs to the endomembrane system?",
+      "answer": "Golgi",
+      "wrong": [
+        "Mitochondrion",
+        "Chloroplast",
+        "Ribosome"
+      ],
+      "e": "Eukaryotic cells have compartments, shape set by the cytoskeleton, and an endomembrane system (ER, Golgi, lysosomes). (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-03",
+      "q": "What is the fungal wall made of?",
+      "answer": "Chitin",
+      "wrong": [
+        "Cellulose",
+        "Peptidoglycan",
+        "Lignin"
+      ],
+      "e": "A cell wall is found only in some: cellulose (plants, algae) or chitin (fungi, insects, crustaceans, molluscs). (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-04",
+      "q": "What is the gel-like part of the cytoplasm?",
+      "answer": "Cytosol",
+      "wrong": [
+        "Nucleoplasm",
+        "Matrix",
+        "Stroma"
+      ],
+      "e": "Cytoplasm in eukaryotes = everything between the plasma membrane and the nuclear envelope. Its main part is the gel-like cytosol. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-05",
+      "q": "What is the nuclear envelope continuous with?",
+      "answer": "The ER",
+      "wrong": [
+        "The Golgi",
+        "The plasma membrane",
+        "Lysosomes"
+      ],
+      "e": "Nuclear envelope: a double membrane, continuous with the ER. Its outer layer carries ribosomes. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-06",
+      "q": "What causes laminopathies?",
+      "answer": "Mutations in lamins",
+      "wrong": [
+        "Loss of ribosomes",
+        "Broken nuclear pores",
+        "Extra plasmids"
+      ],
+      "e": "The inner layer has lamins (fibrous proteins). Mutations in them cause laminopathies. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-07",
+      "q": "What does the nucleolus make?",
+      "answer": "rRNA",
+      "wrong": [
+        "ATP",
+        "Lipids",
+        "Hormones"
+      ],
+      "e": "Nuclear pores: exchange with the cytosol. Nucleolus: rRNA synthesis. Nucleoplasm: gel-like matrix (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-08",
+      "q": "Which chromatin is highly coiled?",
+      "answer": "Heterochromatin",
+      "wrong": [
+        "Euchromatin",
+        "Nucleoplasm",
+        "Both equally"
+      ],
+      "e": "Chromatin = DNA + proteins + RNA. It packages DNA. Euchromatin is loose, heterochromatin highly coiled. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-09",
+      "q": "What shape are eukaryotic chromosomes?",
+      "answer": "Linear",
+      "wrong": [
+        "Circular",
+        "Branched",
+        "Y-shaped"
+      ],
+      "e": "Eukaryotic DNA is linear, in several rod-shaped chromosomes packed with histones. Cells may be haploid, diploid or polyploid. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-10",
+      "q": "Where is eukaryotic DNA transcribed?",
+      "answer": "Nucleus",
+      "wrong": [
+        "Cytosol",
+        "Golgi",
+        "Lysosome"
+      ],
+      "e": "In eukaryotes, transcription is in the nucleus, translation in the cytosol. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-11",
+      "q": "What happens on ribosomes?",
+      "answer": "Translation",
+      "wrong": [
+        "Transcription",
+        "Replication",
+        "Splicing"
+      ],
+      "e": "Ribosomes. Ribosomes are the site of translation. Large + small subunit, made of proteins + rRNA.",
+      "m": true
+    },
+    {
+      "id": "t4-c3-12",
+      "q": "What are eukaryotic ribosomes?",
+      "answer": "80S",
+      "wrong": [
+        "70S",
+        "100S",
+        "60S"
+      ],
+      "e": "Size is given in Svedberg units (S). Eukaryotes: 80S = 40S + 60S.",
+      "m": true
+    },
+    {
+      "id": "t4-c3-13",
+      "q": "Which subunits make a 70S ribosome?",
+      "answer": "30S + 50S",
+      "wrong": [
+        "40S + 60S",
+        "20S + 50S",
+        "30S + 40S"
+      ],
+      "e": "Prokaryotes: 70S = 30S + 50S.",
+      "m": true
+    },
+    {
+      "id": "t4-c3-14",
+      "q": "Where are ribosomes assembled?",
+      "answer": "Nucleus",
+      "wrong": [
+        "Golgi",
+        "Lysosome",
+        "Plasma membrane"
+      ],
+      "e": "Ribosomes are assembled in the nucleus and exported through pores. They are free in the cytoplasm or bound to the ER.",
+      "m": true
+    },
+    {
+      "id": "t4-c4-01",
+      "q": "What does rough ER do?",
+      "answer": "Protein synthesis and folding",
+      "wrong": [
+        "Makes lipids and hormones",
+        "Digests waste",
+        "Produces ATP"
+      ],
+      "e": "ER and Golgi. ER = a system of flat vesicles. Rough ER has ribosomes: protein synthesis, folding, glycosylation. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-02",
+      "q": "What does smooth ER make?",
+      "answer": "Lipids and hormones",
+      "wrong": [
+        "Proteins on ribosomes",
+        "rRNA",
+        "Chlorophyll"
+      ],
+      "e": "Smooth ER: calcium metabolism, synthesis of lipids and hormones. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-03",
+      "q": "What does the Golgi do?",
+      "answer": "Finishes and ships ER products",
+      "wrong": [
+        "Copies the DNA of the nucleus",
+        "Makes most of the cell's ATP",
+        "Digests bacteria and old parts"
+      ],
+      "e": "Golgi apparatus: flat cisternae + vesicles. It finishes ER products and sends them on. It is polarised. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-04",
+      "q": "Which organelle digests with hydrolytic enzymes?",
+      "answer": "Lysosome",
+      "wrong": [
+        "Vacuole",
+        "Peroxisome",
+        "Nucleolus"
+      ],
+      "e": "Vacuoles: mainly plants, storage. Lysosomes: hydrolytic enzymes, digestion inside the cell (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-05",
+      "q": "What does a phagosome fuse with?",
+      "answer": "A lysosome",
+      "wrong": [
+        "The nucleus",
+        "A ribosome",
+        "A chloroplast"
+      ],
+      "e": "Phagosomes form by endocytosis and fuse with lysosomes. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-06",
+      "q": "What do peroxisomes protect against?",
+      "answer": "Hydrogen peroxide",
+      "wrong": [
+        "Antibiotics",
+        "UV light",
+        "Salt"
+      ],
+      "e": "Peroxisomes protect the cell from hydrogen peroxide. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-07",
+      "q": "Where does the citrate cycle run?",
+      "answer": "Mitochondrion",
+      "wrong": [
+        "Golgi",
+        "Nucleus",
+        "Lysosome"
+      ],
+      "e": "Mitochondria. Mitochondria = \"energy centres\": citrate cycle and β-oxidation of fatty acids. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-08",
+      "q": "What are the folds of the inner membrane?",
+      "answer": "Cristae",
+      "wrong": [
+        "Cisternae",
+        "Grana",
+        "Lamins"
+      ],
+      "e": "Mitochondria have a double membrane. The inner one folds into cristae; the inside is the matrix. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-09",
+      "q": "What was the mitochondrion originally?",
+      "answer": "An aerobic bacterium",
+      "wrong": [
+        "A virus",
+        "A plant cell",
+        "A part of the nucleus"
+      ],
+      "e": "Origin: an archaeal cell engulfed an aerobic bacterium (endosymbiosis). (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-10",
+      "q": "What DNA do mitochondria have?",
+      "answer": "Their own circular DNA",
+      "wrong": [
+        "Linear DNA with histones",
+        "No DNA",
+        "Copies of the nucleus"
+      ],
+      "e": "Mitochondria are semi-autonomous: own circular DNA and protein-making apparatus. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-11",
+      "q": "Which plastid holds red and yellow pigments?",
+      "answer": "Chromoplast",
+      "wrong": [
+        "Leukoplast",
+        "Chloroplast",
+        "Amyloplast"
+      ],
+      "e": "Plastids. Leukoplasts: storage. Chromoplasts: yellow, orange, red pigments (carotenes, xanthophylls) (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-12",
+      "q": "What are stacks of thylakoids called?",
+      "answer": "Grana",
+      "wrong": [
+        "Cristae",
+        "Cisternae",
+        "Matrix"
+      ],
+      "e": "Chloroplasts: chlorophyll, double membrane, photosynthesis. Thylakoids are stacked into grana. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-13",
+      "q": "What did chloroplasts come from?",
+      "answer": "Photosynthetic bacteria",
+      "wrong": [
+        "Free-living fungi cells",
+        "Pieces of mitochondria",
+        "Folds of the rough ER"
+      ],
+      "e": "Plastids are semi-autonomous. They began as photosynthetic bacteria taken up by cells that already had mitochondria. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-14",
+      "q": "What are microtubules made of?",
+      "answer": "Tubulin",
+      "wrong": [
+        "Actin",
+        "Keratin",
+        "Collagen"
+      ],
+      "e": "Cytoskeleton. Microtubules: 25 nm (thickest), made of tubulin. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-15",
+      "q": "Which filament builds the mitotic spindle?",
+      "answer": "Microtubules",
+      "wrong": [
+        "Microfilaments",
+        "Intermediate filaments",
+        "Lamins"
+      ],
+      "e": "Microtubules: cell shape, transport, the spindle, centrioles, cilia and flagella. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-16",
+      "q": "How thick are microfilaments?",
+      "answer": "5–9 nm",
+      "wrong": [
+        "25 nm",
+        "8–12 µm",
+        "100 nm"
+      ],
+      "e": "Microfilaments: 5–9 nm (thinnest), made of actin (2 twisted strands). (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-17",
+      "q": "Which filament drives muscle contraction?",
+      "answer": "Microfilaments",
+      "wrong": [
+        "Microtubules",
+        "Intermediate filaments",
+        "Cilia"
+      ],
+      "e": "Microfilaments: shape, tension, muscle contraction, white blood cells moving and engulfing. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-18",
+      "q": "Which filament gives mechanical strength to skin?",
+      "answer": "Intermediate filaments",
+      "wrong": [
+        "Microtubules of cilia",
+        "Actin microfilaments",
+        "Mitotic spindle fibres"
+      ],
+      "e": "Intermediate filaments: 8–12 nm, various fibrous proteins. Mechanical strength, anchoring, the nuclear lamina. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-19",
+      "q": "How are the three filament types?",
+      "answer": "Highly dynamic",
+      "wrong": [
+        "Fixed for life",
+        "Made of sugar",
+        "Found only outside cells"
+      ],
+      "e": "All three filament types are highly dynamic. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-01",
+      "q": "What do animal cells mostly lack?",
+      "answer": "Cell wall",
+      "wrong": [
+        "Mitochondria",
+        "Nucleus",
+        "Ribosomes"
+      ],
+      "e": "Plant vs animal. Plant cells: cell wall, plastids, large size. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-02",
+      "q": "What is a plant vacuole like?",
+      "answer": "One large central vacuole",
+      "wrong": [
+        "Many very small vacuoles",
+        "No vacuole of any size",
+        "A vacuole only in roots"
+      ],
+      "e": "Vacuole: plant: large central. animal: small, many (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-03",
+      "q": "Which is found in plant cells but not animal cells?",
+      "answer": "Glyoxysomes",
+      "wrong": [
+        "Lysosomes",
+        "Centrioles",
+        "Mitochondria"
+      ],
+      "e": "Mitochondria: more in animal cells. Lysosomes: in animals, almost absent in plants. Glyoxysomes: in plants only (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-04",
+      "q": "Which structure is typical of plant cells?",
+      "answer": "Plasmodesmata",
+      "wrong": [
+        "Centrioles",
+        "Centrosome",
+        "Flagellum"
+      ],
+      "e": "Animal cells have a centrosome with centrioles. Plant cells have plasmodesmata. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-05",
+      "q": "What does a meristematic cell have?",
+      "answer": "Proplastids and small vacuoles",
+      "wrong": [
+        "One large central vacuole",
+        "Fully mature chloroplasts",
+        "No nucleus and no vacuoles"
+      ],
+      "e": "A young (meristematic) cell has proplastids and small vacuoles. An adult cell has chloroplasts, a large vacuole and spaces between cells. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-06",
+      "q": "What are membranes made of?",
+      "answer": "Lipids and proteins",
+      "wrong": [
+        "Sugars and water",
+        "DNA and histones",
+        "Cellulose fibres"
+      ],
+      "e": "Membranes. Membranes = lipoprotein complexes. The plasma membrane is in all living cells. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-07",
+      "q": "Which is a job of membranes?",
+      "answer": "Controlling traffic",
+      "wrong": [
+        "Storing genes",
+        "Making rRNA",
+        "Copying DNA"
+      ],
+      "e": "Jobs: boundary and traffic control, separating organelles, transport, ion gradients, signals, receptors, metabolism. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-08",
+      "q": "How thick is the bilayer?",
+      "answer": "About 5 nm",
+      "wrong": [
+        "About 5 µm",
+        "About 50 nm",
+        "About 0.5 mm"
+      ],
+      "e": "Phospholipid bilayer, about 5 nm thick. Held by non-covalent bonds, fluid and dynamic. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-09",
+      "q": "What faces the inside of the bilayer?",
+      "answer": "Fatty-acid tails",
+      "wrong": [
+        "Phosphate heads",
+        "Sugars",
+        "Water"
+      ],
+      "e": "Hydrophilic phosphate heads face outward. Hydrophobic fatty-acid tails face inward. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-10",
+      "q": "What does amphiphilic mean?",
+      "answer": "Polar and non-polar parts",
+      "wrong": [
+        "Only water-loving",
+        "Only fat-loving",
+        "Electrically charged all over"
+      ],
+      "e": "Lipids are amphiphilic (polar + non-polar parts). Water-fearing parts cluster to reduce the \"ice-cage\" order of water. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-11",
+      "q": "How many tails does a phospholipid have?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "e": "Phospholipids (most abundant): phosphate head + 2 fatty-acid tails (14–24 C). cis double bonds make kinks. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-12",
+      "q": "Where are glycolipids?",
+      "answer": "Outer side only",
+      "wrong": [
+        "Cytosolic side only",
+        "Both sides equally",
+        "Inside the nucleus"
+      ],
+      "e": "Glycolipids carry sugars, only on the outer (non-cytosolic) side. Cholesterol is a sterol, common in eukaryotes. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-13",
+      "q": "What do cone-shaped lipids form?",
+      "answer": "Micelles",
+      "wrong": [
+        "Bilayers",
+        "Cristae",
+        "Grana"
+      ],
+      "e": "The bilayer is asymmetric. (p. 42). Lipids self-assemble into micelles (cone shapes) or bilayers (cylinder shapes). (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-14",
+      "q": "Which proteins cross the whole bilayer?",
+      "answer": "Transmembrane proteins",
+      "wrong": [
+        "Membrane-associated proteins",
+        "Histones",
+        "Lamins"
+      ],
+      "e": "Membrane proteins = about 30 % of an animal's proteins. Transmembrane ones span the bilayer; membrane-associated ones are bound via other proteins. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-01",
+      "q": "What passes the bilayer freely?",
+      "answer": "Small hydrophobic molecules",
+      "wrong": [
+        "Charged inorganic ions",
+        "Large polar sugars",
+        "Big folded proteins"
+      ],
+      "e": "The oily interior blocks polar molecules and ions, so gradients (energy stores) can build. Only small hydrophobic molecules pass freely. (p. 45–46).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-02",
+      "q": "What does passive transport need?",
+      "answer": "No energy",
+      "wrong": [
+        "ATP",
+        "Light",
+        "Another gradient"
+      ],
+      "e": "Passive transport: no energy, down the gradient. Simple diffusion goes straight through the bilayer. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-03",
+      "q": "What does facilitated diffusion use?",
+      "answer": "Channels or transporters",
+      "wrong": [
+        "ATP-powered ion pumps",
+        "Vesicles and endocytosis",
+        "No proteins of any kind"
+      ],
+      "e": "Facilitated diffusion uses specific channels or transporters. (p. 49).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-04",
+      "q": "Which one changes shape to move a solute?",
+      "answer": "Transporter",
+      "wrong": [
+        "Channel",
+        "Receptor",
+        "Lamin"
+      ],
+      "e": "Transporters (carriers) bind the solute, change shape, release it. Channels are continuous selective pores. (p. 48).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-05",
+      "q": "Which is true of ion channels?",
+      "answer": "Passive only",
+      "wrong": [
+        "They need ATP",
+        "They carry sugar",
+        "Always open"
+      ],
+      "e": "Ion channels: very fast, passive only, ion-selective (Na⁺, K⁺, Ca²⁺, Cl⁻). They are gated by chemical or electrical stimuli. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-06",
+      "q": "What keeps the membrane potential?",
+      "answer": "K⁺ leak channels",
+      "wrong": [
+        "Glucose uniporters",
+        "Peroxisomes",
+        "Ribosomes"
+      ],
+      "e": "Ion channels let muscle and nerve cells be electrically excitable. K⁺ leak channels keep up the membrane potential. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-07",
+      "q": "Active transport moves a solute how?",
+      "answer": "Against the gradient",
+      "wrong": [
+        "Down the gradient",
+        "Only into the nucleus",
+        "Without proteins"
+      ],
+      "e": "Active transport (transporters only): against the gradient. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-08",
+      "q": "Which can power active transport?",
+      "answer": "Light",
+      "wrong": [
+        "Simple diffusion",
+        "Cholesterol",
+        "Glycolipids"
+      ],
+      "e": "Its energy comes from: another gradient, ATP hydrolysis, or light. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-09",
+      "q": "What drives glucose uptake in the gut?",
+      "answer": "The Na⁺ gradient",
+      "wrong": [
+        "Light",
+        "A Ca²⁺ channel",
+        "Cholesterol"
+      ],
+      "e": "Coupled transport: Na⁺–glucose symport in gut and kidney. The Na⁺ gradient is kept by the Na⁺/K⁺ pump. (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-10",
+      "q": "How does glucose leave the gut cell?",
+      "answer": "Through a uniporter",
+      "wrong": [
+        "Through the Na⁺/K⁺ pump",
+        "Through the symporter",
+        "By exocytosis"
+      ],
+      "e": "Gut cell: the apical symporter brings glucose in. A basal uniporter lets it out passively. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-11",
+      "q": "The Na⁺/K⁺ pump is which type?",
+      "answer": "P-type",
+      "wrong": [
+        "V-type",
+        "F-type",
+        "ABC"
+      ],
+      "e": "P-type pumps: ion pumps (Na⁺, K⁺, H⁺, Ca²⁺), e.g. the Na⁺/K⁺ pump. ABC transporters pump small molecules. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-12",
+      "q": "What do V-type pumps move?",
+      "answer": "H⁺ into organelles",
+      "wrong": [
+        "Na⁺ out of cells",
+        "Glucose into cells",
+        "Lipids to the wall"
+      ],
+      "e": "V-type pumps push H⁺ into organelles. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-13",
+      "q": "What makes most of the cell's ATP?",
+      "answer": "F-type ATPase",
+      "wrong": [
+        "P-type pump",
+        "ABC transporter",
+        "V-type pump"
+      ],
+      "e": "F-type ATPase works as the reverse of V-type, in mitochondria. It makes most of the cell's ATP. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-14",
+      "q": "What does one ATP move?",
+      "answer": "3 Na⁺ out, 2 K⁺ in",
+      "wrong": [
+        "2 Na⁺ out, 3 K⁺ in",
+        "3 K⁺ out, 2 Na⁺ in",
+        "1 Na⁺ out, 1 K⁺ in"
+      ],
+      "e": "Na⁺/K⁺ pump, per ATP: 3 Na⁺ out, 2 K⁺ in (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t4-c3-15",
+      "q": "What does the S value measure?",
+      "answer": "Settling speed",
+      "wrong": [
+        "Electric charge",
+        "Protein number",
+        "Ribosome age"
+      ],
+      "e": "The S in 80S comes from a sedimentation coefficient: how fast a particle settles.",
+      "m": true
+    },
+    {
+      "id": "t4-c4-20",
+      "q": "Which ER is also called granular?",
+      "answer": "Rough ER",
+      "wrong": [
+        "Smooth ER",
+        "Both of them",
+        "Neither one"
+      ],
+      "e": "Rough ER is also called granular ER. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-21",
+      "q": "What is the other name of smooth ER?",
+      "answer": "Agranular",
+      "wrong": [
+        "Granular",
+        "Nuclear",
+        "Mitochondrial"
+      ],
+      "e": "Smooth ER is also called agranular ER. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-22",
+      "q": "What is cyclosis?",
+      "answer": "Cytoplasmic streaming",
+      "wrong": [
+        "Cell division",
+        "Protein folding",
+        "Membrane fusion"
+      ],
+      "e": "Microtubules drive cytoplasmic streaming (cyclosis). (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-23",
+      "q": "What do microtubules also form?",
+      "answer": "Basal bodies",
+      "wrong": [
+        "Cell walls",
+        "Lamins",
+        "Plasmids"
+      ],
+      "e": "Microtubules also form centrioles and basal bodies. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t4-c4-24",
+      "q": "What do intermediate filaments anchor?",
+      "answer": "Desmosomes",
+      "wrong": [
+        "Ribosomes",
+        "Plasmids",
+        "Flagella"
+      ],
+      "e": "Intermediate filaments anchor the nucleus and desmosomes. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t4-c5-15",
+      "q": "What do bilayers form?",
+      "answer": "Sealed compartments",
+      "wrong": [
+        "Open flat sheets",
+        "Rigid cell walls",
+        "Single fibres"
+      ],
+      "e": "Bilayers form sealed compartments. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-15",
+      "q": "What happens to the transported substrate?",
+      "answer": "It is not changed",
+      "wrong": [
+        "It is broken down",
+        "It becomes ATP",
+        "It gains a sugar"
+      ],
+      "e": "Active transport works like an enzyme reaction, but the substrate is not changed. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t4-c6-16",
+      "q": "What does the A in ABC transporter stand for?",
+      "answer": "ATP",
+      "wrong": [
+        "Actin",
+        "Amino",
+        "Anion"
+      ],
+      "e": "ABC stands for ATP-binding cassette. (p. 54).",
+      "m": true
     }
   ],
   "vocab": [

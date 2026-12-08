@@ -152,6 +152,918 @@
         "the 5′-OH of one sugar and the 3′-phosphate of the next base"
       ],
       "e": "The 3′ hydroxyl and 5′ phosphate of adjacent sugars. (Slides: p. 35)"
+    },
+    {
+      "id": "t1-c1-01",
+      "q": "How many lectures does the course have?",
+      "answer": "12",
+      "wrong": [
+        "8",
+        "24",
+        "10"
+      ],
+      "e": "The course: 12 lectures by 8 lecturers. Lectures only, no practicals. (p. 2–3).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-02",
+      "q": "What is the exam?",
+      "answer": "A test of 24 questions",
+      "wrong": [
+        "A test of 12 questions",
+        "An oral exam",
+        "A test of 50 questions"
+      ],
+      "e": "The exam is a test of 24 questions based only on the lectures. You get 3 terms. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-03",
+      "q": "You first come on the last listed term. How many more terms do you get?",
+      "answer": "None",
+      "wrong": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "e": "If you first come on the last listed term, you do not get two more. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-04",
+      "q": "What is mostly required for the exam?",
+      "answer": "The lectures",
+      "wrong": [
+        "The whole Alberts book",
+        "Practical work",
+        "Research papers"
+      ],
+      "e": "Literature: Alberts (2014), Molecular Biology of the Cell. But \"almost exclusively lectures will be required\". (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-05",
+      "q": "What does karyology deal with?",
+      "answer": "Cell nuclei and chromosomes",
+      "wrong": [
+        "Cell membranes and transport",
+        "Body tissues and organs",
+        "Proteins and their folding"
+      ],
+      "e": "Karyology & karyotype. Karyology = the branch of cytology about the structure of cell nuclei, especially chromosomes. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-06",
+      "q": "What is a karyotype?",
+      "answer": "Number and look of chromosomes",
+      "wrong": [
+        "Amount of DNA in a gamete",
+        "The study of cell nuclei",
+        "All the proteins in a cell"
+      ],
+      "e": "Karyotype = the number and appearance of chromosomes in the nucleus of a eukaryotic cell. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-07",
+      "q": "Who first observed chromosomes, in plant cells?",
+      "answer": "Nägeli",
+      "wrong": [
+        "Flemming",
+        "Watson",
+        "Franklin"
+      ],
+      "e": "Carl Wilhelm von Nägeli (1842) first saw chromosomes, in plant cells. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-08",
+      "q": "What did Walther Flemming discover?",
+      "answer": "Mitosis",
+      "wrong": [
+        "Meiosis",
+        "The double helix",
+        "Histones"
+      ],
+      "e": "Walther Flemming (1882) described how chromosomes behave in salamander cells. He discovered mitosis. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-09",
+      "q": "Which proteins help pack DNA into chromatin?",
+      "answer": "Histones",
+      "wrong": [
+        "Tubulins",
+        "Cyclins",
+        "Actins"
+      ],
+      "e": "DNA is packed into chromatin with the help of histone proteins. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-10",
+      "q": "Which chromatin is very dense and inactive?",
+      "answer": "Heterochromatin",
+      "wrong": [
+        "Euchromatin",
+        "Both of them",
+        "Neither of them"
+      ],
+      "e": "Two kinds of chromatin: Euchromatin: transcriptionally active DNA. Heterochromatin: very dense, inactive DNA.",
+      "m": true
+    },
+    {
+      "id": "t1-c1-11",
+      "q": "What halves the chromosome number to n?",
+      "answer": "Meiosis",
+      "wrong": [
+        "Mitosis",
+        "Replication",
+        "Translation"
+      ],
+      "e": "Chromosome number. Body (somatic) cells = 2n. Gametes = n. Mitosis keeps 2n. Meiosis halves it to n. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-12",
+      "q": "What does the monoploid number x count?",
+      "answer": "One ancestral set",
+      "wrong": [
+        "All chromosomes in a body cell",
+        "Chromosome pairs in a gamete",
+        "Genes on one chromosome"
+      ],
+      "e": "Monoploid number (x) = the chromosomes in one ancestral set (no two alike). It may or may not equal the haploid number n. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-13",
+      "q": "A plant is 2n = 4x = 20. What is x?",
+      "answer": "5",
+      "wrong": [
+        "10",
+        "20",
+        "4"
+      ],
+      "e": "Same total, different sets: 2n = 2x = 20, so x = 10. 2n = 4x = 20, so x = 5 (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-14",
+      "q": "Which plant has only 2n = 4?",
+      "answer": "Haplopappus gracilis",
+      "wrong": [
+        "Ophioglossum reticulatum",
+        "Paris japonica",
+        "Genlisea aurea"
+      ],
+      "e": "Lowest somatic number: Haplopappus gracilis, 2n = 4. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-15",
+      "q": "About how many chromosomes does the record fern have?",
+      "answer": "More than 1200",
+      "wrong": [
+        "About 120",
+        "About 46",
+        "More than 12 000"
+      ],
+      "e": "Highest number: a fern, Ophioglossum reticulatum, 2n > 1200. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-16",
+      "q": "How much can chromosome size differ within a family?",
+      "answer": "About 20-fold",
+      "wrong": [
+        "About 2-fold",
+        "About 200-fold",
+        "Not at all"
+      ],
+      "e": "Chromosome size. Chromosome size can differ up to about 20-fold between genera of one family. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-17",
+      "q": "Which family has tiny 0.2 µm chromosomes?",
+      "answer": "Cyperaceae",
+      "wrong": [
+        "Liliaceae",
+        "Paeoniaceae",
+        "Poaceae"
+      ],
+      "e": "Small: about 0.2 µm in Cyperaceae. That is the limit of the light microscope. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-18",
+      "q": "How long can some Lilium chromosomes be?",
+      "answer": "25 µm",
+      "wrong": [
+        "0.2 µm",
+        "5 µm",
+        "250 µm"
+      ],
+      "e": "Big: Paeoniaceae, Liliaceae. Some Lilium chromosomes reach 25 µm. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-19",
+      "q": "What decides a chromosome's shape?",
+      "answer": "Position of the centromere",
+      "wrong": [
+        "Number of histones",
+        "Length of the introns",
+        "Number of gene copies"
+      ],
+      "e": "Chromosome shape. Shape depends on where the centromere sits. The differences are probably due to translocations. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-20",
+      "q": "Which chromosome has its centromere in the middle?",
+      "answer": "Metacentric",
+      "wrong": [
+        "Telocentric",
+        "Acrocentric",
+        "Submetacentric"
+      ],
+      "e": "Centromere from the end to the middle: Telocentric → Acrocentric → Submetacentric → Metacentric (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-21",
+      "q": "Which mutation involves only one chromosome?",
+      "answer": "Inversion",
+      "wrong": [
+        "Translocation",
+        "Insertion",
+        "Hybridisation"
+      ],
+      "e": "Chromosome mutations. On one chromosome: deletion, duplication, inversion (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t1-c1-22",
+      "q": "Which mutation involves two chromosomes?",
+      "answer": "Translocation",
+      "wrong": [
+        "Deletion",
+        "Duplication",
+        "Inversion"
+      ],
+      "e": "On two chromosomes: insertion, translocation (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-01",
+      "q": "How much DNA is 1 pg?",
+      "answer": "978 Mbp",
+      "wrong": [
+        "97.8 Mbp",
+        "9 780 Mbp",
+        "789 Mbp"
+      ],
+      "e": "Genome size. DNA amount is counted in base pairs or weighed in picograms (pg). 1 pg DNA = 978 Mbp (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-02",
+      "q": "What is the C-value?",
+      "answer": "DNA amount in a haploid nucleus",
+      "wrong": [
+        "DNA amount in a body cell",
+        "Number of chromosomes in a gamete",
+        "Number of genes in a nucleus"
+      ],
+      "e": "C-value = the DNA amount in a haploid nucleus (a gamete). That is half of a diploid body cell. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-03",
+      "q": "Which plant has the largest genome?",
+      "answer": "Paris japonica",
+      "wrong": [
+        "Genlisea aurea",
+        "Triticum aestivum",
+        "Dactylis polygama"
+      ],
+      "e": "Plants differ enormously. Smallest: Genlisea aurea, 0.065 pg. Largest: Paris japonica, 152.23 pg (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-04",
+      "q": "Which groups have narrow genome size ranges?",
+      "answer": "Birds and mammals",
+      "wrong": [
+        "Amphibians and flowering plants",
+        "Birds and amphibians",
+        "Mammals and flowering plants"
+      ],
+      "e": "Genome size ranges differ between groups. Widest: flowering plants and amphibians. Narrow: birds and mammals (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-05",
+      "q": "What is the C-value paradox?",
+      "answer": "Genome size does not match complexity",
+      "wrong": [
+        "Bigger organisms have more chromosomes",
+        "Gametes have twice the DNA",
+        "Plants have no introns"
+      ],
+      "e": "C-value paradox (enigma): genome size does not match how complex an organism is. Some single-celled protists have far bigger genomes than humans. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-06",
+      "q": "Which of these has the most DNA?",
+      "answer": "Fritillaria lily",
+      "wrong": [
+        "Human",
+        "E. coli",
+        "They are equal"
+      ],
+      "e": "Compare: Lily Fritillaria: 127.4 pg. Human: 3.5 pg. E. coli: 0.0046 pg (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-07",
+      "q": "How much DNA does the mouse have?",
+      "answer": "3.4 pg",
+      "wrong": [
+        "8.0 pg",
+        "127.4 pg",
+        "0.0046 pg"
+      ],
+      "e": "Also: Frog: 5.6–8.0 pg. Mouse: 3.4 pg (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-08",
+      "q": "What is common in large genomes?",
+      "answer": "Transposable elements",
+      "wrong": [
+        "Histone proteins",
+        "Centromeres",
+        "Ribosomes"
+      ],
+      "e": "Large genomes have a high share of transposable elements (TEs, jumping DNA). (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-09",
+      "q": "Which organisms have no introns?",
+      "answer": "Prokaryotes",
+      "wrong": [
+        "Mammals",
+        "Flowering plants",
+        "Amphibians"
+      ],
+      "e": "Intron = a piece inside a gene that is cut out of the RNA (RNA splicing). Prokaryotes have no introns. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-10",
+      "q": "What is a polyploid?",
+      "answer": "A cell with more than two sets",
+      "wrong": [
+        "A cell with one missing chromosome",
+        "A cell with exactly one set",
+        "A cell with no introns"
+      ],
+      "e": "Polyploidy and aneuploidy. Polyploid = more than two sets of chromosomes (4n, 6n …). (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-11",
+      "q": "What is aneuploidy?",
+      "answer": "An abnormal number of chromosomes",
+      "wrong": [
+        "A doubled whole genome",
+        "A change in chromosome shape",
+        "A cross of two species"
+      ],
+      "e": "Aneuploidy = an abnormal number of chromosomes: single ones are missing or extra. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-12",
+      "q": "What is 2n−2 called?",
+      "answer": "Nullisomy",
+      "wrong": [
+        "Monosomy",
+        "Trisomy",
+        "Tetrasomy"
+      ],
+      "e": "Hypoploidy = chromosomes missing: Monosomy (2n−1): one chromosome missing. Nullisomy (2n−2): a whole pair missing (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-13",
+      "q": "What is 2n+1 called?",
+      "answer": "Trisomy",
+      "wrong": [
+        "Tetrasomy",
+        "Monosomy",
+        "Nullisomy"
+      ],
+      "e": "Hyperploidy = extra chromosomes: Trisomy (2n+1): three copies. Tetrasomy (2n+2): four copies (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-14",
+      "q": "What does aneuploidy do in plants?",
+      "answer": "No significant consequences",
+      "wrong": [
+        "It is always lethal",
+        "It causes Down syndrome",
+        "It always doubles the genome"
+      ],
+      "e": "Plants vs animals. In plants, aneuploidy has no significant consequences. Extra chromosomes may have no effect. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-15",
+      "q": "Which plant has nullisomic lines?",
+      "answer": "Wheat",
+      "wrong": [
+        "Maize",
+        "Barley",
+        "Potato"
+      ],
+      "e": "Plants that lose chromosomes, if they survive, are weaker and less fertile. Example: nullisomic lines of Triticum aestivum (wheat). (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-16",
+      "q": "In animals, how much genome loss is always lethal?",
+      "answer": "More than 5 %",
+      "wrong": [
+        "More than 10 %",
+        "More than 50 %",
+        "More than 1 %"
+      ],
+      "e": "In animals it is always lethal if: more than 5 % of the genome is lost, or. more than 10 % is extra (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-17",
+      "q": "What is Down syndrome?",
+      "answer": "Trisomy 21",
+      "wrong": [
+        "Monosomy 21",
+        "Tetrasomy 21",
+        "Nullisomy 21"
+      ],
+      "e": "Smaller changes in animals can be survived, but with malformations. Example: Down syndrome = trisomy 21. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-18",
+      "q": "What is autopolyploidy?",
+      "answer": "One species' genome is duplicated",
+      "wrong": [
+        "Two species cross, then double",
+        "One chromosome goes missing",
+        "A chromosome piece is moved"
+      ],
+      "e": "Auto- and allopolyploidy. Autopolyploidy = the genome of one species is duplicated. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-19",
+      "q": "What is 2n of Dactylis glomerata?",
+      "answer": "28",
+      "wrong": [
+        "14",
+        "56",
+        "32"
+      ],
+      "e": "Autopolyploid example: Dactylis polygama 2n = 2x = 14 → D. glomerata 2n = 4x = 28 (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-20",
+      "q": "Which species came from Alnus glutinosa?",
+      "answer": "Alnus rohlenae",
+      "wrong": [
+        "Dactylis glomerata",
+        "Galeopsis tetrahit",
+        "Galeopsis speciosa"
+      ],
+      "e": "Second example: Alnus glutinosa 2n = 2x = 28 → A. rohlenae 2n = 4x = 56 (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-21",
+      "q": "What is allopolyploidy?",
+      "answer": "Two species cross, then double",
+      "wrong": [
+        "One species' genome is duplicated",
+        "One chromosome is gained",
+        "A genome loses its introns"
+      ],
+      "e": "Allopolyploidy = two different species hybridise, then the genome doubles. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-22",
+      "q": "Which allopolyploid came from two Galeopsis species?",
+      "answer": "Galeopsis tetrahit",
+      "wrong": [
+        "Galeopsis speciosa",
+        "Galeopsis pubescens",
+        "Dactylis glomerata"
+      ],
+      "e": "The example: Galeopsis pubescens (16) × G. speciosa (16). → G. tetrahit 2n = 4x = 32 (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-23",
+      "q": "How much major crop production comes from polyploids?",
+      "answer": "83.7 %",
+      "wrong": [
+        "16.3 %",
+        "50 %",
+        "21 %"
+      ],
+      "e": "Majority of living biota are polyploids. Of the world's 21 major crops, 83.7 % of production comes from polyploids. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-24",
+      "q": "Which of these is a diploid crop?",
+      "answer": "Barley",
+      "wrong": [
+        "Wheat",
+        "Potato",
+        "Maize"
+      ],
+      "e": "Polyploid crops: wheat, rice, maize, potato, sugar cane. Diploid crops (16.3 %): barley, millet, beans (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-01",
+      "q": "What shape is DNA?",
+      "answer": "A double helix",
+      "wrong": [
+        "A single loop",
+        "A flat sheet",
+        "A triple chain"
+      ],
+      "e": "DNA (deoxyribonucleic acid) = two nucleotide chains coiled into a double helix. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-02",
+      "q": "What does DNA carry?",
+      "answer": "Genetic instructions",
+      "wrong": [
+        "Amino acids",
+        "Energy for the cell",
+        "Oxygen"
+      ],
+      "e": "DNA carries the genetic instructions for all known organisms and many viruses. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-03",
+      "q": "Which of these is NOT listed as holding DNA?",
+      "answer": "Ribosomes",
+      "wrong": [
+        "Nucleus",
+        "Mitochondria",
+        "Chloroplasts"
+      ],
+      "e": "DNA is in the nucleus, mitochondria and chloroplasts. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-04",
+      "q": "How long is the DNA of one human cell?",
+      "answer": "More than 4 m",
+      "wrong": [
+        "About 4 cm",
+        "About 5 µm",
+        "More than 4 km"
+      ],
+      "e": "One human cell holds more than 4 m of DNA, in a nucleus about 5 µm wide. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-05",
+      "q": "Which is NOT one of the four major macromolecules?",
+      "answer": "Water",
+      "wrong": [
+        "Proteins",
+        "Lipids",
+        "Polysaccharides"
+      ],
+      "e": "Nucleic acids are one of four major macromolecules. The others: proteins, lipids, polysaccharides. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-06",
+      "q": "How long would typing the human genome take?",
+      "answer": "About 50 years",
+      "wrong": [
+        "About 5 years",
+        "About 1 year",
+        "About 500 years"
+      ],
+      "e": "Typing the human genome at 60 words a minute, 8 hours a day, would take about 50 years. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-07",
+      "q": "When was the DNA structure published in Nature?",
+      "answer": "1953",
+      "wrong": [
+        "1962",
+        "1882",
+        "1842"
+      ],
+      "e": "History. James Watson & Francis Crick identified the structure. Cavendish Laboratory, Cambridge. Nature, 25 April 1953. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-08",
+      "q": "Who first showed the spiral structure with X-rays?",
+      "answer": "Rosalind Franklin",
+      "wrong": [
+        "James Watson",
+        "Francis Crick",
+        "Maurice Wilkins"
+      ],
+      "e": "Rosalind Franklin used X-ray crystallography and first showed the spiral structure. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-09",
+      "q": "Who was Franklin's PhD student?",
+      "answer": "Raymond Gosling",
+      "wrong": [
+        "Maurice Wilkins",
+        "Francis Crick",
+        "Walther Flemming"
+      ],
+      "e": "Raymond Gosling was Franklin's PhD student. His X-ray diffraction data guided Watson and Crick. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-10",
+      "q": "Who shared the 1962 Nobel Prize with Crick and Watson?",
+      "answer": "Maurice Wilkins",
+      "wrong": [
+        "Rosalind Franklin",
+        "Raymond Gosling",
+        "Walther Flemming"
+      ],
+      "e": "Nobel Prize 1962 (Physiology or Medicine): Crick, Watson and Maurice Wilkins (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-11",
+      "q": "What is NOT part of a nucleotide?",
+      "answer": "An amino acid",
+      "wrong": [
+        "A base",
+        "A sugar",
+        "A phosphate"
+      ],
+      "e": "Building blocks. Nucleotide = nitrogenous base + sugar + phosphate group. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-12",
+      "q": "Which sugar is in DNA?",
+      "answer": "Deoxyribose",
+      "wrong": [
+        "Ribose",
+        "Glucose",
+        "Sucrose"
+      ],
+      "e": "The sugar: DNA: deoxyribose. RNA: ribose (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-13",
+      "q": "Which two bases are purines?",
+      "answer": "A and G",
+      "wrong": [
+        "C and T",
+        "A and T",
+        "C and U"
+      ],
+      "e": "Purines: adenine (A) and guanine (G). (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-14",
+      "q": "Which base is found only in RNA?",
+      "answer": "Uracil",
+      "wrong": [
+        "Thymine",
+        "Cytosine",
+        "Adenine"
+      ],
+      "e": "Pyrimidines: cytosine (C), thymine (T, DNA only), uracil (U, RNA only). (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-15",
+      "q": "What links nucleotides on the same strand?",
+      "answer": "Phosphodiester bond",
+      "wrong": [
+        "Hydrogen bond",
+        "Peptide bond",
+        "Base stacking"
+      ],
+      "e": "Phosphodiester bond = links nucleotides on the same strand. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-16",
+      "q": "What does the 3′-OH join to?",
+      "answer": "The next 5′-phosphate",
+      "wrong": [
+        "The next 3′-OH",
+        "A base on the other strand",
+        "A histone"
+      ],
+      "e": "It joins the 3′-OH of one sugar to the 5′-phosphate of the next. So a strand has a 5′ end and a 3′ end. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-17",
+      "q": "What pairs with a purine?",
+      "answer": "A pyrimidine",
+      "wrong": [
+        "Another purine",
+        "A sugar",
+        "A phosphate"
+      ],
+      "e": "Complementary base pairing: a purine pairs with a pyrimidine. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-18",
+      "q": "How many hydrogen bonds does A–T have?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "1",
+        "4"
+      ],
+      "e": "A–T: 2 hydrogen bonds. In RNA, A–U, also 2 (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-19",
+      "q": "How many hydrogen bonds does C–G have?",
+      "answer": "3",
+      "wrong": [
+        "2",
+        "1",
+        "4"
+      ],
+      "e": "C–G: 3 hydrogen bonds (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t1-c3-20",
+      "q": "What stabilises the helix besides hydrogen bonds?",
+      "answer": "Base-stacking interactions",
+      "wrong": [
+        "Peptide bonds between sugars",
+        "Histone tails around the bases",
+        "Ribose sugars between strands"
+      ],
+      "e": "The double helix is held stable by: hydrogen bonds between bases. base-stacking interactions (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-01",
+      "q": "Where is RNA found?",
+      "answer": "Cytoplasm and nucleolus",
+      "wrong": [
+        "Only in the nucleus",
+        "Only in chloroplasts",
+        "In the cell wall"
+      ],
+      "e": "DNA is in the nucleus. RNA is in the cytoplasm and nucleolus. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-02",
+      "q": "How is RNA usually built?",
+      "answer": "Single-stranded and shorter",
+      "wrong": [
+        "Double-stranded and longer",
+        "A triple helix",
+        "A closed double ring"
+      ],
+      "e": "RNA difference 1: usually single-stranded and much shorter than DNA. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-03",
+      "q": "Which sugar is in RNA?",
+      "answer": "Ribose",
+      "wrong": [
+        "Deoxyribose",
+        "Glucose",
+        "Fructose"
+      ],
+      "e": "RNA difference 2: the sugar is ribose, not deoxyribose. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-04",
+      "q": "Which base does RNA use instead of thymine?",
+      "answer": "Uracil",
+      "wrong": [
+        "Cytosine",
+        "Guanine",
+        "Adenine"
+      ],
+      "e": "RNA difference 3: uracil instead of thymine. Uracil = the unmethylated form of thymine. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-05",
+      "q": "Which RNA carries the message to ribosomes?",
+      "answer": "mRNA",
+      "wrong": [
+        "tRNA",
+        "rRNA",
+        "DNA"
+      ],
+      "e": "mRNA (messenger): carries the protein sequence information to ribosomes. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-06",
+      "q": "What does tRNA bring?",
+      "answer": "A specific amino acid",
+      "wrong": [
+        "The protein sequence",
+        "A phosphate group",
+        "A new strand of DNA"
+      ],
+      "e": "tRNA (transfer): brings a specific amino acid to the growing chain during translation. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-07",
+      "q": "Which RNA is part of the ribosome?",
+      "answer": "rRNA",
+      "wrong": [
+        "mRNA",
+        "tRNA",
+        "None of them"
+      ],
+      "e": "rRNA (ribosomal): joins with protein to form the ribosome (a nucleoprotein). (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-08",
+      "q": "What is RNA → protein called?",
+      "answer": "Translation",
+      "wrong": [
+        "Transcription",
+        "Replication",
+        "Reverse transcription"
+      ],
+      "e": "Central dogma: DNA → (transcription) RNA → (translation) protein (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t1-c4-09",
+      "q": "What is RNA → DNA called?",
+      "answer": "Reverse transcription",
+      "wrong": [
+        "Forward translation",
+        "Direct transcription",
+        "RNA replication"
+      ],
+      "e": "DNA → DNA is replication. RNA → DNA is reverse (\"back\") transcription. RNA can also replicate. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t1-c2-25",
+      "q": "What can be lowered in such animals?",
+      "answer": "Fertility",
+      "wrong": [
+        "Body mass",
+        "Life span",
+        "Bone number"
+      ],
+      "e": "Animals that survive such changes can have lowered intelligence and fertility. (p. 22).",
+      "m": true
     }
   ],
   "vocab": [

@@ -152,6 +152,774 @@
         "Glycosylation"
       ],
       "e": "Phosphorylation regulates enzyme activity and is the most common PTM. (Slides: p. 33)"
+    },
+    {
+      "id": "t2-c1-01",
+      "q": "Which enzyme does replication?",
+      "answer": "DNA polymerase",
+      "wrong": [
+        "RNA polymerase",
+        "Helicase",
+        "Ribosome"
+      ],
+      "e": "Central dogma. DNA → DNA = replication. Enzyme: DNA polymerase. (p. 1).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-02",
+      "q": "What is DNA → RNA called?",
+      "answer": "Transcription",
+      "wrong": [
+        "Replication",
+        "Translation",
+        "Splicing"
+      ],
+      "e": "DNA → RNA = transcription. Enzyme: RNA polymerase. (p. 1).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-03",
+      "q": "Where does translation happen?",
+      "answer": "On the ribosome",
+      "wrong": [
+        "In the nucleus",
+        "On a telomere",
+        "At the replication fork"
+      ],
+      "e": "RNA → protein = translation, on the ribosome. (p. 1).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-04",
+      "q": "Which functions do proteins have?",
+      "answer": "Building and catalytic",
+      "wrong": [
+        "Only storing genes",
+        "Only carrying messages",
+        "Only making primers"
+      ],
+      "e": "RNA → DNA = reverse (\"back\") transcription. Proteins have building and catalytic (enzyme) functions. (p. 1).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-05",
+      "q": "How many nucleotide types build a DNA strand?",
+      "answer": "4",
+      "wrong": [
+        "2",
+        "20",
+        "64"
+      ],
+      "e": "DNA structure recap. DNA is a double helix. Each strand is a chain of 4 nucleotide types: deoxyribose + base + phosphate.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-06",
+      "q": "Which pair has 3 hydrogen bonds?",
+      "answer": "C–G",
+      "wrong": [
+        "A–T",
+        "A–U",
+        "A–C"
+      ],
+      "e": "Pairing: A–T: 2 hydrogen bonds. C–G: 3 hydrogen bonds. in RNA, A–U: 2.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-07",
+      "q": "What are the two ends of a strand called?",
+      "answer": "5′ and 3′",
+      "wrong": [
+        "1′ and 2′",
+        "N and C",
+        "Start and stop"
+      ],
+      "e": "Strands have directionality: a 5′ end and a 3′ end.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-08",
+      "q": "What does the DNA polymerase family do?",
+      "answer": "Replicates DNA",
+      "wrong": [
+        "Splices RNA",
+        "Links amino acids",
+        "Relaxes supercoils"
+      ],
+      "e": "DNA polymerase. DNA polymerase = a family of enzymes that carry out all forms of DNA replication.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-09",
+      "q": "To which end are nucleotides added?",
+      "answer": "The 3′ end",
+      "wrong": [
+        "The 5′ end",
+        "Both ends",
+        "The middle"
+      ],
+      "e": "It adds nucleotides to the 3′ end of an existing chain, matched to the template. It forms phosphodiester bonds.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-10",
+      "q": "What does proofreading do?",
+      "answer": "Removes mismatched bases",
+      "wrong": [
+        "Adds new RNA primers",
+        "Unwinds the double helix",
+        "Cuts out the introns"
+      ],
+      "e": "Error rate: < 1 per 10⁷ nucleotides. Some polymerases also proofread: they remove mismatched bases.",
+      "m": true
+    },
+    {
+      "id": "t2-c1-11",
+      "q": "What recognises the origins of replication?",
+      "answer": "Initiator proteins",
+      "wrong": [
+        "Telomerase enzymes",
+        "Primase enzymes",
+        "Ribosome subunits"
+      ],
+      "e": "Replication 1: initiation. It starts at origins of replication. Initiator proteins recognise them. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-12",
+      "q": "What does the pre-replication complex do?",
+      "answer": "Unwinds DNA",
+      "wrong": [
+        "Shortens telomeres",
+        "Makes proteins",
+        "Joins exons"
+      ],
+      "e": "They lead to the pre-replication complex, which unwinds DNA. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-13",
+      "q": "What do two forks going opposite ways form?",
+      "answer": "A replication bubble",
+      "wrong": [
+        "A transcription factor",
+        "A telomere",
+        "A primer"
+      ],
+      "e": "Two helicases make two Y-shaped replication forks. Together, going both ways = a replication bubble. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-14",
+      "q": "How many origins does a eukaryotic chromosome have?",
+      "answer": "Hundreds to thousands",
+      "wrong": [
+        "Exactly one origin",
+        "Exactly two origins",
+        "No origins at all"
+      ],
+      "e": "Eukaryotic chromosomes have multiple origins (hundreds to thousands), copied at the same time. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-15",
+      "q": "Which enzyme relaxes supercoiled DNA?",
+      "answer": "Topoisomerase",
+      "wrong": [
+        "Helicase",
+        "Primase",
+        "Telomerase"
+      ],
+      "e": "Topoisomerase relaxes supercoiled DNA. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-16",
+      "q": "What does helicase do?",
+      "answer": "Separates the strands",
+      "wrong": [
+        "Relaxes supercoils",
+        "Makes primers",
+        "Adds telomere repeats"
+      ],
+      "e": "Helicase separates the two strands at the fork. It works behind topoisomerase. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-17",
+      "q": "What stops separated strands sticking back?",
+      "answer": "SSB proteins",
+      "wrong": [
+        "Initiator proteins",
+        "Histones",
+        "Primase"
+      ],
+      "e": "Single-strand binding (SSB) proteins hold single strands so they don't re-anneal (stick back). (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-18",
+      "q": "What can DNA polymerase NOT do?",
+      "answer": "Start a new strand",
+      "wrong": [
+        "Extend a 3′ end",
+        "Form phosphodiester bonds",
+        "Match the template"
+      ],
+      "e": "Replication 2: elongation. DNA polymerase cannot initiate a new strand. It only extends an existing 3′ end. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-19",
+      "q": "Which enzyme makes the primer?",
+      "answer": "Primase",
+      "wrong": [
+        "Helicase",
+        "DNA polymerase",
+        "Topoisomerase"
+      ],
+      "e": "Primase (a special RNA polymerase) makes a short RNA primer. DNA polymerase then extends it. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-20",
+      "q": "In which direction does synthesis go?",
+      "answer": "5′ → 3′",
+      "wrong": [
+        "3′ → 5′",
+        "Both ways on one strand",
+        "Any direction"
+      ],
+      "e": "New DNA grows only 5′ → 3′. The template strands are antiparallel, so new strands grow in opposite directions. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-21",
+      "q": "How many primers does the leading strand need?",
+      "answer": "One",
+      "wrong": [
+        "Many",
+        "Two",
+        "None"
+      ],
+      "e": "Leading strand: continuous, toward the fork, one primer. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-22",
+      "q": "Which strand is made away from the fork?",
+      "answer": "Lagging strand",
+      "wrong": [
+        "Leading strand",
+        "Template strand",
+        "Both new strands"
+      ],
+      "e": "Lagging strand: in pieces, away from the fork, many primers. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-23",
+      "q": "What are the pieces of the lagging strand called?",
+      "answer": "Okazaki fragments",
+      "wrong": [
+        "Replication forks",
+        "Telomeres",
+        "Exons"
+      ],
+      "e": "The pieces are Okazaki fragments, each with its own RNA primer. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-24",
+      "q": "What happens to linear chromosome ends at each division?",
+      "answer": "They shorten",
+      "wrong": [
+        "They grow longer",
+        "They join in a ring",
+        "Nothing changes"
+      ],
+      "e": "Replication 3: termination. With many origins, forks meet at many points. On linear chromosomes replication can't reach the very end, so ends shorten each division. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-25",
+      "q": "What are telomeres?",
+      "answer": "Repetitive DNA at the ends",
+      "wrong": [
+        "Proteins at the fork",
+        "Short RNA primers",
+        "Coding parts of genes"
+      ],
+      "e": "Telomeres = repetitive DNA at chromosome ends that protects genes from loss. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-26",
+      "q": "What limits how often body cells divide?",
+      "answer": "Telomere shortening",
+      "wrong": [
+        "Too many origins",
+        "Lack of helicase",
+        "Splicing errors"
+      ],
+      "e": "Telomere shortening is normal in body cells, so they divide only a limited number of times. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-27",
+      "q": "Which enzyme extends telomeres?",
+      "answer": "Telomerase",
+      "wrong": [
+        "Primase",
+        "Topoisomerase",
+        "DNA helicase"
+      ],
+      "e": "In the germ line, telomerase extends the telomere repeats. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-28",
+      "q": "What was the 2009 Nobel Prize for?",
+      "answer": "Telomeres and telomerase",
+      "wrong": [
+        "The DNA double helix",
+        "Cracking the genetic code",
+        "How RNA is spliced"
+      ],
+      "e": "The 2009 Nobel Prize was for telomere function and telomerase. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-01",
+      "q": "What is the first step of gene expression?",
+      "answer": "Transcription",
+      "wrong": [
+        "Translation",
+        "Splicing",
+        "Replication"
+      ],
+      "e": "Transcription. Transcription = the first step of gene expression: a DNA segment is copied into RNA, mainly mRNA. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-02",
+      "q": "Which enzyme makes RNA?",
+      "answer": "RNA polymerase",
+      "wrong": [
+        "DNA polymerase",
+        "Primase only",
+        "Synthetase"
+      ],
+      "e": "RNA polymerase does the copying. The RNA is then the template for making protein. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-03",
+      "q": "Which RNA has a 3D shape?",
+      "answer": "tRNA",
+      "wrong": [
+        "mRNA",
+        "Pre-mRNA",
+        "None of them"
+      ],
+      "e": "RNA features: sugar D-ribose. U replaces T. usually no double helix (only tRNA has a 3D shape) (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-04",
+      "q": "What is proteosynthesis?",
+      "answer": "Making proteins",
+      "wrong": [
+        "Copying DNA",
+        "Breaking down proteins",
+        "Cutting out introns"
+      ],
+      "e": "mRNA arises in transcription and carries genetic information for proteosynthesis. rRNA builds ribosomes with proteins. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-05",
+      "q": "Where does RNA polymerase bind to start?",
+      "answer": "The promoter",
+      "wrong": [
+        "The stop codon",
+        "The telomere",
+        "The anticodon"
+      ],
+      "e": "Step 1: RNA polymerase + general transcription factors bind the promoter. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-06",
+      "q": "What happens in the transcription bubble?",
+      "answer": "DNA strands are separated",
+      "wrong": [
+        "DNA is copied twice",
+        "Amino acids are joined",
+        "Introns are removed"
+      ],
+      "e": "Step 2: RNA polymerase opens a transcription bubble. It breaks the H-bonds between the DNA strands. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-07",
+      "q": "How many DNA strands serve as the template?",
+      "answer": "One",
+      "wrong": [
+        "Two",
+        "Four",
+        "None"
+      ],
+      "e": "Step 3: ribonucleotides are added, matching one DNA strand (the template). Step 4: the RNA sugar-phosphate backbone forms. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-08",
+      "q": "What happens at the end of transcription?",
+      "answer": "RNA is released",
+      "wrong": [
+        "DNA stays open",
+        "The DNA is degraded",
+        "A protein is released"
+      ],
+      "e": "Step 5: the RNA–DNA bonds break and the new RNA is released. The DNA helix winds up again. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-09",
+      "q": "DNA letter A gives which mRNA letter?",
+      "answer": "U",
+      "wrong": [
+        "T",
+        "A",
+        "G"
+      ],
+      "e": "DNA → mRNA pairing: A→U, T→A, C→G, G→C (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-10",
+      "q": "What is the mRNA for DNA TTA?",
+      "answer": "AAU",
+      "wrong": [
+        "AAT",
+        "UUA",
+        "CCG"
+      ],
+      "e": "Example: DNA CAT-TCG. → mRNA GUA-AGC (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-11",
+      "q": "Where does pre-mRNA mature?",
+      "answer": "In the nucleus",
+      "wrong": [
+        "In the cytoplasm",
+        "On the ribosome",
+        "In the Golgi apparatus"
+      ],
+      "e": "After transcription. In eukaryotes the primary transcript (pre-mRNA) becomes mature mRNA in the nucleus. Then it goes to the cytoplasm. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-12",
+      "q": "Which parts of a gene are coding?",
+      "answer": "Exons",
+      "wrong": [
+        "Introns",
+        "Promoters",
+        "Telomeres"
+      ],
+      "e": "Exons = coding parts. Introns = non-coding parts. The whole gene is transcribed into pre-mRNA. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t2-c2-13",
+      "q": "What does splicing remove?",
+      "answer": "Introns",
+      "wrong": [
+        "Exons",
+        "Codons",
+        "Primers"
+      ],
+      "e": "RNA splicing: introns are removed and exons joined into one molecule. (p. 20–21).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-01",
+      "q": "What does the ribosome make from mRNA?",
+      "answer": "A polypeptide",
+      "wrong": [
+        "A DNA strand",
+        "A primer",
+        "A new mRNA"
+      ],
+      "e": "Translation. mRNA is decoded in a ribosome into a polypeptide. It folds into an active protein. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-02",
+      "q": "How many entries does the code table have?",
+      "answer": "64",
+      "wrong": [
+        "20",
+        "4",
+        "3"
+      ],
+      "e": "Codon = a triplet of mRNA bases that codes one amino acid. The code table has 64 entries. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-03",
+      "q": "What does \"degenerate code\" mean?",
+      "answer": "Several codons per amino acid",
+      "wrong": [
+        "One codon for many amino acids",
+        "Codons overlap each other",
+        "The code differs by species"
+      ],
+      "e": "The code is degenerate: several codons per amino acid. This softens the effect of mutations. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-04",
+      "q": "How is the code read?",
+      "answer": "5′ → 3′ without overlap",
+      "wrong": [
+        "3′ → 5′ with overlap",
+        "In pairs of bases",
+        "From both ends at once"
+      ],
+      "e": "The code is non-overlapping and read 5′ → 3′. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-05",
+      "q": "What does \"universal code\" mean?",
+      "answer": "Similar in all organisms",
+      "wrong": [
+        "Every codon means one thing twice",
+        "Only found in humans",
+        "Read in both directions"
+      ],
+      "e": "The code is universal: highly similar in all organisms. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-06",
+      "q": "Which is the start codon?",
+      "answer": "AUG",
+      "wrong": [
+        "UAA",
+        "UAG",
+        "UGA"
+      ],
+      "e": "Start codon: AUG (methionine). (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-07",
+      "q": "Which of these is a stop codon?",
+      "answer": "UGA",
+      "wrong": [
+        "AUG",
+        "GUA",
+        "AGC"
+      ],
+      "e": "Stop codons: UAA, UAG, UGA (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-08",
+      "q": "How many amino acids are listed?",
+      "answer": "20",
+      "wrong": [
+        "64",
+        "4",
+        "23"
+      ],
+      "e": "There are 20 amino acids, written with short names such as Phe, Leu, Met, Val. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-09",
+      "q": "Which RNA links the amino acids?",
+      "answer": "rRNA",
+      "wrong": [
+        "tRNA",
+        "mRNA",
+        "Pre-mRNA"
+      ],
+      "e": "tRNA delivers amino acids. rRNA links them. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-10",
+      "q": "Where are anticodons?",
+      "answer": "On tRNA",
+      "wrong": [
+        "On mRNA",
+        "On DNA",
+        "On the protein"
+      ],
+      "e": "The ribosome pairs tRNA anticodons with mRNA codons. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-11",
+      "q": "What loads an amino acid onto tRNA?",
+      "answer": "Aminoacyl-tRNA synthetase",
+      "wrong": [
+        "Messenger RNA polymerase",
+        "The large ribosome subunit",
+        "The RNA primase enzyme"
+      ],
+      "e": "Step 1: aminoacyl-tRNA synthetase attaches each amino acid to its tRNA, using ATP. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-12",
+      "q": "What binds the mRNA first?",
+      "answer": "The small subunit",
+      "wrong": [
+        "The large subunit",
+        "The whole ribosome",
+        "The stop codon"
+      ],
+      "e": "Step 2: the small ribosomal subunit binds the 5′ end of the mRNA. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-13",
+      "q": "When does the large subunit join?",
+      "answer": "After AUG is found",
+      "wrong": [
+        "Before mRNA binds",
+        "At the stop codon",
+        "After release"
+      ],
+      "e": "Step 3: it scans to AUG. The first tRNA and the large subunit join. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-14",
+      "q": "What does a used tRNA do?",
+      "answer": "Leaves the ribosome",
+      "wrong": [
+        "Joins the protein",
+        "Becomes mRNA",
+        "Stays until the end"
+      ],
+      "e": "Step 4: matching tRNAs enter. The first leaves its amino acid and exits, the next moves over. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-15",
+      "q": "Which bonds join amino acids?",
+      "answer": "Peptide bonds",
+      "wrong": [
+        "Hydrogen bonds",
+        "Phosphodiester bonds",
+        "Disulfide bonds only"
+      ],
+      "e": "Step 5: amino acids join by peptide bonds. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t2-c3-16",
+      "q": "What releases the finished chain?",
+      "answer": "A stop codon",
+      "wrong": [
+        "A start codon",
+        "A promoter",
+        "A telomere"
+      ],
+      "e": "Step 6: at a stop codon the finished polypeptide is released. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-01",
+      "q": "When does PTM happen?",
+      "answer": "After the protein is made",
+      "wrong": [
+        "During replication",
+        "Before transcription",
+        "While DNA unwinds"
+      ],
+      "e": "PTM (post-translational modification) = covalent, usually enzyme-driven change of a protein after it is made. It extends the chemistry of the 20 amino acids. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-02",
+      "q": "Which is the most common PTM?",
+      "answer": "Phosphorylation",
+      "wrong": [
+        "Methylation",
+        "Ubiquitination",
+        "Lipidation"
+      ],
+      "e": "Phosphorylation = adding phosphate to Ser, Thr or Tyr. It is the most common PTM and regulates enzyme activity. (p. 33–34).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-03",
+      "q": "What does glycosylation add?",
+      "answer": "A sugar",
+      "wrong": [
+        "A phosphate",
+        "A methyl group",
+        "A lipid"
+      ],
+      "e": "Glycosylation = adding a sugar to N or O. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-04",
+      "q": "What tags a protein for breakdown?",
+      "answer": "Ubiquitination",
+      "wrong": [
+        "Glycosylation",
+        "Acetylation",
+        "Hydroxylation"
+      ],
+      "e": "Ubiquitination = a tag that marks a protein for degradation. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-05",
+      "q": "Between which amino acids do disulfide bonds form?",
+      "answer": "Cysteines",
+      "wrong": [
+        "Serines",
+        "Tyrosines",
+        "Methionines"
+      ],
+      "e": "Disulfide bonds form between cysteines. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t2-c4-06",
+      "q": "Which of these is a PTM?",
+      "answer": "Acetylation",
+      "wrong": [
+        "Replication",
+        "Transcription",
+        "Splicing"
+      ],
+      "e": "Other PTMs: hydroxylation, methylation, lipidation, acetylation, SUMOylation. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t2-c1-29",
+      "q": "Which is the helix-destabilising enzyme?",
+      "answer": "Helicase",
+      "wrong": [
+        "Primase",
+        "Telomerase",
+        "Ligase"
+      ],
+      "e": "Helicase is called a helix-destabilising enzyme. (p. 6).",
+      "m": true
     }
   ],
   "vocab": [

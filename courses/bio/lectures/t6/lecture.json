@@ -152,6 +152,714 @@
         "2 chromatids"
       ],
       "e": "Tetrad = the four chromatids of a bivalent. (Slides: s. 32)"
+    },
+    {
+      "id": "t6-c1-01",
+      "q": "How do cells reproduce?",
+      "answer": "Duplication and division",
+      "wrong": [
+        "Fusion and growth",
+        "Budding of the nucleus",
+        "Splicing and folding"
+      ],
+      "e": "Cells reproduce by duplication and division. The main task: pass genetic information to daughter cells. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-02",
+      "q": "What are the daughter cells like?",
+      "answer": "Genetically identical",
+      "wrong": [
+        "All quite different",
+        "Haploid, half sets",
+        "Empty, without DNA"
+      ],
+      "e": "The job: duplicate the DNA and segregate the copies into two genetically identical daughter cells. (s. 3).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-03",
+      "q": "What happens in S phase?",
+      "answer": "Chromosomes are duplicated",
+      "wrong": [
+        "The nucleus divides",
+        "The cytoplasm splits",
+        "The cell rests"
+      ],
+      "e": "S phase = chromosome duplication (S for synthesis). (s. 3).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-04",
+      "q": "What is cytokinesis?",
+      "answer": "Division of the cytoplasm",
+      "wrong": [
+        "Division of the nucleus",
+        "Copying of DNA",
+        "Cell growth"
+      ],
+      "e": "M phase = mitosis (nucleus divides) + cytokinesis (cytoplasm divides). (s. 3).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-05",
+      "q": "What is interphase?",
+      "answer": "Time between two mitoses",
+      "wrong": [
+        "The moment of division",
+        "The first mitotic stage",
+        "A type of meiosis"
+      ],
+      "e": "Interphase = the time between two mitoses. Cells need more time to grow than to divide, so there are gap phases. (s. 5).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-06",
+      "q": "What is the correct order?",
+      "answer": "G1, S, G2, M",
+      "wrong": [
+        "S, G1, M, G2",
+        "G1, M, G2, S",
+        "M, S, G1, G2"
+      ],
+      "e": "The eukaryotic cycle has 4 phases: G1, S, G2, M. (s. 5).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-07",
+      "q": "What do gap phases allow?",
+      "answer": "Growth and checking",
+      "wrong": [
+        "DNA copying",
+        "Chromatid separation",
+        "Crossing-over"
+      ],
+      "e": "Gap phases let the cell grow and check its surroundings before S and M. (s. 6).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-08",
+      "q": "What is G0?",
+      "answer": "A resting state",
+      "wrong": [
+        "The division phase",
+        "The DNA copying phase",
+        "A checkpoint in M"
+      ],
+      "e": "In G1, bad conditions → G0 (resting). Good conditions → Start point: commitment to replicate DNA. (s. 6).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-09",
+      "q": "What can severe damage lead to?",
+      "answer": "Senescence or apoptosis",
+      "wrong": [
+        "Much faster division",
+        "Entry into meiosis",
+        "More crossing-over"
+      ],
+      "e": "In G1 the cell checks nutrients, growth signals, size and DNA. With severe damage: senescence or apoptosis. (s. 6).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-10",
+      "q": "What follows G2?",
+      "answer": "Mitosis",
+      "wrong": [
+        "S phase",
+        "G0",
+        "G1"
+      ],
+      "e": "G2: if conditions are good → mitosis. (s. 6).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-01",
+      "q": "How do cell-cycle switches act?",
+      "answer": "Completely and irreversibly",
+      "wrong": [
+        "Only partly, and slowly",
+        "Only in plant cell cycles",
+        "At random, then undone"
+      ],
+      "e": "The control system is a series of biochemical switches. Each launches an event completely and irreversibly. (s. 7).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-02",
+      "q": "Where is the Start checkpoint?",
+      "answer": "Late G1",
+      "wrong": [
+        "Middle of M",
+        "Late G2",
+        "During anaphase"
+      ],
+      "e": "Checkpoint 1: Start (late G1): checks environment, growth signals, DNA damage. (s. 8).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-03",
+      "q": "What does G2/M check?",
+      "answer": "Replication done, DNA intact",
+      "wrong": [
+        "Tension on the kinetochores",
+        "Presence of growth signals",
+        "Formation of the cell plate"
+      ],
+      "e": "Checkpoint 2: G2/M: is replication complete and DNA intact? (s. 9).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-04",
+      "q": "Which checkpoint checks kinetochores?",
+      "answer": "Metaphase-to-anaphase",
+      "wrong": [
+        "The Start checkpoint",
+        "The G2/M checkpoint",
+        "Exit from G0 phase"
+      ],
+      "e": "Checkpoint 3: metaphase-to-anaphase: correct kinetochore attachment and tension between sisters. (s. 9).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-05",
+      "q": "What do Cdks do?",
+      "answer": "Phosphorylate proteins",
+      "wrong": [
+        "Cut proteins apart",
+        "Copy DNA",
+        "Build the spindle"
+      ],
+      "e": "Cyclin-dependent kinases (Cdks) are enzymes that phosphorylate target proteins. Their activity rises and falls through the cycle. (s. 10).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-06",
+      "q": "What controls Cdk activity?",
+      "answer": "Cyclins",
+      "wrong": [
+        "Cohesins",
+        "Histones",
+        "Lamins"
+      ],
+      "e": "Cdk activity is controlled by cyclins. (s. 10). Kinases use the Mg-ATP complex. (s. 11).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-07",
+      "q": "How many types of cyclin are there?",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "2"
+      ],
+      "e": "Cyclins are made and destroyed every cycle. There are 4 types, named by when they bind Cdks. (s. 12).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-08",
+      "q": "Which cyclins trigger entry at Start?",
+      "answer": "G1/S-cyclins",
+      "wrong": [
+        "M-cyclins",
+        "S-cyclins",
+        "G2-cyclins"
+      ],
+      "e": "G1/S-cyclins: trigger entry at Start; fall in S phase. (s. 13).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-09",
+      "q": "Which cyclins stimulate duplication?",
+      "answer": "S-cyclins",
+      "wrong": [
+        "M-cyclins",
+        "G1-cyclins",
+        "APC/C"
+      ],
+      "e": "S-cyclins: stimulate chromosome duplication; stay high until mitosis. (s. 14).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-10",
+      "q": "When do M-cyclin levels fall?",
+      "answer": "Mid-mitosis",
+      "wrong": [
+        "In S phase",
+        "In G1",
+        "In G2"
+      ],
+      "e": "M-cyclins: entry into mitosis at G2/M; fall in mid-mitosis. G1-cyclins help the G1/S cyclins. (s. 15–16).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-11",
+      "q": "What controls metaphase-to-anaphase?",
+      "answer": "APC/C",
+      "wrong": [
+        "S-cyclin",
+        "G1-cyclin",
+        "Condensin"
+      ],
+      "e": "Metaphase-to-anaphase is NOT cyclin-dependent. It is run by APC/C, a complex of 11–13 subunits. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-12",
+      "q": "What does APC/C–Cdc20 mark for breakdown?",
+      "answer": "Securin",
+      "wrong": [
+        "Separase",
+        "Cohesin",
+        "Actin"
+      ],
+      "e": "APC/C–Cdc20 tags securin (and M-cyclins) for breakdown. This frees separase. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-13",
+      "q": "What does separase cut?",
+      "answer": "Cohesin",
+      "wrong": [
+        "Securin",
+        "Cyclin",
+        "Myosin"
+      ],
+      "e": "Separase cuts cohesin, so sister chromatids separate. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-01",
+      "q": "What does licensing ensure?",
+      "answer": "DNA is copied only once",
+      "wrong": [
+        "DNA has no errors",
+        "Cells grow bigger",
+        "Spindle forms"
+      ],
+      "e": "S phase. Two challenges: copy without errors, and copy only once per cycle (licensing of origins). (s. 18).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-02",
+      "q": "What happens at the origin in G1?",
+      "answer": "Inactive helicase is loaded",
+      "wrong": [
+        "All of the DNA is copied",
+        "Cohesin rings are cut",
+        "The nuclear envelope breaks"
+      ],
+      "e": "In G1, an inactive helicase is loaded on the origin → pre-replicative complex. (s. 19).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-03",
+      "q": "What activates the helicase?",
+      "answer": "S-Cdk",
+      "wrong": [
+        "M-cyclin",
+        "APC/C",
+        "Separase"
+      ],
+      "e": "In S, S-Cdk activates the helicase. Afterwards the helicase is removed, so the origin can't be reused. (s. 19).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-04",
+      "q": "What holds sister chromatids together?",
+      "answer": "Cohesin",
+      "wrong": [
+        "Condensin",
+        "Securin",
+        "Actin"
+      ],
+      "e": "After S, each chromosome = two identical sister chromatids held by cohesin. (s. 20).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-05",
+      "q": "What shape is cohesin?",
+      "answer": "A ring",
+      "wrong": [
+        "A rod",
+        "A sheet",
+        "A helix of sugar"
+      ],
+      "e": "Cohesin is a ring-shaped complex of SMC proteins. It also helps DNA repair. (s. 20).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-06",
+      "q": "Which stage comes after prophase?",
+      "answer": "Prometaphase",
+      "wrong": [
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "e": "Mitosis. 5 stages: prophase, prometaphase, metaphase, anaphase, telophase. (s. 21).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-07",
+      "q": "What happens in prophase?",
+      "answer": "Chromosomes condense",
+      "wrong": [
+        "Chromatids separate",
+        "Envelopes re-form",
+        "Cell plate forms"
+      ],
+      "e": "Prophase: chromosomes condense (via condensin). The mitotic spindle forms between two centrosomes. (s. 22).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-08",
+      "q": "When does the nuclear envelope break down?",
+      "answer": "Prometaphase",
+      "wrong": [
+        "Prophase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "e": "Prometaphase: the nuclear envelope breaks down. Chromosomes attach to the spindle at kinetochores. (s. 23).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-09",
+      "q": "Where are chromosomes in metaphase?",
+      "answer": "At the spindle equator",
+      "wrong": [
+        "At the poles",
+        "Outside the cell",
+        "Inside the nucleolus"
+      ],
+      "e": "Metaphase: chromosomes line up at the spindle equator; sisters face opposite poles. (s. 24).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-10",
+      "q": "In which stage do sisters separate?",
+      "answer": "Anaphase",
+      "wrong": [
+        "Metaphase",
+        "Prophase",
+        "Telophase"
+      ],
+      "e": "Anaphase: sister chromatids separate and move to opposite poles. (s. 25).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-11",
+      "q": "What happens in anaphase B?",
+      "answer": "Spindle poles move apart",
+      "wrong": [
+        "Kinetochore fibres shorten",
+        "Chromosomes condense",
+        "The envelope breaks"
+      ],
+      "e": "Anaphase A: kinetochore microtubules shorten. Anaphase B: spindle poles move apart (s. 26).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-12",
+      "q": "What can spindle-checkpoint failure cause?",
+      "answer": "Aneuploidy",
+      "wrong": [
+        "Longer telomeres",
+        "Extra introns",
+        "A thicker wall"
+      ],
+      "e": "Spindle-checkpoint failure → aneuploidy. Some stem cells divide asymmetrically. (s. 27).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-13",
+      "q": "What happens in telophase?",
+      "answer": "Nuclear envelopes re-form",
+      "wrong": [
+        "Chromosomes condense",
+        "Spindle attaches",
+        "DNA is copied"
+      ],
+      "e": "Telophase: chromosomes decondense, nuclear envelopes re-form, the contractile ring starts. (s. 28).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-14",
+      "q": "What is the contractile ring made of?",
+      "answer": "Actin and myosin",
+      "wrong": [
+        "Tubulin and dynein",
+        "Pectin and cellulose",
+        "Cohesin and securin"
+      ],
+      "e": "Animal cytokinesis: a contractile ring of actin + myosin II pinches the cell. (s. 29).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-15",
+      "q": "How does a plant cell divide its cytoplasm?",
+      "answer": "With a cell plate",
+      "wrong": [
+        "With a furrow",
+        "With a contractile ring",
+        "By budding"
+      ],
+      "e": "Plant cytokinesis: vesicles build a cell plate (mainly pectins). No furrow. (s. 29).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-01",
+      "q": "How many duplications and divisions does meiosis have?",
+      "answer": "One duplication, two divisions",
+      "wrong": [
+        "Two duplications, one division",
+        "Two of each",
+        "One of each"
+      ],
+      "e": "Meiosis makes gametes with half the chromosome number: one duplication, then two rounds of segregation. (s. 30).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-02",
+      "q": "What separates in meiosis I?",
+      "answer": "Homologous chromosomes",
+      "wrong": [
+        "Sister chromatids",
+        "Centrosomes only",
+        "Single DNA strands"
+      ],
+      "e": "Meiosis I: homologous chromosomes separate. Meiosis II: sister chromatids separate (s. 30).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-03",
+      "q": "How does meiotic recombination start?",
+      "answer": "With programmed DNA breaks",
+      "wrong": [
+        "With a virus infection",
+        "With cytokinesis",
+        "With RNA splicing"
+      ],
+      "e": "Recombination starts with programmed DNA double-strand breaks, creating new allele mixes. (s. 30).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-04",
+      "q": "What does meiosis produce?",
+      "answer": "4 haploid cells",
+      "wrong": [
+        "2 diploid cells",
+        "4 diploid cells",
+        "2 haploid cells"
+      ],
+      "e": "Result: meiosis → 4 haploid cells. mitosis → 2 diploid cells (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-05",
+      "q": "What is a bivalent?",
+      "answer": "Two paired homologs",
+      "wrong": [
+        "Two daughter cells",
+        "One single chromatid",
+        "Two centrosomes"
+      ],
+      "e": "Bivalent = a paired maternal and paternal homolog in prophase I, each with 2 chromatids. (s. 32).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-06",
+      "q": "What is a chiasma?",
+      "answer": "A visible crossover link",
+      "wrong": [
+        "A group of 4 cells",
+        "A spindle pole",
+        "A DNA copying site"
+      ],
+      "e": "Crossing-over: exchange of large DNA parts. Tetrad: the 4 chromatids of a bivalent. Chiasma: the visible link left by crossing-over (s. 32).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-07",
+      "q": "In which stage do DNA breaks begin?",
+      "answer": "Leptotene",
+      "wrong": [
+        "Pachytene",
+        "Diplotene",
+        "Diakinesis"
+      ],
+      "e": "Prophase I, stage 1: Leptotene: chromosomes condense, DNA breaks and pairing begin. (s. 33).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-08",
+      "q": "When does the synaptonemal complex start?",
+      "answer": "Zygotene",
+      "wrong": [
+        "Leptotene",
+        "Diplotene",
+        "Diakinesis"
+      ],
+      "e": "Stage 2: Zygotene: the synaptonemal complex begins to assemble. (s. 34).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-09",
+      "q": "In which stage is synapsis complete?",
+      "answer": "Pachytene",
+      "wrong": [
+        "Zygotene",
+        "Leptotene",
+        "Diplotene"
+      ],
+      "e": "Stage 3: Pachytene: the complex is complete, homologs joined along their whole length. Can last days. (s. 35).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-10",
+      "q": "When do chiasmata become visible?",
+      "answer": "Diplotene",
+      "wrong": [
+        "Leptotene",
+        "Zygotene",
+        "Pachytene"
+      ],
+      "e": "Stage 4: Diplotene: the complex disassembles; crossovers show as chiasmata. (s. 36).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-11",
+      "q": "What marks diakinesis?",
+      "answer": "Maximum condensation",
+      "wrong": [
+        "First DNA breaks",
+        "Complete synapsis",
+        "Cell plate formation"
+      ],
+      "e": "Stage 5: Diakinesis: maximum condensation, getting ready for metaphase I. (s. 37).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-12",
+      "q": "Which cells can pause for many years?",
+      "answer": "Human oocytes",
+      "wrong": [
+        "Sperm cells",
+        "Liver cells",
+        "Root cells"
+      ],
+      "e": "In human oocytes a diplotene-like state can last many years. (s. 38).",
+      "m": true
+    },
+    {
+      "id": "t6-c4-13",
+      "q": "When is centromere cohesin lost?",
+      "answer": "Anaphase II",
+      "wrong": [
+        "Anaphase I",
+        "Prophase I",
+        "Metaphase I"
+      ],
+      "e": "In meiosis I, arm cohesin is lost in anaphase I, centromere cohesin only in anaphase II. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-11",
+      "q": "What else must a cell duplicate?",
+      "answer": "Its organelles",
+      "wrong": [
+        "Its environment",
+        "Its receptors only",
+        "Its cell wall only"
+      ],
+      "e": "The cell must also duplicate its organelles and macromolecules. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t6-c1-12",
+      "q": "What must be coordinated with division?",
+      "answer": "Growth",
+      "wrong": [
+        "Flowering",
+        "Digestion",
+        "Movement"
+      ],
+      "e": "It must coordinate growth with division. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-14",
+      "q": "What does \"robust\" mean here?",
+      "answer": "Works if parts fail",
+      "wrong": [
+        "Never changes",
+        "Works in one cell",
+        "Needs light"
+      ],
+      "e": "The control system is robust: it works even if parts fail. (s. 7).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-15",
+      "q": "What is the control system adaptable to?",
+      "answer": "Cell type and signals",
+      "wrong": [
+        "Soil and weather",
+        "Nothing at all",
+        "Genome size only"
+      ],
+      "e": "It is adaptable to cell type and signals. (s. 7).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-16",
+      "q": "Which ion helps orient ATP?",
+      "answer": "Mg²⁺",
+      "wrong": [
+        "Na⁺",
+        "K⁺",
+        "Cl⁻"
+      ],
+      "e": "Mg²⁺ offsets the phosphate charges and orients ATP. (s. 11).",
+      "m": true
+    },
+    {
+      "id": "t6-c2-17",
+      "q": "What kind of enzyme is APC/C–Cdc20?",
+      "answer": "Ubiquitin ligase",
+      "wrong": [
+        "DNA ligase",
+        "Protein kinase",
+        "Helicase"
+      ],
+      "e": "APC/C–Cdc20 is a ubiquitin ligase. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-16",
+      "q": "How do microtubules search?",
+      "answer": "Growing and shrinking",
+      "wrong": [
+        "Cutting up the DNA",
+        "Making new cyclins",
+        "Staying fully still"
+      ],
+      "e": "Microtubules search for kinetochores by polymerising and depolymerising. (s. 23).",
+      "m": true
+    },
+    {
+      "id": "t6-c3-17",
+      "q": "When are wrong attachments corrected?",
+      "answer": "Before anaphase",
+      "wrong": [
+        "After telophase",
+        "In S phase",
+        "Never"
+      ],
+      "e": "Wrong attachments are corrected before anaphase. (s. 23).",
+      "m": true
     }
   ],
   "vocab": [

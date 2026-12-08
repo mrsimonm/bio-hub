@@ -1,116 +1,246 @@
-## Lecture structure · Pre-Darwinian: Lamarck · Darwin & Wallace · Mendel | 2 min
-- **History**: pre-Darwinian, Darwin, Mendel, modern synthesis, evo-devo
-- **Microevolution**: natural selection, mutation, gene flow, genetic drift
-- **Macroevolution**: speciation, extinction, evolution of life on Earth
+## Lecture structure · Pre-Darwinian: Lamarck · Darwin & Wallace · Mendel | 4 min
+The lecture covers **history**, **microevolution** (selection, mutation, gene flow, drift) and **macroevolution** (speciation, extinction).
 
+{{q:t12-c1-01}}
 
-### Pre-Darwinian: Lamarck
-- **Jean-Baptiste Lamarck (1744–1829)**
-1. **Tendency toward perfection**: e.g. birds kept trying to fly until their wings developed; giraffes stretched their necks to reach treetops
-2. **Inheritance of acquired traits**: a giraffe's offspring would be born with a longer neck (this is wrong)
+**Jean-Baptiste Lamarck (1744–1829)**, idea 1: **tendency toward perfection** (giraffes stretched their necks).
 
+{{q:t12-c1-02}}
 
-### Darwin & Wallace
-- **Charles Darwin (1809–1882)**, English naturalist: **all species descended over time from common ancestors** (p. 4)
-- **1831–1836 voyage on HMS Beagle**: **Galápagos (finches)**, South America (fossils); puzzled by the geographical distribution of wildlife and fossils → **1838** conceived the theory of **natural selection** (p. 4)
-- **1858**: joint preliminary publication with **Alfred Russel Wallace** (p. 5)
-- **1859**: ***On the Origin of Species by Means of Natural Selection*** (p. 5)
-- With the **modern synthesis (1930s–40s)**, natural selection became central to evolutionary theory, now the **unifying concept of the life sciences** (p. 5)
+Idea 2: **inheritance of acquired traits**. A stretched neck would be passed to offspring. **This is wrong.**
 
+{{q:t12-c1-03}}
 
-### Mendel
-- **Gregor Johann Mendel (1822–1884)**: Augustinian friar and **abbot of St Thomas' Abbey in Brno**; worked with **peas (Fabaceae)**
-- **Mendelian inheritance**: laws proposed **1865 and 1866**, **rediscovered in 1900** → core of **classical genetics**
+**Charles Darwin (1809–1882)**: **all species descended over time from common ancestors**. (p. 4)
 
+{{q:t12-c1-04}}
+
+**1831–1836**: voyage on **HMS Beagle**; **Galápagos finches**, South American fossils. (p. 4)
+
+{{q:t12-c1-05}}
+
+**1838**: Darwin conceived **natural selection**. (p. 4)
+
+{{q:t12-c1-06}}
+
+**1858**: joint publication with **Alfred Russel Wallace**. (p. 5)
+
+{{q:t12-c1-07}}
+
+**1859**: ***On the Origin of Species by Means of Natural Selection***. (p. 5)
+
+{{q:t12-c1-08}}
+
+With the **modern synthesis (1930s–40s)**, natural selection became the **unifying concept of the life sciences**. (p. 5)
+
+{{q:t12-c1-09}}
+
+**Gregor Mendel (1822–1884)**: friar and **abbot in Brno**, worked with **peas**.
+
+{{q:t12-c1-10}}
+
+His laws: proposed **1865 and 1866**, **rediscovered in 1900**. They are the core of **classical genetics**.
+
+{{q:t12-c1-11}}
 
 {{q:t12-q02}}
 
-## Modern synthesis & beyond · Micro- vs macroevolution · Natural selection | 3 min
-- **Modern synthesis (1920s–1930s)**: joined **natural selection + population genetics** (based on Mendelian inheritance) into one theory for all biology (Julian Huxley; Dobzhansky with model *Drosophila*) (p. 7)
-- **Theodosius Dobzhansky (1973)**: ***"Nothing in biology makes sense except in the light of evolution."*** (p. 7)
-- **Evo-devo** (evolutionary developmental biology): how evolution acts on development; **Hox genes** (regulatory) (p. 8)
-- **Extended evolutionary synthesis**: adds non-genetic inheritance, i.e. **epigenetics**, parental effects, ecological and cultural inheritance (**memes**) (p. 8)
+## Modern synthesis & beyond · Micro- vs macroevolution · Natural selection | 5 min
+**Modern synthesis (1920s–1930s)**: **natural selection + population genetics** in one theory (Huxley; Dobzhansky with *Drosophila*). (p. 7)
 
+{{q:t12-c2-01}}
 
-### Micro- vs macroevolution
-- **Microevolution**: small genetic changes **within a species/population**, e.g. spread of a mutation or change in the frequency of one allele due to selection; **impossible without genetic variation** (p. 9)
-- **Macroevolution**: long-term, large-scale changes, e.g. **formation of new species** (p. 9)
-- Microevolution = change in heritable traits over generations due to **natural selection, mutation, gene flow and genetic drift**; also called **"descent with modification"** (p. 10)
-- In sexual organisms, **meiosis + recombination** make offspring genetically different from parents (variation: snail shell colours, flower colour, F1 pink from red × white) (p. 11)
+**Dobzhansky (1973)**: "**Nothing in biology makes sense except in the light of evolution.**" (p. 7)
 
+{{q:t12-c2-02}}
 
-### Natural selection
-- **Three conditions** (p. 12):
-- ↳ **Natural variability** of a trait in a population
-- ↳ The trait must be **heritable**
-- ↳ The trait must lead to **differential reproduction**
-- **Adaptation** = a heritable trait enabling organisms to **survive AND reproduce** (p. 12)
-- **Steps** (p. 13):
-- ↳ **Mutation** (random) adds genetic variation
-- ↳ Mutations change the **phenotype**
-- ↳ Natural selection acts on the phenotype
-- ↳ Better-suited individuals have **more offspring** (contribute more to the gene pool)
-- ↳ The population's **gene pool changes** over time
-- ↳ **Speciation** may follow with geographic and reproductive isolation
+**Evo-devo**: how evolution acts on development; **Hox genes** are regulators. (p. 8)
 
+{{q:t12-c2-03}}
+
+**Extended synthesis** adds non-genetic inheritance: **epigenetics**, parental effects, culture (**memes**). (p. 8)
+
+{{q:t12-c2-04}}
+
+**Microevolution**: small genetic changes **within a species**; **impossible without genetic variation**. (p. 9)
+
+{{q:t12-c2-05}}
+
+**Macroevolution**: long-term, large changes, e.g. **new species**. (p. 9)
+
+{{q:t12-c2-06}}
+
+Microevolution is driven by **natural selection, mutation, gene flow, genetic drift**: "**descent with modification**". (p. 10)
+
+{{q:t12-c2-07}}
+
+In sexual organisms, **meiosis + recombination** make offspring differ from parents. (p. 11)
+
+{{q:t12-c2-08}}
+
+**Three conditions** for natural selection:
+
+a trait **varies**, is **heritable**, and leads to **differential reproduction**. (p. 12)
+
+{{q:t12-c2-09}}
+
+**Adaptation** = a heritable trait that lets organisms **survive AND reproduce**. (p. 12)
+
+{{q:t12-c2-10}}
+
+Steps: random **mutation** → changed **phenotype** → selection acts on the phenotype. (p. 13)
+
+{{q:t12-c2-11}}
+
+Better-suited individuals have **more offspring** → the **gene pool changes** → **speciation** may follow with isolation. (p. 13)
+
+{{q:t12-c2-12}}
 
 {{q:t12-q04}}
 
-## Types of selection · Responses to environmental change | 2 min
-- **Stabilising**: **intermediate forms favoured**; extreme alleles eliminated. Examples: **human birth weight**, **clutch size** in birds (p. 14)
-- **Disruptive**: **both extremes favoured**; intermediates eliminated; **rare**. Example: **bill size in African finches** (black-bellied seedcracker: large and small beaks for two food types) (p. 15)
-- **Directional**: allele frequencies **shift consistently in one direction**. Example: butterfly colour (p. 16)
-- ↳ **Peppered moth (*Biston betularia*)**: **industrial melanism**, more dark forms in UK populations because of **air pollution** in the Industrial Revolution; mechanism: **bird predation** (somewhat controversial: the moths rest mostly on branches) (p. 17)
-- **Natural vs sexual selection**: environmental factors vs **reproduction** (p. 18)
-- ↳ **Sexual selection**: **female choice** or **male–male competition**
-- ↳ **Giraffe's long neck = result of sexual selection** (males fight with their necks), **not an adaptation to tall trees** (p. 18)
-- ↳ Birds: **males more colourful** than females (female choice), e.g. **blue peafowl (*Pavo cristatus*)** (p. 19–20)
+## Types of selection · Responses to environmental change | 5 min
+**Stabilising selection**: **middle forms favoured** (human **birth weight**, bird **clutch size**). (p. 14)
 
+{{q:t12-c3-01}}
 
-### Responses to environmental change
-- A population can **migrate**, be **already adapted**, or **die (local extinction)**
-- **Natural selection can only act on alleles already present**; the environment does **not create** favourable heritable traits
-- New alleles arise by **mutation**
+**Disruptive**: **both extremes favoured**, rare (African finch with **large and small beaks**). (p. 15)
 
+{{q:t12-c3-02}}
+
+**Directional**: allele frequencies **shift in one direction**. (p. 16)
+
+{{q:t12-c3-03}}
+
+**Peppered moth**: **industrial melanism**, more dark forms because of **air pollution**; mechanism: **bird predation**. (p. 17)
+
+{{q:t12-c3-04}}
+
+**Sexual selection** is about reproduction: **female choice** or **male–male competition**. (p. 18)
+
+{{q:t12-c3-05}}
+
+The **giraffe's neck** = result of **sexual selection** (males fight with necks), not an adaptation to tall trees. (p. 18)
+
+{{q:t12-c3-06}}
+
+Male birds are often **more colourful** (female choice), e.g. the **blue peafowl**. (p. 19)
+
+{{q:t12-c3-07}}
+
+A population facing change can **migrate**, be **already adapted**, or **die** (local extinction).
+
+{{q:t12-c3-08}}
+
+**Selection acts only on alleles already present.** The environment does **not create** good traits. New alleles arise by **mutation**.
+
+{{q:t12-c3-09}}
+
+The peppered moth is ***Biston betularia***. (p. 17)
+
+{{q:t12-c3-10}}
+
+The moth story is somewhat **controversial**: moths rest mostly on branches. (p. 17)
+
+{{q:t12-c3-11}}
+
+The finch with two beak sizes is the **black-bellied seedcracker**. (p. 15)
+
+{{q:t12-c3-12}}
 
 {{q:t12-q05}}
 {{q:t12-q06}}
 
-## Other mechanisms · Macroevolution: speciation | 2 min
-- **Mutation**: change in DNA structure; adds diversity; **may or may not be adaptive, depending on the environment** (p. 22)
-- **Gene flow**: flow of alleles by **emigration and immigration** (p. 23)
-- **Genetic drift**: **random** change in allele frequencies **by chance**; on its own leads to **loss of genetic diversity** (example: *Harmonia axyridis* colour forms); **strongest in small populations** (p. 24–25)
-- ↳ **Bottleneck effect**: sudden reduction in population size (e.g. environmental catastrophe) → changed allele proportions (p. 26, p. 28)
-- ↳ **Founder effect**: loss of variation when a **new population is founded by very few individuals** from a larger one (migration); e.g. distribution of the **O blood group** in native human populations (p. 27–28)
-- **Domestication**: dog breeds (Chihuahua from wolf), **artificial selection, not natural selection** (p. 29)
+## Other mechanisms · Macroevolution: speciation | 5 min
+**Mutation**: change in DNA; **may or may not be adaptive**, depending on the environment. (p. 22)
 
+{{q:t12-c4-01}}
 
-### Macroevolution: speciation
-- **Speciation** = one species diverges into two or more descendant species (p. 30)
-- **Allopatric speciation** (geographic separation), e.g. butterflies of the genus ***Charis*** in South America (p. 31)
-- **Adaptive radiation** = **rapid diversification of a single ancestral line** (p. 32–33)
-- ↳ **Galápagos finches** (Geospizidae): many beak types; **neoendemics**
-- ↳ **Cichlid fishes of Lake Tanganyika**: repeated **convergence** in body and feeding morphology
-- **Models of speciation** (p. 34):
-- ↳ **Gradualism**: **continuous**, slow morphological change
-- ↳ **Punctuated equilibrium**: long stasis with **sudden (discontinuous)** change at speciation
+**Gene flow**: alleles move by **emigration and immigration**. (p. 23)
 
+{{q:t12-c4-02}}
+
+**Genetic drift**: **random** change in allele frequencies; leads to **loss of diversity**; **strongest in small populations**. (p. 24)
+
+{{q:t12-c4-03}}
+
+**Bottleneck**: a **sudden drop** in population size (catastrophe) changes allele proportions. (p. 26)
+
+{{q:t12-c4-04}}
+
+**Founder effect**: a new population **founded by very few individuals** loses variation (e.g. **O blood group** distribution). (p. 27)
+
+{{q:t12-c4-05}}
+
+**Domestication**: dog breeds come from **artificial selection**, not natural. (p. 29)
+
+{{q:t12-c4-06}}
+
+### Speciation
+
+**Speciation** = one species splits into two or more. (p. 30)
+
+**Allopatric** = by geographic separation (*Charis* butterflies). (p. 31)
+
+{{q:t12-c4-07}}
+
+**Adaptive radiation** = **rapid diversification of one ancestral line**. (p. 32)
+
+{{q:t12-c4-08}}
+
+Examples: **Galápagos finches** (many beaks) and **cichlid fishes of Lake Tanganyika**. (p. 32–33)
+
+{{q:t12-c4-09}}
+
+- **Gradualism**: slow, **continuous** change
+- **Punctuated equilibrium**: long stability, then **sudden** change (p. 34)
+
+{{q:t12-c4-10}}
+
+Drift example: colour forms of ***Harmonia axyridis***. (p. 25)
+
+{{q:t12-c4-11}}
+
+Galápagos finches (**Geospizidae**) are **neoendemics**. (p. 32)
+
+{{q:t12-c4-12}}
 
 {{q:t12-q08}}
 {{q:t12-q09}}
 
-## Extinction & history of life · Literature | 2 min
-- **Extinction** = end of an organism or a group (taxon, lineage); known from fossils (compressions, amber inclusions) (p. 35)
-- **History of life as a 24-hour clock** (p. 36):
-- ↳ **Origin of life 3.6–3.8 billion years ago**
-- ↳ Fossils present but rare → evolution and expansion of life → fossils abundant → **plants invade land** → **insects and amphibians invade land** → **age of reptiles** → **age of mammals** (from 65 million years ago)
-- ↳ **Modern humans appear about 2 seconds before midnight**; recorded history **¼ second** before midnight
-- **Five mass extinctions** = loss of **> 75 % of organisms in a short time** (p. 37): **end-Ordovician, late Devonian, end-Permian, end-Triassic, end-Cretaceous** (the dinosaurs; asteroid impact)
+## Extinction & history of life · Literature | 3 min
+**Extinction** = the end of an organism or group, known from fossils. (p. 35)
 
+{{q:t12-c5-01}}
 
-### Literature
-- Ridley M. (2003) *Evolution*, 3rd ed.; Flégr J. (2018) *Evoluční biologie*, 3rd ed.
+**Origin of life: 3.6–3.8 billion years ago**. (p. 36)
 
+{{q:t12-c5-02}}
+
+Order: **plants invade land** → insects and amphibians → **age of reptiles** → **age of mammals** (from 65 million years ago). (p. 36)
+
+{{q:t12-c5-03}}
+
+On a 24-hour clock of life, **modern humans appear about 2 seconds before midnight**; recorded history **¼ second** before. (p. 36)
+
+{{q:t12-c5-04}}
+
+**Mass extinction** = loss of **> 75 %** of organisms in a short time. There were **five**. (p. 37)
+
+{{q:t12-c5-05}}
+
+The five:
+
+**end-Ordovician, late Devonian, end-Permian, end-Triassic, end-Cretaceous** (dinosaurs, asteroid). (p. 37)
+
+{{q:t12-c5-06}}
+
+Literature: Ridley (2003) *Evolution*; Flégr (2018) *Evoluční biologie*.
+
+{{q:t12-c5-07}}
+
+Fossils survive as **compressions** or **amber inclusions**. (p. 35)
+
+{{q:t12-c5-08}}
 
 {{q:t12-q12}}
 

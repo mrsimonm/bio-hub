@@ -1,129 +1,422 @@
-## Membrane organelles & their evolution · Endoplasmic reticulum | 2 min
-- Membrane-enclosed organelles: **ER, Golgi, endosomes, lysosomes, peroxisomes, mitochondria, chloroplasts**; their number and shape depend on cell needs and specialisation (p. 2)
-- **Evolution of compartments** (p. 3): the ancestor was an **anaerobic archaeon without internal membranes** → the plasma membrane **invaginated** to protect DNA → a **double-membrane nuclear envelope** formed → uptake of an aerobic bacterium (mitochondrion) supplied energy for more membranes
-- **Endosymbiont hypothesis** (p. 4): a young eukaryotic cell phagocytosed an oxygen-breathing bacterium and a photosynthetic bacterium without digesting them → symbiosis → integrated into metabolism → **parts of their genomes moved to the nucleus** ("trapped")
-- **Evidence** (p. 5):
-- ↳ Organelles are **not made de novo**, only by division
-- ↳ They have **their own ribosomes** (and DNA)
-- ↳ **Two membranes**: inner like bacterial plasma membrane, outer different
-- ↳ Prokaryote-like metabolism, protein and rRNA structure, and division
-- ↳ **Present-day endosymbioses**: *Paramecium* + *Chlorella* alga; *Hydra* + *Zoochlorella*
+## Membrane organelles & their evolution · Endoplasmic reticulum | 5 min
+Membrane-enclosed organelles:
 
+**ER, Golgi, endosomes, lysosomes, peroxisomes, mitochondria, chloroplasts**.
+
+Their number and shape depend on the cell's needs. (p. 2)
+
+{{q:t5-c1-01}}
+
+### Evolution of compartments
+
+The ancestor was an **anaerobic archaeon without internal membranes**. (p. 3)
+
+{{q:t5-c1-02}}
+
+Its plasma membrane **invaginated** (folded inward) to protect DNA.
+
+A **double-membrane nuclear envelope** formed. (p. 3)
+
+{{q:t5-c1-03}}
+
+Taking up an **aerobic bacterium** (the mitochondrion) supplied energy for more membranes. (p. 3)
+
+{{q:t5-c1-04}}
+
+**Endosymbiont hypothesis**: a young eukaryote swallowed bacteria **without digesting them**. They became partners. (p. 4)
+
+{{q:t5-c1-05}}
+
+Parts of their genomes **moved to the nucleus** ("trapped"). (p. 4)
+
+{{q:t5-c1-06}}
+
+Evidence 1: these organelles are **not made de novo**, only by division. They have **their own ribosomes** and DNA. (p. 5)
+
+{{q:t5-c1-07}}
+
+Evidence 2: **two membranes**. The inner one is like a bacterial plasma membrane, the outer differs. (p. 5)
+
+{{q:t5-c1-08}}
+
+Evidence 3: **present-day endosymbioses**:
+
+*Paramecium* + *Chlorella*; *Hydra* + *Zoochlorella*. (p. 5)
+
+{{q:t5-c1-09}}
 
 ### Endoplasmic reticulum
-- **Rough ER**: ribosomes on its surface → protein synthesis; **protein sorting**; basic modification (**N-glycosylation**) (p. 6)
-- **Smooth ER**: no ribosomes; synthesis of **almost all lipids** (phospholipids, cholesterol); lipid and protein transport to Golgi; **detoxification**; regulation of **cytosolic Ca²⁺** (in muscle: Ca²⁺ release/uptake → contraction/relaxation) (p. 7)
 
+**Rough ER**: ribosomes on it → protein synthesis, **protein sorting**, **N-glycosylation**. (p. 6)
+
+{{q:t5-c1-10}}
+
+**Smooth ER**: no ribosomes. It makes **almost all lipids** (phospholipids, cholesterol) and does **detoxification**. (p. 7)
+
+{{q:t5-c1-11}}
+
+Smooth ER also regulates **cytosolic Ca²⁺**.
+
+In muscle: release → contraction, uptake → relaxation. (p. 7)
+
+{{q:t5-c1-12}}
 
 {{q:t5-q03}}
 {{q:t5-q12}}
 
-## Protein transport | 4 min
-- Synthesis starts on ribosomes in the cytosol; the protein's destination is set by a **sorting signal** in its amino-acid sequence (usually at the start) → nucleus, ER, mitochondria, plastids, peroxisomes or outside (p. 8)
-- Proteins for the ER are made by ER-bound ribosomes (**co-translational import**); proteins for the nucleus, mitochondria, chloroplasts and peroxisomes are finished in the cytosol, then imported (**post-translational import**) (p. 16)
-- **Three types of transport** (p. 9):
-- ↳ **Gated transport**: cytosol ↔ nucleus through **nuclear pores**
-- ↳ **Transmembrane transport**: via **protein translocators**, cytosol → ER lumen or mitochondria
-- ↳ **Vesicular transport**: e.g. ER → Golgi in vesicles
+## Protein transport | 8 min
+Protein synthesis starts on cytosol ribosomes.
 
-#### Nucleus ↔ cytosol (p. 10–11)
-- **Inner nuclear membrane**: proteins binding chromosomes + **nuclear lamina** (supporting meshwork); **outer membrane**: continuous with the ER, studded with ribosomes (p. 10)
-- **Import**: histones, DNA and RNA polymerases, transcription regulators, RNA-processing proteins. **Export**: almost all RNAs (mRNA, rRNA, tRNA, miRNA, snRNA) (p. 10)
-- **Nuclear pore complexes (NPCs)**: ~**30 different proteins = nucleoporins**; small molecules diffuse passively, macromolecules are actively transported; **nuclear localisation signal** → import; **nuclear export signal** → export (p. 11)
+A **sorting signal** in the amino-acid sequence sets the destination. (p. 8)
 
-#### Into mitochondria & chloroplasts (p. 13)
-- They make only a small share of their proteins and **import most from the cytosol**
-- Proteins cross both membranes **unfolded**, simultaneously, into the matrix/stroma
-- Driven by **ATP hydrolysis + membrane potential** (mitochondria) and **GTP + ATP hydrolysis** (chloroplasts)
-- Need a **signal sequence** (N-terminal and cleaved, or internal and retained)
+{{q:t5-c2-01}}
 
-#### Into the ER: signal hypothesis (p. 14–15)
-- The ER makes **almost all cell lipids**; a major share of protein synthesis happens on the rough ER (p. 14)
-- Only proteins with an **ER signal sequence** enter; it is recognised by the **signal-recognition particle (SRP)**, which binds the growing chain + ribosome and docks on an **SRP receptor** on the ER → translocation through a **protein translocator** channel (p. 14)
-- **Signal peptidase** cuts off the signal sequence; the mature protein is released into the ER lumen; the translocator stays closed until a ribosome binds, keeping the barrier intact (p. 15)
+**Co-translational import**: ER proteins are made by ER-bound ribosomes. (p. 16)
 
+{{q:t5-c2-02}}
+
+**Post-translational import**: proteins for the nucleus, mitochondria, chloroplasts and peroxisomes are finished first. (p. 16)
+
+{{q:t5-c2-03}}
+
+**Gated transport**: cytosol ↔ nucleus through **nuclear pores**. (p. 9)
+
+{{q:t5-c2-04}}
+
+**Transmembrane transport**: via **protein translocators**, from cytosol into ER or mitochondria. (p. 9)
+
+{{q:t5-c2-05}}
+
+**Vesicular transport**: e.g. ER → Golgi in vesicles. (p. 9)
+
+{{q:t5-c2-06}}
+
+### Nucleus ↔ cytosol
+
+**Inner nuclear membrane**: proteins binding chromosomes and the **nuclear lamina**.
+
+**Outer**: continuous with the ER, with ribosomes. (p. 10)
+
+{{q:t5-c2-07}}
+
+**Imported**: histones, DNA and RNA polymerases, regulators.
+
+**Exported**: almost all RNAs. (p. 10)
+
+{{q:t5-c2-08}}
+
+**Nuclear pore complexes (NPCs)**: about **30 different proteins = nucleoporins**. (p. 11)
+
+{{q:t5-c2-09}}
+
+Small molecules diffuse through; large ones are actively transported.
+
+A **nuclear localisation signal** → import; a **nuclear export signal** → export. (p. 11)
+
+{{q:t5-c2-10}}
+
+### Into mitochondria & chloroplasts
+
+They make only a few of their proteins and **import most from the cytosol**. (p. 13)
+
+{{q:t5-c2-11}}
+
+Proteins cross both membranes **unfolded** and need a **signal sequence**. (p. 13)
+
+{{q:t5-c2-12}}
+
+Energy:
+- mitochondria: **ATP hydrolysis + membrane potential**
+- chloroplasts: **GTP + ATP hydrolysis** (p. 13)
+
+{{q:t5-c2-13}}
+
+### Into the ER
+
+The ER makes almost all cell lipids; much protein synthesis happens on rough ER.
+
+Only proteins with an **ER signal sequence** enter. (p. 14)
+
+{{q:t5-c2-14}}
+
+The **signal-recognition particle (SRP)** recognises the signal and binds chain + ribosome. (p. 14)
+
+{{q:t5-c2-15}}
+
+SRP docks on an **SRP receptor** on the ER.
+
+The chain passes through a **protein translocator** channel. (p. 14)
+
+{{q:t5-c2-16}}
+
+**Signal peptidase** cuts off the signal; the mature protein is freed into the ER lumen.
+
+The translocator stays closed until a ribosome binds. (p. 15)
+
+{{q:t5-c2-17}}
+
+Exported RNAs also include **miRNA** and **snRNA**. (p. 10)
+
+{{q:t5-c2-18}}
+
+A signal sequence at the **N-terminus** is **cut off** afterwards. (p. 13)
+
+{{q:t5-c2-19}}
+
+An **internal** signal sequence is **retained** (kept). (p. 13)
+
+{{q:t5-c2-20}}
 
 {{q:t5-q02}}
 {{q:t5-q10}}
 
-## Vesicular transport | 2 min
-- **Exocytosis**: secretory pathway delivering molecules to the plasma membrane or outside in **secretory vesicles** (p. 19)
-- **Endocytosis**: outside material taken into vesicles → recycled or degraded by lysosomes; brings nutrients (vitamins, cholesterol, iron); **pinocytosis** = uptake of liquids (p. 19)
-- Vesicles **bud from one membrane and fuse with another**; transport is selective in content and destination (p. 20)
-- **2013 Nobel Prize** (Physiology or Medicine) for vesicle traffic: **Randy Schekman, James Rothman, Thomas Südhof** (p. 21)
-- **Three pathways** (p. 22):
-- ↳ **Secretory**: ER → Golgi → cell surface
-- ↳ **Endocytic**: plasma membrane → endosomes → lysosomes
-- ↳ **Retrieval**: returns membrane lipids and proteins to their correct place
-- ↳ Destination is set by **molecular markers** (sorting signals)
-- **Coat proteins** (p. 23): select cargo and bend membranes into vesicles
-- ↳ **COP II**: **ER → Golgi** export of new proteins
-- ↳ **COP I**: **retrograde, Golgi (cis) → ER** recycling; also intra-Golgi traffic
-- Vesicular tubular clusters move along **microtubules** from ER to Golgi; COP I vesicles return to the ER (p. 26)
-- **Trans-Golgi network** sorts: secretory proteins → secretory vesicles; lysosomal proteins → special vesicles (p. 27)
+## Vesicular transport | 5 min
+**Exocytosis**: delivery to the plasma membrane or outside, in **secretory vesicles**. (p. 19)
 
+{{q:t5-c3-01}}
+
+**Endocytosis**: outside material is taken in, then recycled or degraded.
+
+It brings nutrients (vitamins, cholesterol, iron). (p. 19)
+
+{{q:t5-c3-02}}
+
+**Pinocytosis** = uptake of **liquids**. (p. 19)
+
+{{q:t5-c3-03}}
+
+Vesicles **bud from one membrane and fuse with another**.
+
+Content and destination are selective. (p. 20)
+
+{{q:t5-c3-04}}
+
+**2013 Nobel Prize** for vesicle traffic:
+
+**Schekman, Rothman, Südhof**. (p. 21)
+
+{{q:t5-c3-05}}
+
+- **Secretory**: ER → Golgi → cell surface
+- **Endocytic**: membrane → endosomes → lysosomes (p. 22)
+
+{{q:t5-c3-06}}
+
+**Retrieval** pathway: returns lipids and proteins to their right place.
+
+**Molecular markers** (sorting signals) set destinations. (p. 22)
+
+{{q:t5-c3-07}}
+
+**Coat proteins** select cargo and bend membranes into vesicles. (p. 23)
+
+{{q:t5-c3-08}}
+
+**COP II**: **ER → Golgi** export of new proteins. (p. 23)
+
+{{q:t5-c3-09}}
+
+**COP I**: **retrograde**, Golgi → ER recycling, also within the Golgi. (p. 23)
+
+{{q:t5-c3-10}}
+
+Vesicle clusters travel along **microtubules** from ER to Golgi. (p. 26)
+
+{{q:t5-c3-11}}
+
+The **trans-Golgi network** sorts proteins into secretory vesicles or vesicles for lysosomes. (p. 27)
+
+{{q:t5-c3-12}}
 
 {{q:t5-q01}}
 {{q:t5-q09}}
 
-## Golgi apparatus · Lysosomes · Peroxisomes | 2 min
-- Stack of disc-like **cisternae**: **cis face (entry)**, **medial** cisternae, **trans face (exit)**
-- Receives proteins and lipids from the ER at the cis face → covalent modification (sugars added) in medial cisternae → sorting, packing, labelling → exit at the trans face
-- **Main site of carbohydrate synthesis and modification**, incl. **pectins and hemicellulose** (plant walls) and **glycosaminoglycans** (animal extracellular matrix)
+## Golgi apparatus · Lysosomes · Peroxisomes | 6 min
+### Golgi apparatus
 
+A stack of disc-like **cisternae**:
+
+**cis face (entry)**, **medial**, **trans face (exit)**.
+
+{{q:t5-c4-01}}
+
+Proteins arrive at cis, get **sugars added** in medial cisternae, are sorted and leave at trans.
+
+{{q:t5-c4-02}}
+
+The Golgi is the **main site of carbohydrate synthesis**: pectins and hemicellulose (plants), glycosaminoglycans (animals).
+
+{{q:t5-c4-03}}
 
 ### Lysosomes
-- Membrane organelles with **~40 types of hydrolytic enzymes** (proteases, nucleases, glycosidases, lipases, phospholipases, phosphatases, sulfatases)
-- **Acidic pH 4.5–5**, maintained by an **H⁺ pump**
-- Digest macromolecules, debris, phagocytosed microbes; produce nutrients; their material arrives via endosomes
-- Material reaches lysosomes by **endocytosis** (macromolecules), **phagocytosis** (large particles, microbes), **pinocytosis** (liquids) and **autophagy** (worn-out organelles, cytosol) (p. 30)
 
+About **40 types of hydrolytic enzymes** (proteases, nucleases, lipases and more).
+
+{{q:t5-c4-04}}
+
+Inside: **acidic pH 4.5–5**, kept by an **H⁺ pump**.
+
+{{q:t5-c4-05}}
+
+They digest macromolecules, debris and microbes, and so provide nutrients.
+
+{{q:t5-c4-06}}
+
+Material arrives by endocytosis, **phagocytosis** (large particles, microbes), pinocytosis, or **autophagy**. (p. 30)
+
+{{q:t5-c4-07}}
 
 ### Peroxisomes
-- Small, **single membrane**, **no DNA** (proteins encoded in the nucleus)
-- **Oxidative enzymes**: **catalase, urate oxidase**; major sites of O₂ use; may have lowered O₂ in primitive anaerobic cells (O₂ was toxic)
-- Detoxification in **liver and kidney**; produce **H₂O₂**, which catalase uses to oxidise alcohol, formaldehyde, formic acid; **~25 % of ethanol** is oxidised to acetaldehyde this way
-- In plants: **photorespiration** in leaves and **conversion of lipids to sugars** in germinating seeds
+
+Small, **single membrane**, **no DNA** (their proteins are coded in the nucleus).
+
+{{q:t5-c4-08}}
+
+Oxidative enzymes: **catalase** and **urate oxidase**.
+
+Major users of O₂.
+
+{{q:t5-c4-09}}
+
+They make **H₂O₂**; catalase uses it to oxidise alcohol, formaldehyde, formic acid.
+
+Detox in **liver and kidney**.
+
+{{q:t5-c4-10}}
+
+About **25 % of ethanol** is oxidised to acetaldehyde this way.
+
+{{q:t5-c4-11}}
+
+In plants: **photorespiration** in leaves and turning **lipids into sugars** in germinating seeds.
+
+{{q:t5-c4-12}}
+
+**Glycosaminoglycans** are part of the animal **extracellular matrix**.
+
+{{q:t5-c4-13}}
+
+Peroxisomes may once have lowered O₂, which was **toxic** to primitive anaerobic cells.
+
+{{q:t5-c4-14}}
 
 
-## Energy & chemiosmotic coupling · Mitochondrion structure | 3 min
-- **2nd law of thermodynamics**: systems tend toward greater **entropy**; organisms use energy (food, photons) to create order, so they need lots of **ATP** (p. 32)
-- ATP comes from two energy-converting organelles of **prokaryotic origin** (p. 33):
-- ↳ **Mitochondria**: burn nutrients → ATP by **oxidative phosphorylation**
-- ↳ **Chloroplasts**: solar energy → ATP by **photosynthesis**
-- **Chemiosmotic coupling** = ATP synthesis driven by an **H⁺ gradient** (p. 34–35):
-- ↳ **Stage 1**: high-energy electrons (from oxidised food or light-excited pigments) pass through membrane protein complexes; the released energy **pumps H⁺** → electrochemical gradient
-- ↳ **Stage 2**: H⁺ flows back through **ATP synthase** (a proton-driven turbine): **ADP + Pi → ATP**
-- **Mitochondrion** (p. 36): citric acid cycle → **NADH** → electrons flow down the electron-transport chain → finally combine with **O₂ → water**
-- **Chloroplast** (p. 37): electrons extracted from **water** in **photosystem II** → complexes pump H⁺ → **photosystem I** re-energises them with light → reduce **NADP⁺ → NADPH**
+## Energy & chemiosmotic coupling · Mitochondrion structure | 6 min
+### Energy
 
+**2nd law of thermodynamics**: systems drift toward more **entropy** (disorder).
+
+To make order, organisms need lots of **ATP**. (p. 32)
+
+{{q:t5-c5-01}}
+
+- **Mitochondria**: burn nutrients → ATP by **oxidative phosphorylation**
+- **Chloroplasts**: sunlight → ATP by **photosynthesis**
+Both have a **prokaryotic origin**. (p. 33)
+
+{{q:t5-c5-02}}
+
+**Chemiosmotic coupling** = ATP synthesis driven by an **H⁺ gradient**. (p. 34)
+
+{{q:t5-c5-03}}
+
+Stage 1: high-energy electrons pass through membrane complexes; the energy **pumps H⁺**. (p. 34)
+
+{{q:t5-c5-04}}
+
+Stage 2: H⁺ flows back through **ATP synthase** (a turbine):
+
+**ADP + Pi → ATP**. (p. 35)
+
+{{q:t5-c5-05}}
+
+In mitochondria: citric acid cycle → **NADH** → electrons run down the chain → join **O₂ → water**. (p. 36)
+
+{{q:t5-c5-06}}
+
+In chloroplasts: electrons come from **water** in **photosystem II**.
+
+**Photosystem I** re-energises them → **NADP⁺ → NADPH**. (p. 37)
+
+{{q:t5-c5-07}}
 
 ### Mitochondrion structure
-- Up to **20 % of cytoplasm volume**; hundreds per active cell; positioned by **microtubules** at sites of high energy demand (p. 38–39)
-- ATP with mitochondria is **~15× more efficient** than without (glucose → pyruvate only) (p. 38)
-- **Outer membrane** (more permeable; O₂, CO₂ pass quickly) and **inner membrane** folded into **cristae** (electron-transport chain + **ATP synthase**) (p. 41–43)
-- **Intermembrane space 20–30 nm**; **crista junctions** (p. 41)
-- Cristae greatly enlarge the area: total human cristae area ≈ **a football field** (p. 42)
-- **Matrix**: mtDNA in **nucleoids**, ribosomes, **citric acid cycle** (p. 42–43)
-- H⁺ gradient on the outer side of the inner membrane; ATP made on the matrix side (p. 43)
-- **Consequences of H⁺ pumping** (p. 44):
-- ↳ **pH gradient**: matrix ~**pH 8**, intermembrane space lower
-- ↳ **Voltage gradient (membrane potential)**: matrix negative, crista space positive
-- ↳ Together = **electrochemical gradient** (mV) → **proton-motive force** pulling H⁺ back into the matrix through ATP synthase
 
+Up to **20 % of cytoplasm volume**, hundreds per active cell.
+
+**Microtubules** place them where energy is needed. (p. 38)
+
+{{q:t5-c5-08}}
+
+With mitochondria, ATP yield is about **15×** better than from glucose → pyruvate only. (p. 38)
+
+{{q:t5-c5-09}}
+
+The **outer membrane** is quite permeable.
+
+The **inner** one folds into **cristae** with the electron chain and ATP synthase. (p. 41)
+
+{{q:t5-c5-10}}
+
+**Intermembrane space: 20–30 nm**, with **crista junctions**.
+
+Total human cristae area ≈ **a football field**. (p. 42)
+
+{{q:t5-c5-11}}
+
+**Matrix**: mtDNA in **nucleoids**, ribosomes, the **citric acid cycle**. (p. 42)
+
+{{q:t5-c5-12}}
+
+H⁺ pumping gives a **pH gradient**: the matrix is about **pH 8**, the space outside it lower. (p. 44)
+
+{{q:t5-c5-13}}
+
+It also gives a **voltage**: matrix **negative**, crista space positive. (p. 44)
+
+{{q:t5-c5-14}}
+
+pH gradient + voltage = **electrochemical gradient** = **proton-motive force**, pulling H⁺ back through ATP synthase. (p. 44)
+
+{{q:t5-c5-15}}
 
 {{q:t5-q06}}
 {{q:t5-q07}}
 
-## Chloroplast structure | 2 min
-- **Outer membrane** highly permeable; **inner** much less; inner surrounds the **stroma** (≈ matrix): enzymes, ATP made here by ATP synthase; own DNA, ribosomes, RNAs (p. 45)
-- Inner membrane **not folded**, no electron-transport chain. The ETC, light-capturing systems and ATP synthase sit in the **thylakoid membrane (third membrane system)**; thylakoids stacked into **grana** (p. 46)
-- **Two parts of photosynthesis** (p. 47):
-- ↳ **Light reactions** (photosynthetic electron transfer): PS I + PS II → **NADPH + ATP**
-- ↳ **Dark reactions** (carbon fixation): CO₂ → carbohydrates
-- Products stored as **starch** or used for ATP in mitochondria; the two organelles cooperate (p. 48)
-- **H⁺ gradient location** (p. 49): chloroplast → **inside the thylakoid** (large pH difference); mitochondrion → **crista/intermembrane space** (small pH difference). ATP made in the **stroma** / **matrix**
+## Chloroplast structure | 3 min
+**Outer membrane**: highly permeable. **Inner**: much less.
 
+The inner one surrounds the **stroma**. (p. 45)
+
+{{q:t5-c6-01}}
+
+The stroma holds enzymes, own DNA, ribosomes and RNAs. ATP is made here. (p. 45)
+
+{{q:t5-c6-02}}
+
+The inner membrane is **not folded** and has no electron chain.
+
+Those sit in the **thylakoid membrane**, a **third membrane system**. Stacks of thylakoids are **grana**. (p. 46)
+
+{{q:t5-c6-03}}
+
+**Light reactions** (PS I + PS II) make **NADPH + ATP**. (p. 47)
+
+{{q:t5-c6-04}}
+
+**Dark reactions** (carbon fixation): CO₂ → carbohydrates. (p. 47)
+
+{{q:t5-c6-05}}
+
+Products are stored as **starch** or used by mitochondria for ATP. (p. 48)
+
+{{q:t5-c6-06}}
+
+The H⁺ gradient builds:
+- chloroplast: **inside the thylakoid** (large pH difference)
+- mitochondrion: **crista space** (small difference) (p. 49)
+
+{{q:t5-c6-07}}
 
 {{q:t5-q08}}
 

@@ -152,6 +152,966 @@
         "Insects"
       ],
       "e": "Gas exchange through the epidermis. (Slides: p. 30)"
+    },
+    {
+      "id": "t10-c1-01",
+      "q": "Which organism is unicellular?",
+      "answer": "Paramecium",
+      "wrong": [
+        "Hydra",
+        "Sponge",
+        "Earthworm"
+      ],
+      "e": "A cell can be a fully self-sufficient unit. Many organisms are unicellular (Paramecium, Ceratium, Vorticella). (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-02",
+      "q": "What is true of every adult animal?",
+      "answer": "It is multicellular",
+      "wrong": [
+        "It has a heart",
+        "It has a backbone",
+        "It has lungs"
+      ],
+      "e": "Multicellular: plants, seaweeds, fungi, animals. An adult animal is always multicellular. (p. 4–6).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-03",
+      "q": "How do cells in a body differ?",
+      "answer": "In shape and function",
+      "wrong": [
+        "Only in their age",
+        "Only in their colour",
+        "They do not differ"
+      ],
+      "e": "Cells in a body are never all the same: they differ in shape and function. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-04",
+      "q": "What is a group of similar cells?",
+      "answer": "A tissue",
+      "wrong": [
+        "An organ",
+        "An organ system",
+        "A module"
+      ],
+      "e": "Cells → tissues → organs → organ systems → body. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-05",
+      "q": "Which tissue covers and lines?",
+      "answer": "Epithelial",
+      "wrong": [
+        "Connective",
+        "Muscle",
+        "Nervous"
+      ],
+      "e": "Four tissue types. Epithelial: covering and lining layers (lungs, kidney tubules, intestine). (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-06",
+      "q": "Where is simple cuboidal epithelium?",
+      "answer": "Kidney tubules",
+      "wrong": [
+        "Lungs",
+        "Intestine",
+        "Heart"
+      ],
+      "e": "Epithelium examples: simple squamous: lungs. simple cuboidal: kidney tubules. simple columnar: intestine (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-07",
+      "q": "Which epithelium lines the oesophagus?",
+      "answer": "Stratified squamous",
+      "wrong": [
+        "Simple squamous",
+        "Transitional",
+        "Simple cuboidal"
+      ],
+      "e": "stratified squamous: oesophagus. ciliated columnar: nasal passage. transitional: urinary system (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-08",
+      "q": "Which is a connective tissue?",
+      "answer": "Blood",
+      "wrong": [
+        "Neuron",
+        "Cardiac muscle",
+        "Skin lining"
+      ],
+      "e": "Connective: ligaments, tendons, adipose tissue, cartilage, bone, blood. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-09",
+      "q": "Which is NOT a muscle type?",
+      "answer": "Adipose",
+      "wrong": [
+        "Skeletal",
+        "Smooth",
+        "Cardiac"
+      ],
+      "e": "Muscle (movement): skeletal, smooth, cardiac. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-10",
+      "q": "What does nervous tissue do?",
+      "answer": "Transfers information",
+      "wrong": [
+        "Stores body fat",
+        "Moves the bones",
+        "Digests the food"
+      ],
+      "e": "Nervous tissue transfers information. Neurons can be unipolar, bipolar, pseudounipolar, multipolar. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-11",
+      "q": "Which is a unitary organism?",
+      "answer": "Zebra",
+      "wrong": [
+        "Coral",
+        "Sponge",
+        "A coral colony"
+      ],
+      "e": "Unitary vs modular. Unitary: the body is clearly defined (snail, fish, zebra).",
+      "m": true
+    },
+    {
+      "id": "t10-c1-12",
+      "q": "Which are modular organisms?",
+      "answer": "Sponges and corals",
+      "wrong": [
+        "Fish and beetles",
+        "Snails and zebras",
+        "Birds and mammals"
+      ],
+      "e": "Modular: made of partly independent modules forming a colony (sponges, corals).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-01",
+      "q": "Which can regrow a head?",
+      "answer": "Planarian flatworm",
+      "wrong": [
+        "A ground beetle",
+        "A plains zebra",
+        "A river crayfish"
+      ],
+      "e": "Asexual, from part of a parent: modules split off, or strong regeneration (Hydra, planarians regrowing heads). (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-02",
+      "q": "What is a fertilised egg called?",
+      "answer": "Zygote",
+      "wrong": [
+        "Morula",
+        "Gastrula",
+        "Blastula"
+      ],
+      "e": "Or from one cell, usually a fertilised egg (zygote). The first stages are always alike. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-03",
+      "q": "What comes after the morula?",
+      "answer": "Blastula",
+      "wrong": [
+        "Gastrula",
+        "Zygote",
+        "Larva"
+      ],
+      "e": "Order: zygote → morula → blastula → gastrula (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-04",
+      "q": "Which is the middle germ layer?",
+      "answer": "Mesoderm",
+      "wrong": [
+        "Ectoderm",
+        "Endoderm",
+        "Epidermis"
+      ],
+      "e": "3 germ layers: ectoderm, endoderm, mesoderm, visible early (gastrulation). (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-05",
+      "q": "How many cell layers does Hydra have?",
+      "answer": "Two",
+      "wrong": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "e": "Hydra stays at the gastrula level: only two cell layers and one opening, the mouth. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-06",
+      "q": "From how many germ layers is a jellyfish built?",
+      "answer": "Two",
+      "wrong": [
+        "Three",
+        "One",
+        "Four"
+      ],
+      "e": "Jellyfish have more layers, but from only two germ layers (ectoderm, endoderm). (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-07",
+      "q": "What are flatworms?",
+      "answer": "Acoelomate",
+      "wrong": [
+        "Coelomate",
+        "Pseudocoelomate",
+        "Modular"
+      ],
+      "e": "Flatworms = acoelomate: no body cavity; mesoderm fills the space. (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-08",
+      "q": "Which group is pseudocoelomate?",
+      "answer": "Roundworms",
+      "wrong": [
+        "Flatworms",
+        "Earthworms",
+        "Jellyfish"
+      ],
+      "e": "Roundworms = pseudocoelomate: a cavity between gut and muscle. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-09",
+      "q": "Which has a true coelom?",
+      "answer": "Earthworm",
+      "wrong": [
+        "Planarian",
+        "Roundworm",
+        "Hydra"
+      ],
+      "e": "Earthworms (annelids) = coelomate: a true coelom lined by mesoderm on both sides. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-10",
+      "q": "Which animal is radially symmetrical?",
+      "answer": "Sea anemone",
+      "wrong": [
+        "Crayfish",
+        "Dog",
+        "Fish"
+      ],
+      "e": "Radial symmetry: several planes (sea anemone). Bilateral: one plane (crayfish). (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-01",
+      "q": "What is new at body level?",
+      "answer": "Processes split into organ systems",
+      "wrong": [
+        "A completely new kind of chemistry",
+        "No more need for any oxygen intake",
+        "The body no longer works with cells"
+      ],
+      "e": "Body biochemistry is like in the cell; the difference is that processes are spread into organ systems. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-02",
+      "q": "Which function exchanges gases?",
+      "answer": "Respiration",
+      "wrong": [
+        "Circulation",
+        "Excretion",
+        "Digestion"
+      ],
+      "e": "Digestion: food intake and uptake. Respiration: O₂ in, CO₂ out. Circulation: transport (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-03",
+      "q": "What does excretion do?",
+      "answer": "Removes harmful substances",
+      "wrong": [
+        "Takes in food",
+        "Carries oxygen",
+        "Makes new individuals"
+      ],
+      "e": "Excretion: removing unneeded or harmful substances. Reproduction: new individuals (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-04",
+      "q": "Who needs reproduction to survive?",
+      "answer": "The population",
+      "wrong": [
+        "The individual",
+        "Each organ",
+        "Each cell"
+      ],
+      "e": "Reproduction is not needed for the individual's survival, but for the population's. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-05",
+      "q": "Which function integrates the others?",
+      "answer": "Information transfer",
+      "wrong": [
+        "The movement system",
+        "The excretion system",
+        "The support skeleton"
+      ],
+      "e": "Information transfer: integrates all other functions. Movement, support, skin border, glands (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-06",
+      "q": "Whom does an organ system's job serve?",
+      "answer": "The whole body",
+      "wrong": [
+        "Only itself",
+        "Only the brain",
+        "Only the gut"
+      ],
+      "e": "Every tissue needs all functions; a system's own job serves the body as a whole. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-07",
+      "q": "How does an earthworm breathe?",
+      "answer": "Through its skin",
+      "wrong": [
+        "With gills",
+        "With lungs",
+        "With tracheae"
+      ],
+      "e": "Respiration systems. Planarians and earthworms have no respiratory system: gases pass through the epidermis. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-08",
+      "q": "What acts as gills in Alitta virens?",
+      "answer": "Parapodia",
+      "wrong": [
+        "Spiracles",
+        "Air sacs",
+        "Antennae"
+      ],
+      "e": "Gills (in water): sea annelid Alitta virens: parapodia act as gills. water flea: gills on the legs (p. 31–32).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-09",
+      "q": "Which group has very well-developed gills?",
+      "answer": "Cephalopods",
+      "wrong": [
+        "Insects",
+        "Birds",
+        "Earthworms"
+      ],
+      "e": "Crayfish, mussels, nudibranch snails and cephalopods have gills. Cephalopod gills are \"perfect\". (p. 33–37).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-10",
+      "q": "How does blood flow in fish gills?",
+      "answer": "Opposite to the water",
+      "wrong": [
+        "With the water",
+        "Not at all",
+        "In circles only"
+      ],
+      "e": "Fish gills: water flows over the filaments, blood flows the opposite way. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-11",
+      "q": "Which animals have air sacs with lungs?",
+      "answer": "Birds",
+      "wrong": [
+        "Amphibians",
+        "Fish",
+        "Lizards"
+      ],
+      "e": "Lung surface increases: salamander → lizard → primate. Birds have lungs + air sacs. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-12",
+      "q": "How does air enter an insect?",
+      "answer": "Through spiracles",
+      "wrong": [
+        "Through gills",
+        "Through lungs",
+        "Through the mouth only"
+      ],
+      "e": "Insects: tracheae and tracheoles (air tubes) open through spiracles; also air sacs. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-13",
+      "q": "What do mayfly larvae use?",
+      "answer": "Tracheal gills",
+      "wrong": [
+        "Lungs",
+        "Parapodia",
+        "Skin only"
+      ],
+      "e": "Aquatic insect larvae (e.g. mayfly) use tracheal gills. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-14",
+      "q": "What is unusual in bloodworms?",
+      "answer": "They have haemoglobin",
+      "wrong": [
+        "They have lungs",
+        "They have bones",
+        "They have a closed brain"
+      ],
+      "e": "Chironomid larvae (bloodworms) contain haemoglobin, unusual in insects. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-01",
+      "q": "What is the fluid in an open system?",
+      "answer": "Haemolymph",
+      "wrong": [
+        "Blood",
+        "Lymph only",
+        "Bile"
+      ],
+      "e": "Body fluid is haemolymph (open system) or blood + lymph (closed system). (p. 46).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-02",
+      "q": "How does fluid return to the heart?",
+      "answer": "Through ostia",
+      "wrong": [
+        "Through veins only",
+        "Through spiracles",
+        "Through tubules"
+      ],
+      "e": "Open: the heart pumps into sinuses around organs; fluid returns through ostia. (p. 46).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-03",
+      "q": "Which has an open circulation?",
+      "answer": "Insects",
+      "wrong": [
+        "Earthworms",
+        "Squid",
+        "Mammals"
+      ],
+      "e": "Open systems: insects, crustaceans, mussels. (p. 47–49).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-04",
+      "q": "Which has a closed circulation?",
+      "answer": "Earthworm",
+      "wrong": [
+        "Mussel",
+        "Crayfish",
+        "Water flea"
+      ],
+      "e": "Closed: blood stays in vessels: annelids, cephalopods, vertebrates. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-05",
+      "q": "What comes after a capillary?",
+      "answer": "Venule",
+      "wrong": [
+        "Arteriole",
+        "Artery",
+        "Heart"
+      ],
+      "e": "Capillary bed: artery → arteriole → capillary → venule → vein. Precapillary sphincters control entry. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-06",
+      "q": "What pushes fluid out of capillaries?",
+      "answer": "Blood pressure",
+      "wrong": [
+        "Osmotic attraction",
+        "Muscle ostia",
+        "Gravity only"
+      ],
+      "e": "Fluid is pushed out by blood pressure at the arterial end and returns by osmosis at the venous end. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-07",
+      "q": "How many chambers do fish hearts have?",
+      "answer": "2",
+      "wrong": [
+        "3",
+        "4",
+        "1"
+      ],
+      "e": "Fish: single loop, 1 atrium + 1 ventricle. (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-08",
+      "q": "What does a lungfish use besides gills?",
+      "answer": "A lung",
+      "wrong": [
+        "Tracheae",
+        "Air sacs",
+        "Parapodia"
+      ],
+      "e": "Lungfish: gills + lung, partly divided heart, some mixing. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-09",
+      "q": "Where does amphibian blood mix?",
+      "answer": "In the single ventricle",
+      "wrong": [
+        "In both of the atria",
+        "Inside the lung tissue",
+        "It never mixes at all"
+      ],
+      "e": "Amphibians: 2 atria + 1 ventricle, double loop, blood mixed. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-10",
+      "q": "What do most reptiles have in the ventricle?",
+      "answer": "A partial septum",
+      "wrong": [
+        "A full wall",
+        "No wall at all",
+        "Two valves only"
+      ],
+      "e": "Most reptiles: like amphibians but with a partial septum. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-11",
+      "q": "Which has no blood mixing?",
+      "answer": "Birds",
+      "wrong": [
+        "Frogs",
+        "Lizards",
+        "Lungfish"
+      ],
+      "e": "Crocodilians, birds, mammals: 2 atria + 2 ventricles completely divided, no mixing. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-12",
+      "q": "Which are red blood cells?",
+      "answer": "Erythrocytes",
+      "wrong": [
+        "Leukocytes",
+        "Platelets",
+        "Lymphocytes"
+      ],
+      "e": "Blood cells: erythrocytes (red), leukocytes (white) and platelets. (p. 57).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-13",
+      "q": "Which is a white blood cell?",
+      "answer": "Neutrophil",
+      "wrong": [
+        "Platelet",
+        "Erythrocyte",
+        "Neuron"
+      ],
+      "e": "Leukocytes: monocyte, lymphocyte, neutrophil, eosinophil, basophil. (p. 57). Red cells are biconcave discs. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-14",
+      "q": "What binds O₂ in haemoglobin?",
+      "answer": "Iron",
+      "wrong": [
+        "Copper",
+        "Magnesium",
+        "Calcium"
+      ],
+      "e": "Haemoglobin: 2 α + 2 β chains, each with a heme holding iron, which binds O₂. (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-01",
+      "q": "What is part of the vertebrate system?",
+      "answer": "Spinal cord",
+      "wrong": [
+        "Nerve net",
+        "Ventral ganglia only",
+        "Nerve ring only"
+      ],
+      "e": "Nervous systems. Vertebrates have a brain, spinal cord and cranial and peripheral nerves. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-02",
+      "q": "Where does an impulse arrive first?",
+      "answer": "Dendrites",
+      "wrong": [
+        "Axon end",
+        "Nucleus",
+        "Muscle"
+      ],
+      "e": "Neuron: dendrites → cell body → axon. Impulses travel that way. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-03",
+      "q": "What does Hydra have?",
+      "answer": "A nerve net",
+      "wrong": [
+        "A brain",
+        "A spinal cord",
+        "A giant axon"
+      ],
+      "e": "Cnidarians (Hydra): nerve net. Flatworms: simple brain and nerve cords. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-04",
+      "q": "Where is the insect nerve cord?",
+      "answer": "On the belly side",
+      "wrong": [
+        "On the back side",
+        "In the head only",
+        "Around the mouth only"
+      ],
+      "e": "Earthworm: central system with ventral cord. Insect: brain and ventral nerve cord with ganglia. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-05",
+      "q": "Which animal has radial nerves?",
+      "answer": "Sea star",
+      "wrong": [
+        "Squid",
+        "Insect",
+        "Earthworm"
+      ],
+      "e": "Squid: brain and a giant axon. Sea star: radial nerves and a nerve ring. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-06",
+      "q": "What do digestive glands make?",
+      "answer": "Enzymes",
+      "wrong": [
+        "Oxygen",
+        "Haemoglobin",
+        "Neurons"
+      ],
+      "e": "Digestion. Digestion = intake, transformation, absorption, using a cavity or tract and glands making enzymes. (p. 63).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-07",
+      "q": "How many openings does this cavity have?",
+      "answer": "One",
+      "wrong": [
+        "Two",
+        "Three",
+        "None"
+      ],
+      "e": "Gastrovascular cavity: one opening = mouth and anus (Hydra, flatworms). (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-08",
+      "q": "What is the middle part of an insect gut?",
+      "answer": "Midgut",
+      "wrong": [
+        "Foregut",
+        "Hindgut",
+        "Cloaca"
+      ],
+      "e": "Insects: foregut → midgut → hindgut → anus. (p. 65).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-09",
+      "q": "What are Malpighian tubules for?",
+      "answer": "Excretion",
+      "wrong": [
+        "Breathing",
+        "Circulation",
+        "Reproduction"
+      ],
+      "e": "Malpighian tubules (excretory) join at the midgut/hindgut border. (p. 65).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-10",
+      "q": "Which animal has a hepatopancreas in this list?",
+      "answer": "Crayfish",
+      "wrong": [
+        "Hen",
+        "Shark",
+        "Cow"
+      ],
+      "e": "Crayfish: stomach, hepatopancreas, intestine. Spider: sucking stomach, diverticula, also Malpighian tubules. (p. 66–67).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-11",
+      "q": "What follows the stomach?",
+      "answer": "Small intestine",
+      "wrong": [
+        "Large intestine",
+        "Gullet",
+        "Anus"
+      ],
+      "e": "Advanced tract: mouth → gullet → stomach → small intestine → large intestine → anus, with liver. (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-12",
+      "q": "Which group has a crystalline style?",
+      "answer": "Bivalves",
+      "wrong": [
+        "Birds",
+        "Insects",
+        "Sharks"
+      ],
+      "e": "Bivalve molluscs have a stomach with a gastric shield and a crystalline style. (p. 69).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-13",
+      "q": "Which two are typical of birds?",
+      "answer": "Crop and gizzard",
+      "wrong": [
+        "Rumen and omasum",
+        "Spiracles and ostia",
+        "Parapodia and gills"
+      ],
+      "e": "Vertebrates: cloaca (non-mammals), crop and gizzard (birds), caecum. (p. 70).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-14",
+      "q": "What are pyloric caeca for?",
+      "answer": "Food absorption",
+      "wrong": [
+        "Breathing",
+        "Storing bile",
+        "Making blood"
+      ],
+      "e": "Caecum = a side section of the gut. Trout have many pyloric caeca for food absorption. (p. 71).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-15",
+      "q": "How many caeca does a hen have?",
+      "answer": "Two",
+      "wrong": [
+        "One",
+        "Four",
+        "None"
+      ],
+      "e": "Hen: oesophagus → crop → proventriculus → gizzard → intestine, two caeca, cloaca. (p. 72).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-16",
+      "q": "Where is bile made?",
+      "answer": "In the liver",
+      "wrong": [
+        "In the gall bladder",
+        "In the pancreas",
+        "In the spleen"
+      ],
+      "e": "Liver = the biochemical factory of the body. The gall bladder stores and concentrates bile. (p. 73).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-17",
+      "q": "What is the first part?",
+      "answer": "Rumen",
+      "wrong": [
+        "Reticulum",
+        "Omasum",
+        "Abomasum"
+      ],
+      "e": "Ruminant stomach, 4 parts: rumen, reticulum, omasum, abomasum. (p. 74).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-18",
+      "q": "What do microbes digest for termites?",
+      "answer": "Cellulose",
+      "wrong": [
+        "Bile",
+        "Iron",
+        "Chitin"
+      ],
+      "e": "Symbiotic microorganisms: E. coli in the human gut; in ruminants and termites they digest cellulose. (p. 75).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-11",
+      "q": "Which forms during gastrulation?",
+      "answer": "Archenteron",
+      "wrong": [
+        "Zygote",
+        "Pyloric caeca",
+        "Spiracle"
+      ],
+      "e": "Gastrulation forms the blastopore and archenteron. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-12",
+      "q": "Which appears after gastrulation?",
+      "answer": "Notochord",
+      "wrong": [
+        "Zygote",
+        "Morula",
+        "Blastula"
+      ],
+      "e": "Later come the neural tube, notochord, somites and coelom. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-13",
+      "q": "What lies between Hydra's two layers?",
+      "answer": "Mesoglea",
+      "wrong": [
+        "Mesoderm",
+        "Coelom",
+        "Cartilage"
+      ],
+      "e": "Hydra has mesoglea between its two cell layers. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t10-c2-14",
+      "q": "Which side is ventral?",
+      "answer": "Belly side",
+      "wrong": [
+        "Back side",
+        "Front end",
+        "Rear end"
+      ],
+      "e": "Bilateral sides: anterior/posterior (front/back end), dorsal/ventral (back/belly). (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t10-c3-15",
+      "q": "Which is part of the dog airway?",
+      "answer": "Larynx",
+      "wrong": [
+        "Spiracle",
+        "Ostium",
+        "Gizzard"
+      ],
+      "e": "Dog airway: nasal cavity, larynx, trachea, lung lobes, diaphragm. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-15",
+      "q": "What is the earthworm's main heart?",
+      "answer": "The dorsal vessel",
+      "wrong": [
+        "The ventral vessel",
+        "The ostia",
+        "The sinuses"
+      ],
+      "e": "Earthworm: the dorsal vessel is the main heart. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-16",
+      "q": "What is the insect heart like?",
+      "answer": "A dorsal tube",
+      "wrong": [
+        "Four chambers",
+        "A ventral sac",
+        "A ring"
+      ],
+      "e": "Insects have a tubular dorsal heart. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-17",
+      "q": "What do reptiles have two of?",
+      "answer": "Aortic arches",
+      "wrong": [
+        "Spinal cords",
+        "Gall bladders",
+        "Diaphragms"
+      ],
+      "e": "Reptiles have right and left aortic arches. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-18",
+      "q": "What are the two circuits called?",
+      "answer": "Pulmonary and systemic",
+      "wrong": [
+        "Open and closed",
+        "Arterial and lymph",
+        "Dorsal and radial"
+      ],
+      "e": "The double loop is pulmonary + systemic. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t10-c4-19",
+      "q": "What is the heme group chemically?",
+      "answer": "Fe-protoporphyrin IX",
+      "wrong": [
+        "A copper sugar",
+        "A calcium salt",
+        "A fatty acid"
+      ],
+      "e": "The heme in haemoglobin is Fe-protoporphyrin IX. (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-19",
+      "q": "Which is a peripheral nerve?",
+      "answer": "Sciatic",
+      "wrong": [
+        "Spinal cord",
+        "Brain",
+        "Nerve net"
+      ],
+      "e": "Named peripheral nerves: radial, ulnar, sciatic, tibial, intercostal. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t10-c5-20",
+      "q": "Which is part of the gut?",
+      "answer": "Duodenum",
+      "wrong": [
+        "Trachea",
+        "Larynx",
+        "Notochord"
+      ],
+      "e": "Vertebrate guts also include the duodenum and rectum. (p. 70–72).",
+      "m": true
     }
   ],
   "vocab": [

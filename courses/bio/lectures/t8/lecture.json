@@ -152,6 +152,666 @@
         "C3 plants"
       ],
       "e": "C4 plants of hot, dry climates. (Slides: p. 57)"
+    },
+    {
+      "id": "t8-c1-01",
+      "q": "Which raw materials are used?",
+      "answer": "H₂O and CO₂",
+      "wrong": [
+        "O₂ and glucose",
+        "N₂ and H₂O",
+        "CO₂ and O₂"
+      ],
+      "e": "Photosynthesis is done by autotrophic organisms: light energy → chemical energy, building organic compounds from H₂O and CO₂. (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-02",
+      "q": "How many CO₂ make one glucose?",
+      "answer": "6",
+      "wrong": [
+        "12",
+        "3",
+        "1"
+      ],
+      "e": "Equation: 6 CO₂ + 12 H₂O + light energy → C₆H₁₂O₆ + 6 O₂ + 6 H₂O (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-03",
+      "q": "What are stomata surrounded by?",
+      "answer": "Guard cells",
+      "wrong": [
+        "Palisade cells",
+        "Veins",
+        "Root hairs"
+      ],
+      "e": "A leaf: epidermis, palisade and spongy mesophyll, veins, air spaces. The lower epidermis has stomata with guard cells. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-04",
+      "q": "What are stacks of thylakoids?",
+      "answer": "Grana",
+      "wrong": [
+        "Stroma",
+        "Cristae",
+        "Stomata"
+      ],
+      "e": "Chloroplast: outer + inner membrane, stroma, thylakoids. Stacks of thylakoids = grana. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-05",
+      "q": "What do light reactions release?",
+      "answer": "O₂",
+      "wrong": [
+        "CO₂",
+        "Glucose",
+        "N₂"
+      ],
+      "e": "Light reactions: in thylakoids, use H₂O and light, release O₂, make ATP + NADPH. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-06",
+      "q": "Where is the Calvin cycle?",
+      "answer": "Stroma",
+      "wrong": [
+        "Thylakoid",
+        "Matrix",
+        "Cytosol"
+      ],
+      "e": "Calvin cycle: in the stroma, uses CO₂, ATP, NADPH, makes sugar. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-07",
+      "q": "What is the by-product of light reactions?",
+      "answer": "O₂",
+      "wrong": [
+        "CO₂",
+        "Starch",
+        "NADPH"
+      ],
+      "e": "Light-dependent reactions. These primary processes need light. O₂ is released as a by-product. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-08",
+      "q": "What is a particle of light called?",
+      "answer": "Photon",
+      "wrong": [
+        "Proton",
+        "Electron",
+        "Neutron"
+      ],
+      "e": "Light has a dual nature: electromagnetic wave and particle (photon). (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-09",
+      "q": "What is the range of PhAR?",
+      "answer": "400–750 nm",
+      "wrong": [
+        "100–300 nm",
+        "750–1200 nm",
+        "10–50 nm"
+      ],
+      "e": "PhAR (photosynthetically active radiation) = 400–750 nm. (p. 8). Shorter wavelength = higher energy. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-10",
+      "q": "Which colours does chlorophyll absorb strongly?",
+      "answer": "Blue and red",
+      "wrong": [
+        "Green and yellow",
+        "Only green",
+        "Only infrared"
+      ],
+      "e": "Pigments that absorb light: chlorophylls, carotenoids, phycobilins. Chlorophyll a and b absorb strongly in blue and red. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-11",
+      "q": "What does light do to a pigment electron?",
+      "answer": "Raises its energy level",
+      "wrong": [
+        "Destroys it",
+        "Turns it into a proton",
+        "Slows it down"
+      ],
+      "e": "Light excites a pigment electron to a higher energy level. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-12",
+      "q": "Emitting light again is called what?",
+      "answer": "Fluorescence",
+      "wrong": [
+        "Photolysis",
+        "Respiration",
+        "Phosphorylation"
+      ],
+      "e": "An excited molecule can lose energy as: kinetic energy, light (fluorescence) or heat. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-13",
+      "q": "What is charge separation?",
+      "answer": "Loss of the electron",
+      "wrong": [
+        "Loss of heat",
+        "Transfer by resonance",
+        "Splitting of water"
+      ],
+      "e": "It can also pass energy to another pigment (resonance), or lose the electron = charge separation. (p. 13–14).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-14",
+      "q": "What does the antenna complex do?",
+      "answer": "Passes energy to chlorophyll a",
+      "wrong": [
+        "Splits water into oxygen gas",
+        "Fixes CO₂ into simple sugar",
+        "Makes ATP out of ADP and Pi"
+      ],
+      "e": "Photosystems = pigment–protein complexes. The light-harvesting complex (LHC), or antenna, funnels energy to chlorophyll a. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-15",
+      "q": "What sits in the reaction centre?",
+      "answer": "Chlorophyll a",
+      "wrong": [
+        "Carotene",
+        "RuBisCO",
+        "Phycobilin"
+      ],
+      "e": "The reaction centre: chlorophyll a does charge separation and gives an electron to the primary acceptor. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-16",
+      "q": "What is the reaction centre of photosystem II?",
+      "answer": "P680",
+      "wrong": [
+        "P700",
+        "P750",
+        "P400"
+      ],
+      "e": "Photosystem I: 700 nm (P700). Photosystem II: 680 nm (P680) (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-01",
+      "q": "What is P700 after losing an electron?",
+      "answer": "P700⁺",
+      "wrong": [
+        "P700∗",
+        "P680",
+        "P700⁻"
+      ],
+      "e": "Photosystem I. P700 is excited → P700∗ → gives away an electron → P700⁺. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-02",
+      "q": "What comes after A0?",
+      "answer": "A1",
+      "wrong": [
+        "Ferredoxin",
+        "Plastocyanin",
+        "NADP⁺"
+      ],
+      "e": "Path, part 1: P700∗ → A0 → A1 → Fe–S → ferredoxin (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-03",
+      "q": "What is the end product of this path?",
+      "answer": "NADPH",
+      "wrong": [
+        "ATP",
+        "O₂",
+        "NADH"
+      ],
+      "e": "Path, part 2: ferredoxin → ferredoxin-NADP⁺ reductase → NADPH + H⁺ (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-04",
+      "q": "Who refills photosystem I?",
+      "answer": "Photosystem II",
+      "wrong": [
+        "Water directly",
+        "The Calvin cycle",
+        "NADPH"
+      ],
+      "e": "PSI is now missing an electron. PSII supplies it. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-05",
+      "q": "What first takes the electron from P680∗?",
+      "answer": "Pheophytin",
+      "wrong": [
+        "Plastocyanin",
+        "Ferredoxin",
+        "A0"
+      ],
+      "e": "Photosystem II. Path, part 1: P680∗ → pheophytin → plastoquinone QA → QB (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-06",
+      "q": "What hands the electron to P700⁺?",
+      "answer": "Plastocyanin",
+      "wrong": [
+        "Ferredoxin",
+        "Pheophytin",
+        "Water"
+      ],
+      "e": "Path, part 2: → cytochrome b6/f → plastocyanin → P700⁺ (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-07",
+      "q": "Where is water split?",
+      "answer": "Oxygen-evolving complex",
+      "wrong": [
+        "Stromal enzyme group",
+        "Cytochrome b6/f",
+        "ATP synthase head"
+      ],
+      "e": "PSII is refilled by water photolysis at the oxygen-evolving complex (OEC). (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-08",
+      "q": "Where does the released O₂ come from?",
+      "answer": "Water",
+      "wrong": [
+        "CO₂",
+        "Glucose",
+        "NADPH"
+      ],
+      "e": "2 H₂O → 4 H⁺ + 4 e⁻ + O₂ (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-09",
+      "q": "What does photophosphorylation make?",
+      "answer": "ATP",
+      "wrong": [
+        "NADPH",
+        "Sugar",
+        "Water"
+      ],
+      "e": "Photophosphorylation. Photophosphorylation = light-driven ATP synthesis. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-10",
+      "q": "Where is H⁺ concentration high?",
+      "answer": "Inside the thylakoid",
+      "wrong": [
+        "In the stroma",
+        "In the cytosol",
+        "In the vacuole"
+      ],
+      "e": "H⁺ is pumped into the thylakoid. ATP synthase uses the gradient, making ATP in the stroma. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-11",
+      "q": "Which flow is the Z-scheme?",
+      "answer": "Non-cyclic",
+      "wrong": [
+        "Cyclic",
+        "Both of them",
+        "Neither one"
+      ],
+      "e": "Non-cyclic flow (Z-scheme): both photosystems, makes NADPH and ATP. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-12",
+      "q": "Where do cyclic electrons return to?",
+      "answer": "P700",
+      "wrong": [
+        "P680",
+        "NADP⁺",
+        "Water"
+      ],
+      "e": "Cyclic flow: electrons go from ferredoxin back to cytochrome b6/f → plastocyanin → P700. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t8-c2-13",
+      "q": "What does cyclic flow make?",
+      "answer": "Only ATP",
+      "wrong": [
+        "Only NADPH",
+        "ATP and NADPH",
+        "O₂ and NADPH"
+      ],
+      "e": "Cyclic flow makes only ATP, no NADPH, and uses only PSI. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-01",
+      "q": "What powers the Calvin cycle?",
+      "answer": "ATP and NADPH",
+      "wrong": [
+        "Light directly",
+        "NADH and O₂",
+        "Heat"
+      ],
+      "e": "The Calvin cycle is in the stroma, doesn't need light directly, and fixes CO₂ using ATP and NADPH. (p. 45).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-02",
+      "q": "How many CO₂ are needed for one G3P?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "6",
+        "9"
+      ],
+      "e": "For 1 G3P out: 3 CO₂ in, using 9 ATP + 6 NADPH. (p. 46).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-03",
+      "q": "Which enzyme fixes CO₂?",
+      "answer": "RuBisCO",
+      "wrong": [
+        "ATP synthase",
+        "PEP carboxylase",
+        "Catalase"
+      ],
+      "e": "Carbon fixation: CO₂ + RuBP (5C) → unstable 6C → 2 × 3-phosphoglycerate (3C). Enzyme: RuBisCO. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-04",
+      "q": "What does step 1 of reduction use?",
+      "answer": "ATP",
+      "wrong": [
+        "NADPH",
+        "CO₂",
+        "O₂"
+      ],
+      "e": "Reduction, step 1: 3-phosphoglycerate + ATP → 1,3-bisphosphoglycerate. (p. 48).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-05",
+      "q": "What is made in step 2?",
+      "answer": "G3P",
+      "wrong": [
+        "RuBP",
+        "Malate",
+        "Pyruvate"
+      ],
+      "e": "Step 2: 1,3-bisphosphoglycerate + NADPH → glyceraldehyde-3-phosphate (G3P). (p. 49).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-06",
+      "q": "Which molecule leaves the cycle?",
+      "answer": "G3P",
+      "wrong": [
+        "RuBP",
+        "CO₂",
+        "Oxaloacetate"
+      ],
+      "e": "One G3P leaves the cycle → glucose and other compounds. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-07",
+      "q": "What is rebuilt in regeneration?",
+      "answer": "RuBP",
+      "wrong": [
+        "G3P",
+        "RuBisCO",
+        "NADPH"
+      ],
+      "e": "Regeneration: 5 G3P → 3 RuBP, using ATP. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-08",
+      "q": "What is the first product in C3 plants?",
+      "answer": "A 3-carbon compound",
+      "wrong": [
+        "A 4-carbon compound",
+        "A 6-carbon sugar",
+        "Malic acid"
+      ],
+      "e": "C3 plants. The first product is a 3C compound. These are usually temperate plants. (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-09",
+      "q": "What happens with closed stomata?",
+      "answer": "O₂ rises and CO₂ falls",
+      "wrong": [
+        "CO₂ rises and O₂ falls",
+        "Water is lost faster",
+        "Nothing changes"
+      ],
+      "e": "In drought and heat: open stomata → water loss; closed stomata → O₂ rises, CO₂ falls, and the cycle slows. (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-10",
+      "q": "What can RuBisCO bind?",
+      "answer": "Both CO₂ and O₂",
+      "wrong": [
+        "Only the CO₂ gas",
+        "Only the O₂ gas",
+        "Only the N₂ gas"
+      ],
+      "e": "RuBisCO & photorespiration. RuBisCO can be up to 50 % of leaf protein. It binds both CO₂ and O₂, ratio 4 : 1. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-11",
+      "q": "What favours photorespiration?",
+      "answer": "Low CO₂ and high O₂",
+      "wrong": [
+        "High CO₂ and low O₂",
+        "Darkness and cold",
+        "Plenty of water"
+      ],
+      "e": "Low CO₂ + high O₂ → photorespiration. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-12",
+      "q": "Which 2-carbon product appears?",
+      "answer": "2-phosphoglycolate",
+      "wrong": [
+        "Oxaloacetate acid",
+        "Glyceraldehyde",
+        "Phosphopyruvate"
+      ],
+      "e": "In photorespiration: O₂ + RuBP → 3-phosphoglycerate (3C) + 2-phosphoglycolate (2C). (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-13",
+      "q": "Which three organelles recycle it?",
+      "answer": "Chloroplast, peroxisome, mitochondrion",
+      "wrong": [
+        "Endoplasmic reticulum, Golgi, lysosome",
+        "Nucleus, rough ER, central vacuole",
+        "Chloroplast, Golgi apparatus, nucleus"
+      ],
+      "e": "It is recycled via chloroplast → peroxisome → mitochondrion, releasing CO₂ and NH₃. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-14",
+      "q": "What is a benefit of photorespiration?",
+      "answer": "It protects against damage",
+      "wrong": [
+        "It saves a lot of ATP",
+        "It makes extra sugar",
+        "It saves leaf water"
+      ],
+      "e": "It costs ATP, but protects against photo-oxidation and free radicals. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-15",
+      "q": "What do C4 and CAM avoid?",
+      "answer": "Photorespiration",
+      "wrong": [
+        "Photosynthesis",
+        "The Calvin cycle",
+        "Transpiration entirely"
+      ],
+      "e": "C4 and CAM are adaptations to drought and heat that avoid photorespiration. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-01",
+      "q": "Which is a C4 plant?",
+      "answer": "Maize",
+      "wrong": [
+        "Wheat",
+        "Cactus",
+        "Rice"
+      ],
+      "e": "C4 plants. Hot, dry climates: sugar cane, maize. They have Kranz anatomy: bundle-sheath cells ringing the veins. (p. 57).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-02",
+      "q": "Where is the Calvin cycle in C4 plants?",
+      "answer": "Bundle-sheath cells",
+      "wrong": [
+        "Mesophyll cells",
+        "Guard cells",
+        "Epidermis"
+      ],
+      "e": "In C4 plants the steps are separated in space: uptake in mesophyll, Calvin cycle in bundle-sheath cells. (p. 57).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-03",
+      "q": "Which enzyme first fixes CO₂ in C4 plants?",
+      "answer": "PEP carboxylase",
+      "wrong": [
+        "RuBisCO",
+        "ATP synthase",
+        "A dehydrogenase"
+      ],
+      "e": "Mesophyll: PEP carboxylase fixes CO₂ to PEP → oxaloacetate (4C) → malate. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-04",
+      "q": "What does malate release for Calvin?",
+      "answer": "CO₂",
+      "wrong": [
+        "O₂",
+        "ATP",
+        "NADPH"
+      ],
+      "e": "Bundle sheath: malate → pyruvate + CO₂. CO₂ enters the Calvin cycle. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-05",
+      "q": "What is needed to rebuild PEP in C4?",
+      "answer": "ATP",
+      "wrong": [
+        "Light only",
+        "Oxygen",
+        "Starch"
+      ],
+      "e": "Pyruvate returns to the mesophyll, and PEP is regenerated using ATP. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-06",
+      "q": "How do CAM plants separate the steps?",
+      "answer": "In time",
+      "wrong": [
+        "In two cell types",
+        "In two leaves",
+        "Not at all"
+      ],
+      "e": "CAM plants. CAM = crassulacean acid metabolism, in succulents. The steps are separated in time. (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-07",
+      "q": "When are CAM stomata open?",
+      "answer": "At night",
+      "wrong": [
+        "At noon",
+        "All day",
+        "Never"
+      ],
+      "e": "Night: stomata open, CO₂ → oxaloacetate → malate, stored in the vacuole. PEP comes from starch. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t8-c4-08",
+      "q": "Why close stomata in the day?",
+      "answer": "To prevent water loss",
+      "wrong": [
+        "To keep O₂ out",
+        "To stop light entering",
+        "To cool the roots"
+      ],
+      "e": "Day: stomata closed to save water. Malate releases CO₂ for the Calvin cycle, and starch is rebuilt. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-17",
+      "q": "What happens to the donor?",
+      "answer": "It is oxidised",
+      "wrong": [
+        "It is reduced",
+        "It is split",
+        "It is unchanged"
+      ],
+      "e": "In charge separation the donor is oxidised. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t8-c1-18",
+      "q": "What happens to the acceptor?",
+      "answer": "It is reduced",
+      "wrong": [
+        "It is oxidised",
+        "It is split",
+        "It is unchanged"
+      ],
+      "e": "The acceptor is reduced. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t8-c3-16",
+      "q": "What comes after glycine?",
+      "answer": "Serine",
+      "wrong": [
+        "Glycolate",
+        "Glyoxylate",
+        "Malate"
+      ],
+      "e": "The recycling chain: glycolate → glyoxylate → glycine → serine. (p. 55).",
+      "m": true
     }
   ],
   "vocab": [
@@ -331,7 +991,7 @@
       {
         "n": "Electron path from PSI to NADP⁺?",
         "grp": "Photosynthesis",
-        "a": "P700* → A0 → A1 → Fe–S → ferredoxin → ferredoxin-NADP⁺ reductase → NADPH."
+        "a": "P700∗ → A0 → A1 → Fe–S → ferredoxin → ferredoxin-NADP⁺ reductase → NADPH."
       },
       {
         "n": "Where does PSI get its missing electron?",
@@ -341,7 +1001,7 @@
       {
         "n": "Electron path from PSII to PSI?",
         "grp": "Photosynthesis",
-        "a": "P680* → pheophytin → plastoquinone QA → QB → cytochrome b6/f → plastocyanin → P700."
+        "a": "P680∗ → pheophytin → plastoquinone QA → QB → cytochrome b6/f → plastocyanin → P700."
       },
       {
         "n": "Where does PSII get its missing electron?",

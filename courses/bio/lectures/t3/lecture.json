@@ -152,6 +152,870 @@
         "VII"
       ],
       "e": "Class VI: ssRNA viruses using reverse transcription. (Slides: p. 54)"
+    },
+    {
+      "id": "t3-c1-01",
+      "q": "Which base is typical of RNA?",
+      "answer": "Uracil",
+      "wrong": [
+        "Thymine",
+        "Neither",
+        "Methionine"
+      ],
+      "e": "Quick review. DNA: double-stranded, deoxyribose, thymine. RNA: usually single-stranded, ribose, uracil. (p. 4–6).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-02",
+      "q": "The tRNA cloverleaf is which level?",
+      "answer": "Secondary structure",
+      "wrong": [
+        "Tertiary structure",
+        "Plain sequence",
+        "Quaternary structure"
+      ],
+      "e": "RNA structure levels: sequence → secondary structure (e.g. tRNA cloverleaf) → tertiary structure (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-03",
+      "q": "Which two extra routes do viruses use?",
+      "answer": "Reverse transcription and RNA replication",
+      "wrong": [
+        "Splicing of RNA and sugar tagging of proteins",
+        "Cell division by mitosis and also meiosis",
+        "Release by budding and release by exocytosis"
+      ],
+      "e": "The central dogma also includes reverse transcription and RNA replication. Viruses use both. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-04",
+      "q": "Which pair is negatively charged?",
+      "answer": "Asp, Glu",
+      "wrong": [
+        "Lys, Arg",
+        "Arg, His",
+        "Lys, His"
+      ],
+      "e": "Charged amino acids: positive: Lys, Arg, His. negative: Asp, Glu. Others are non-polar or polar. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-05",
+      "q": "What is the primary structure?",
+      "answer": "The amino-acid chain",
+      "wrong": [
+        "A helix",
+        "A folded polypeptide",
+        "Two chains joined"
+      ],
+      "e": "Protein structure: primary: amino-acid chain. secondary: helix (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-06",
+      "q": "Which level joins two or more polypeptides?",
+      "answer": "Quaternary",
+      "wrong": [
+        "Tertiary",
+        "Secondary",
+        "Primary"
+      ],
+      "e": "tertiary: folded polypeptide. quaternary: 2 or more polypeptides together (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-07",
+      "q": "Where is the DNA of a prokaryote?",
+      "answer": "In the nucleoid",
+      "wrong": [
+        "In the nucleus",
+        "In mitochondria",
+        "In the capsule"
+      ],
+      "e": "Prokaryotic cell: pilus, capsule, cell wall, plasma membrane, nucleoid (DNA), cytoplasm, ribosomes, flagellum. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-08",
+      "q": "Which is found only in the eukaryotic list?",
+      "answer": "Golgi",
+      "wrong": [
+        "Ribosomes",
+        "Cytoplasm",
+        "Plasma membrane"
+      ],
+      "e": "Eukaryotic cell: nucleus, nucleolus, smooth and rough ER, Golgi, mitochondria, lysosome, peroxisome, cytoskeleton, ribosomes. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-09",
+      "q": "Who called a virus \"bad news wrapped up in protein\"?",
+      "answer": "Peter Medawar",
+      "wrong": [
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Dmitri Ivanovsky"
+      ],
+      "e": "What are viruses? \"A virus is a piece of bad news wrapped up in protein.\". Said by Sir Peter Medawar (Nobel Prize 1960). (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-10",
+      "q": "What are viruses?",
+      "answer": "Non-cellular obligate parasites",
+      "wrong": [
+        "Small free-living bacteria",
+        "Single-celled eukaryotes",
+        "Free-living plant cells"
+      ],
+      "e": "Viruses are non-cellular, obligate intracellular parasites. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-11",
+      "q": "What is a virocell?",
+      "answer": "An infected cell making viruses",
+      "wrong": [
+        "A virus with an envelope",
+        "A virus without a capsid",
+        "A bacterium that eats viruses"
+      ],
+      "e": "Virocell concept (answer to \"are viruses alive?\"): an infected cell turned into a virus factory. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t3-c1-12",
+      "q": "What does an enveloped virus have extra?",
+      "answer": "An envelope",
+      "wrong": [
+        "A capsid",
+        "Genetic material",
+        "A nucleus"
+      ],
+      "e": "A virus = genetic material + protein capsid + surface proteins. An enveloped virus also has an envelope. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-01",
+      "q": "How big is a coronavirus?",
+      "answer": "120 nm",
+      "wrong": [
+        "3 µm",
+        "30 µm",
+        "100 µm"
+      ],
+      "e": "Size. Coronavirus: 120 nm (10⁻⁷ m). E. coli: 3 µm (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-02",
+      "q": "How big is a eukaryotic cell?",
+      "answer": "30 µm",
+      "wrong": [
+        "3 µm",
+        "100 µm",
+        "120 nm"
+      ],
+      "e": "Eukaryotic cell: 30 µm. Human hair: 100 µm (0.1 mm) (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-03",
+      "q": "Which is a giant virus?",
+      "answer": "Pandoravirus",
+      "wrong": [
+        "Circovirus",
+        "Coronavirus",
+        "Parvovirus"
+      ],
+      "e": "Pandoravirus is a giant virus: about 1 µm. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-04",
+      "q": "How many genes does circovirus have?",
+      "answer": "2",
+      "wrong": [
+        "12",
+        "25",
+        "150"
+      ],
+      "e": "Simple genomes. Circovirus: about 1,700 nt, only 2 genes. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-05",
+      "q": "About how many genes does a picornavirus have?",
+      "answer": "12",
+      "wrong": [
+        "2",
+        "150",
+        "2,500"
+      ],
+      "e": "Picornavirus: ~7,500 nt, ~12 genes. Retrovirus: ~10,000 nt, ~14 genes (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-06",
+      "q": "Which virus has about 150 genes?",
+      "answer": "Herpesvirus",
+      "wrong": [
+        "Coronavirus",
+        "Retrovirus",
+        "Circovirus"
+      ],
+      "e": "Coronavirus: ~30,000 nt, ~25 genes. Herpesvirus: ~150,000 bp, ~150 genes (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-07",
+      "q": "About how many genes does Pandoravirus have?",
+      "answer": "2,500",
+      "wrong": [
+        "25",
+        "150",
+        "20,000"
+      ],
+      "e": "Pandoravirus: ~2,500,000 bp, ~2,500 genes. That is more DNA than the bacterium Carsonella ruddii (~160,000 bp). (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-08",
+      "q": "About how many genes does a human have?",
+      "answer": "20,000",
+      "wrong": [
+        "5,000",
+        "2,500",
+        "100,000"
+      ],
+      "e": "E. coli: ~4,600,000 bp, ~5,000 genes. Human (haploid): ~3,200,000,000 bp, ~20,000 genes (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-09",
+      "q": "Which has the biggest genome here?",
+      "answer": "Polychaos dubium",
+      "wrong": [
+        "Homo sapiens",
+        "Pandoravirus",
+        "E. coli"
+      ],
+      "e": "The amoeba Polychaos dubium: ~670,000,000,000 bp. (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-10",
+      "q": "Which genome is compared to the Bible?",
+      "answer": "Herpesvirus",
+      "wrong": [
+        "Circovirus",
+        "Retrovirus",
+        "Picornavirus"
+      ],
+      "e": "A circovirus genome is like song lyrics (~1,400 letters). A herpesvirus genome is like the Bible. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-11",
+      "q": "Which disease does the Egyptian stele show?",
+      "answer": "Polio",
+      "wrong": [
+        "Smallpox",
+        "Rabies",
+        "Yellow fever"
+      ],
+      "e": "History of virology. ~1500 BC: an Egyptian stele shows a priest with a polio-deformed leg. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-12",
+      "q": "Where was variolation used in ancient times?",
+      "answer": "China",
+      "wrong": [
+        "Egypt",
+        "England",
+        "France"
+      ],
+      "e": "Variolation: in ancient China, people were inoculated with smallpox material. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-13",
+      "q": "Who did the first vaccination in 1796?",
+      "answer": "Edward Jenner",
+      "wrong": [
+        "Louis Pasteur",
+        "Adolf Mayer",
+        "Friedrich Loeffler"
+      ],
+      "e": "Edward Jenner: first vaccination, 14 May 1796. James Phipps got cowpox against smallpox. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-14",
+      "q": "What did Pasteur vaccinate Joseph Meister against?",
+      "answer": "Rabies",
+      "wrong": [
+        "Smallpox",
+        "Polio",
+        "Dengue"
+      ],
+      "e": "Louis Pasteur made artificial vaccines. 6 July 1885: Joseph Meister was vaccinated against rabies. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-15",
+      "q": "What did Mayer show in 1876?",
+      "answer": "Tobacco mosaic disease is infectious",
+      "wrong": [
+        "The agent passes bacterial filters",
+        "Animals can have viruses",
+        "Viruses can be photographed"
+      ],
+      "e": "Viruses were discovered through tobacco mosaic virus (TMV). 1876, Adolf Mayer: the disease is infectious (a small bacterium or a toxin?). (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-16",
+      "q": "What did Ivanovsky find?",
+      "answer": "The agent passes bacterial filters",
+      "wrong": [
+        "The agent is a large bacterium",
+        "Heat has no effect on it",
+        "It only infects animals"
+      ],
+      "e": "1892, Dmitri Ivanovsky: the agent passes through bacterial filters. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-17",
+      "q": "What does the Latin word virus mean?",
+      "answer": "Poison",
+      "wrong": [
+        "Germ",
+        "Fluid",
+        "Filter"
+      ],
+      "e": "1898, Martinus Beijerinck: contagium vivum fluidum (soluble living germ) = virus (Latin \"poison\"). (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-18",
+      "q": "What was the first animal virus disease found?",
+      "answer": "Foot-and-mouth disease",
+      "wrong": [
+        "Rabies virus disease",
+        "Smallpox in cattle",
+        "Tobacco leaf mosaic"
+      ],
+      "e": "1898, Friedrich Loeffler: foot-and-mouth disease (FMD) is caused by a filterable virus, the first animal virus. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t3-c2-19",
+      "q": "When were viruses first seen?",
+      "answer": "1931",
+      "wrong": [
+        "1876",
+        "1898",
+        "1796"
+      ],
+      "e": "The light microscope resolves about 200 nm (λ/2), too coarse for viruses. 1931: first seen with the electron microscope. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-01",
+      "q": "How many basic cell types are there?",
+      "answer": "Two",
+      "wrong": [
+        "Seven",
+        "Four",
+        "Dozens"
+      ],
+      "e": "Diversity. Cellular life is not so diverse at the molecular scale: only prokaryotic and eukaryotic cells. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-02",
+      "q": "What can a viral genome be made of?",
+      "answer": "RNA or DNA",
+      "wrong": [
+        "Only DNA",
+        "Only RNA",
+        "Only protein"
+      ],
+      "e": "Viruses are very diverse. RNA genomes: ds, +ss, −ss, circular. DNA genomes: ds, ss. (p. 37–38).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-03",
+      "q": "How similar are we to a mouse?",
+      "answer": "92 %",
+      "wrong": [
+        "98 %",
+        "44 %",
+        "18 %"
+      ],
+      "e": "Genetic similarity to a human: chimpanzee 98 %, mouse 92 %, human to human 99.999 %. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-04",
+      "q": "Which is least similar to us?",
+      "answer": "A tree",
+      "wrong": [
+        "Yeast",
+        "Fruit fly",
+        "Mouse"
+      ],
+      "e": "Further away: fruit fly 44 %, yeast 26 %, tree 18 %. (p. 39).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-05",
+      "q": "When did LUCA live?",
+      "answer": "About 3 billion years ago",
+      "wrong": [
+        "About 3 million years ago",
+        "About 13 billion years ago",
+        "About 3,000 years ago"
+      ],
+      "e": "LUCA = last universal common ancestor of all cellular life, about 3 billion years ago. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-06",
+      "q": "Which gene do all viruses share?",
+      "answer": "None",
+      "wrong": [
+        "Polymerase",
+        "Capsid gene",
+        "Integrase"
+      ],
+      "e": "No gene is universal to all viruses. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-07",
+      "q": "HIV diversity in one patient equals that of what?",
+      "answer": "All primates",
+      "wrong": [
+        "All vertebrates",
+        "All plants",
+        "All bacteria"
+      ],
+      "e": "HIV diversity in one patient (5 %) is like that among all primates. Dengue isolates differ by about 30 %, like all vertebrates. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-08",
+      "q": "Where are gp120 and gp41?",
+      "answer": "In the envelope",
+      "wrong": [
+        "Inside the capsid",
+        "In the genome",
+        "In the host nucleus"
+      ],
+      "e": "Virus structure (HIV). HIV has a phospholipid envelope with envelope glycoproteins gp120 and gp41. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-09",
+      "q": "What is the capsid built from?",
+      "answer": "Capsomers",
+      "wrong": [
+        "Phospholipids",
+        "Matrix sugars",
+        "Nucleotides"
+      ],
+      "e": "Under the envelope: matrix proteins. Capsomers (capsid proteins) build the capsid. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-10",
+      "q": "What is a nucleocapsid?",
+      "answer": "Capsid plus genome",
+      "wrong": [
+        "Envelope plus matrix",
+        "Capsid without genome",
+        "A virus-infected nucleus"
+      ],
+      "e": "Nucleocapsid = capsid + the genomic nucleic acid. HIV's genome is RNA. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-11",
+      "q": "Which is an enzyme carried by HIV?",
+      "answer": "Integrase",
+      "wrong": [
+        "Primase",
+        "Helicase",
+        "Telomerase"
+      ],
+      "e": "Enzymes carried by HIV: reverse transcriptase, integrase, protease. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-12",
+      "q": "Which shape do bacteriophages have?",
+      "answer": "Head-tail",
+      "wrong": [
+        "Filamentous",
+        "Icosahedral only",
+        "Spherical envelope"
+      ],
+      "e": "Virus shapes: icosahedral, filamentous (helical), head-tail (bacteriophages). (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-13",
+      "q": "What builds an icosahedral capsid?",
+      "answer": "Pentamers and hexamers",
+      "wrong": [
+        "Dimers and trimers",
+        "Lipid bilayers",
+        "Sugar chains"
+      ],
+      "e": "Icosahedral capsids are built from pentamers and hexamers. (p. 45).",
+      "m": true
+    },
+    {
+      "id": "t3-c3-14",
+      "q": "What does the T number describe?",
+      "answer": "Capsid size",
+      "wrong": [
+        "Genome length",
+        "Envelope age",
+        "Infection time"
+      ],
+      "e": "Capsid size is described by the triangulation number T (1, 3, 4, 7…). T = h² + hk + k², e.g. h=4, k=2 → T=28. (p. 46–47).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-01",
+      "q": "What is a viral envelope?",
+      "answer": "A lipid membrane with proteins",
+      "wrong": [
+        "A shell made only of sugar",
+        "A second genome",
+        "A bacterial cell wall"
+      ],
+      "e": "Classification. Viruses can be unenveloped or enveloped. Envelope = lipid membrane with surface proteins. (p. 49).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-02",
+      "q": "What infects bacteria?",
+      "answer": "Bacteriophages",
+      "wrong": [
+        "Arboviruses",
+        "Retroviruses only",
+        "Avian viruses"
+      ],
+      "e": "By host: bacteriophages (bacteria). plant viruses. animal viruses (mammal, avian, insect, arboviruses) (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-03",
+      "q": "What does Baltimore classification use?",
+      "answer": "Genome and route to mRNA",
+      "wrong": [
+        "Shape and size of capsid",
+        "Host species",
+        "Disease symptoms"
+      ],
+      "e": "Baltimore classification groups viruses by genome and route to +mRNA. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-04",
+      "q": "Parvovirus is in which class?",
+      "answer": "II",
+      "wrong": [
+        "I",
+        "III",
+        "IV"
+      ],
+      "e": "I dsDNA: adenovirus, herpes simplex. II ssDNA: parvovirus (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-05",
+      "q": "Poliovirus is in which class?",
+      "answer": "IV",
+      "wrong": [
+        "III",
+        "V",
+        "VI"
+      ],
+      "e": "III dsRNA: reovirus, rotavirus. IV +ssRNA: poliovirus (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-06",
+      "q": "Influenza virus has which genome?",
+      "answer": "−ssRNA",
+      "wrong": [
+        "+ssRNA",
+        "dsRNA",
+        "dsDNA"
+      ],
+      "e": "V −ssRNA: influenza, Ebola (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-07",
+      "q": "Hepatitis B is in which class?",
+      "answer": "VII",
+      "wrong": [
+        "VI",
+        "I",
+        "V"
+      ],
+      "e": "VI ssRNA-RT (+RNA → DNA): retrovirus (HIV). VII dsDNA-RT: hepatitis B (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-08",
+      "q": "Which genus is SARS-CoV-2 in?",
+      "answer": "Betacoronavirus",
+      "wrong": [
+        "Retrovirus",
+        "Rotavirus",
+        "Parvovirus"
+      ],
+      "e": "SARS-CoV-2: family Coronaviridae, genus Betacoronavirus. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-09",
+      "q": "What is the top rank (realm) of SARS-CoV-2?",
+      "answer": "Riboviria",
+      "wrong": [
+        "Nidovirales",
+        "Pisuviricota",
+        "Orthornavirae"
+      ],
+      "e": "Its higher ranks: realm Riboviria → kingdom Orthornavirae → phylum Pisuviricota → class Pisoniviricetes → order Nidovirales. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-10",
+      "q": "What is Omicron BA.1?",
+      "answer": "A strain",
+      "wrong": [
+        "A family",
+        "An order",
+        "A realm"
+      ],
+      "e": "Its lower ranks: subfamily Coronavirinae, subgenus Sarbecovirus, strain e.g. Omicron BA.1. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-11",
+      "q": "What is the first step?",
+      "answer": "Attachment",
+      "wrong": [
+        "Penetration",
+        "Uncoating",
+        "Assembly"
+      ],
+      "e": "Replication: 6 steps. Attachment to a receptor on the host cell (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-12",
+      "q": "What does HIV gp120 bind first?",
+      "answer": "CD4",
+      "wrong": [
+        "CCR5",
+        "CXCR4",
+        "gp41"
+      ],
+      "e": "Some need co-receptors: HIV gp120 binds CD4, then CCR5/CXCR4, then fusion. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-13",
+      "q": "How does a phage get its DNA in?",
+      "answer": "By injecting it",
+      "wrong": [
+        "By exocytosis",
+        "By budding",
+        "By splicing"
+      ],
+      "e": "Penetration: membrane fusion, receptor-mediated endocytosis, or membrane penetration (a phage injects DNA). (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-14",
+      "q": "What is uncoating?",
+      "answer": "Release of the genome",
+      "wrong": [
+        "Building new capsids",
+        "Binding to a receptor",
+        "Bursting of the cell"
+      ],
+      "e": "Uncoating: the genome is released from the capsid. Host factors such as MxB can block it. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-15",
+      "q": "What is made in step 4?",
+      "answer": "Viral nucleic acids and proteins",
+      "wrong": [
+        "New walls and membranes of the host",
+        "Only the lipid envelope of the virus",
+        "New receptors on the host surface"
+      ],
+      "e": "Replication: new viral nucleic acids and proteins are made. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-16",
+      "q": "Where do RNA viruses usually replicate?",
+      "answer": "Cytoplasm",
+      "wrong": [
+        "Nucleus",
+        "Golgi",
+        "Outside the cell"
+      ],
+      "e": "RNA viruses usually replicate in the cytoplasm, DNA viruses in the nucleus. There are many exceptions. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t3-c4-17",
+      "q": "Which is a way of release?",
+      "answer": "Budding",
+      "wrong": [
+        "Uncoating",
+        "Attachment",
+        "Penetration"
+      ],
+      "e": "Assembly. Release: budding, exocytosis, cell lysis (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-01",
+      "q": "What is primary viraemia?",
+      "answer": "First spread in lymph and blood",
+      "wrong": [
+        "First entry of virus through the skin",
+        "First release of virus from the body",
+        "First damage inside the target organs"
+      ],
+      "e": "How disease develops. Virus in the environment → portal of entry → spread in lymph and blood (primary viraemia). (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-02",
+      "q": "What returns virus to the environment?",
+      "answer": "Shedding",
+      "wrong": [
+        "Uncoating",
+        "Implantation",
+        "Assembly"
+      ],
+      "e": "Then target organs and secondary viraemia → disease → shedding back to the environment. (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-03",
+      "q": "What is the believed reservoir host of Ebola?",
+      "answer": "Bats",
+      "wrong": [
+        "Mosquitoes",
+        "Primates only",
+        "Rats"
+      ],
+      "e": "Ecology. In the Ebola cycle, bats are believed to be the reservoir hosts. Human-to-human transmission drives epidemics. (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-04",
+      "q": "What is the sylvatic cycle?",
+      "answer": "Monkeys and forest mosquitoes",
+      "wrong": [
+        "Humans and city mosquitoes",
+        "Bats and fruit",
+        "Birds and ticks"
+      ],
+      "e": "Yellow fever: sylvatic cycle: non-human primates + mosquitoes (Haemagogus, Sabethes) (p. 67).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-05",
+      "q": "Which mosquito drives the urban cycle?",
+      "answer": "Aedes",
+      "wrong": [
+        "Haemagogus",
+        "Sabethes",
+        "Anopheles"
+      ],
+      "e": "urban cycle: humans + Aedes aegypti / albopictus. between them: the ecotone. Mosquitoes also pass it to offspring (vertical transmission). (p. 67).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-06",
+      "q": "Which structure is listed under beneficial viruses?",
+      "answer": "Placenta",
+      "wrong": [
+        "Flagellum",
+        "Nucleolus",
+        "Cell wall"
+      ],
+      "e": "Beneficial viruses? Examples: bacteriophages attacking bacteria, and the placenta. (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-07",
+      "q": "What does the three-way symbiosis give the plant?",
+      "answer": "Heat tolerance",
+      "wrong": [
+        "Frost tolerance",
+        "Salt tolerance",
+        "Faster flowering"
+      ],
+      "e": "A virus in a fungus in a plant gives thermal tolerance (Science, 2007). The plant survives 65 °C soil only with the infected fungus. (p. 69).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-08",
+      "q": "Which is a virology web resource?",
+      "answer": "ViralZone",
+      "wrong": [
+        "PubMed only",
+        "LUCA",
+        "CD4"
+      ],
+      "e": "Resources: ViralZone, Racaniello's lectures, the podcast This Week in Virology.",
+      "m": true
+    },
+    {
+      "id": "t3-c4-18",
+      "q": "What does the first S in SARS stand for?",
+      "answer": "Severe",
+      "wrong": [
+        "Simple",
+        "Seasonal",
+        "Spreading"
+      ],
+      "e": "SARS-CoV-2 belongs to the species Severe acute respiratory syndrome–related coronavirus. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t3-c5-09",
+      "q": "How can Ebola reach humans from bats?",
+      "answer": "Through wild animals",
+      "wrong": [
+        "Through green plants",
+        "Only through insects",
+        "Through soil fungi"
+      ],
+      "e": "Ebola can spill over to humans through other wild animals. (p. 66).",
+      "m": true
     }
   ],
   "vocab": [

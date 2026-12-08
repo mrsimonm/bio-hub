@@ -152,6 +152,666 @@
         "all species"
       ],
       "e": "Five mass extinctions, each > 75 %. (Slides: p. 37)"
+    },
+    {
+      "id": "t12-c1-01",
+      "q": "Which belongs to macroevolution?",
+      "answer": "Speciation",
+      "wrong": [
+        "Gene flow",
+        "Genetic drift",
+        "Mutation"
+      ],
+      "e": "The lecture covers history, microevolution (selection, mutation, gene flow, drift) and macroevolution (speciation, extinction).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-02",
+      "q": "What was Lamarck's first idea?",
+      "answer": "A tendency toward perfection",
+      "wrong": [
+        "Natural selection of traits",
+        "Particles carrying heredity",
+        "Random change by chance"
+      ],
+      "e": "Jean-Baptiste Lamarck (1744–1829), idea 1: tendency toward perfection (giraffes stretched their necks).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-03",
+      "q": "What did Lamarck wrongly think is inherited?",
+      "answer": "Acquired traits",
+      "wrong": [
+        "Genes only",
+        "Alleles",
+        "Mutations only"
+      ],
+      "e": "Idea 2: inheritance of acquired traits. A stretched neck would be passed to offspring. This is wrong.",
+      "m": true
+    },
+    {
+      "id": "t12-c1-04",
+      "q": "What did Darwin say about species?",
+      "answer": "They share common ancestors",
+      "wrong": [
+        "They never change",
+        "They were made separately",
+        "They appear by chance daily"
+      ],
+      "e": "Charles Darwin (1809–1882): all species descended over time from common ancestors. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-05",
+      "q": "What was Darwin's ship?",
+      "answer": "HMS Beagle",
+      "wrong": [
+        "HMS Victory",
+        "HMS Endeavour",
+        "HMS Challenger"
+      ],
+      "e": "1831–1836: voyage on HMS Beagle; Galápagos finches, South American fossils. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-06",
+      "q": "When did Darwin conceive natural selection?",
+      "answer": "1838",
+      "wrong": [
+        "1859",
+        "1831",
+        "1900"
+      ],
+      "e": "1838: Darwin conceived natural selection. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-07",
+      "q": "Who published jointly with Darwin?",
+      "answer": "Wallace",
+      "wrong": [
+        "Lamarck",
+        "Mendel",
+        "Huxley"
+      ],
+      "e": "1858: joint publication with Alfred Russel Wallace. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-08",
+      "q": "When did On the Origin of Species appear?",
+      "answer": "1859",
+      "wrong": [
+        "1838",
+        "1865",
+        "1809"
+      ],
+      "e": "1859: On the Origin of Species by Means of Natural Selection. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-09",
+      "q": "What is the unifying concept of life sciences?",
+      "answer": "Natural selection",
+      "wrong": [
+        "Inheritance of acquired traits",
+        "Cell theory only",
+        "Spontaneous generation"
+      ],
+      "e": "With the modern synthesis, natural selection became the unifying concept of the life sciences. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t12-c1-10",
+      "q": "Which plants did Mendel study?",
+      "answer": "Peas",
+      "wrong": [
+        "Wheat",
+        "Roses",
+        "Maize"
+      ],
+      "e": "Gregor Mendel (1822–1884): friar and abbot in Brno, worked with peas.",
+      "m": true
+    },
+    {
+      "id": "t12-c1-11",
+      "q": "When were Mendel's laws rediscovered?",
+      "answer": "1900",
+      "wrong": [
+        "1866",
+        "1859",
+        "1953"
+      ],
+      "e": "His laws: proposed 1865 and 1866, rediscovered in 1900. They are the core of classical genetics.",
+      "m": true
+    },
+    {
+      "id": "t12-c2-01",
+      "q": "What did the modern synthesis join?",
+      "answer": "Selection and population genetics",
+      "wrong": [
+        "Lamarckism and cell theory",
+        "Physics and geology",
+        "Taxonomy and anatomy"
+      ],
+      "e": "Modern synthesis (1920s–1930s): natural selection + population genetics in one theory (Huxley; Dobzhansky with Drosophila). (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-02",
+      "q": "Who said biology only makes sense in the light of evolution?",
+      "answer": "Dobzhansky",
+      "wrong": [
+        "Darwin",
+        "Mendel",
+        "Huxley"
+      ],
+      "e": "Dobzhansky (1973): \"Nothing in biology makes sense except in the light of evolution.\" (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-03",
+      "q": "Which genes are linked with evo-devo?",
+      "answer": "Hox genes",
+      "wrong": [
+        "Blood group genes",
+        "Histone genes only",
+        "Tumour genes"
+      ],
+      "e": "Evo-devo: how evolution acts on development; Hox genes are regulators. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-04",
+      "q": "What does the extended synthesis add?",
+      "answer": "Non-genetic inheritance",
+      "wrong": [
+        "Lamarck's perfection",
+        "New chemical elements",
+        "Fixed species"
+      ],
+      "e": "Extended synthesis adds non-genetic inheritance: epigenetics, parental effects, culture (memes). (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-05",
+      "q": "What does microevolution need?",
+      "answer": "Genetic variation",
+      "wrong": [
+        "A new continent",
+        "A mass extinction",
+        "Many species"
+      ],
+      "e": "Microevolution: small genetic changes within a species; impossible without genetic variation. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-06",
+      "q": "Which is macroevolution?",
+      "answer": "Formation of new species",
+      "wrong": [
+        "A change in one allele",
+        "Spread of one mutation",
+        "A colour shift in a snail"
+      ],
+      "e": "Macroevolution: long-term, large changes, e.g. new species. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-07",
+      "q": "What phrase describes it?",
+      "answer": "Descent with modification",
+      "wrong": [
+        "Survival of the largest",
+        "Inheritance of habits",
+        "Punctuated equilibrium"
+      ],
+      "e": "Microevolution is driven by natural selection, mutation, gene flow, genetic drift: \"descent with modification\". (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-08",
+      "q": "What makes offspring genetically different?",
+      "answer": "Meiosis and recombination",
+      "wrong": [
+        "Mitosis and later growth",
+        "Cloning of one parent",
+        "Division of cytoplasm"
+      ],
+      "e": "In sexual organisms, meiosis + recombination make offspring differ from parents. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-09",
+      "q": "Which condition is required?",
+      "answer": "The trait is heritable",
+      "wrong": [
+        "The trait is acquired",
+        "The trait is rare",
+        "The trait is large"
+      ],
+      "e": "Three conditions for natural selection: a trait varies, is heritable, and leads to differential reproduction. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-10",
+      "q": "What must an adaptation help with?",
+      "answer": "Survival and reproduction",
+      "wrong": [
+        "Survival and nothing else",
+        "Growth and nothing else",
+        "Learning new behaviour"
+      ],
+      "e": "Adaptation = a heritable trait that lets organisms survive AND reproduce. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-11",
+      "q": "What does selection act on directly?",
+      "answer": "The phenotype",
+      "wrong": [
+        "The DNA letters",
+        "The species name",
+        "The fossil record"
+      ],
+      "e": "Steps: random mutation → changed phenotype → selection acts on the phenotype. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t12-c2-12",
+      "q": "What changes over time in the population?",
+      "answer": "The gene pool",
+      "wrong": [
+        "The cell theory",
+        "The genetic code",
+        "The food web only"
+      ],
+      "e": "Better-suited individuals have more offspring → the gene pool changes → speciation may follow with isolation. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-01",
+      "q": "Human birth weight shows which selection?",
+      "answer": "Stabilising",
+      "wrong": [
+        "Disruptive",
+        "Directional",
+        "Sexual"
+      ],
+      "e": "Stabilising selection: middle forms favoured (human birth weight, bird clutch size). (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-02",
+      "q": "Which selection favours both extremes?",
+      "answer": "Disruptive",
+      "wrong": [
+        "Stabilising",
+        "Directional",
+        "Artificial"
+      ],
+      "e": "Disruptive: both extremes favoured, rare (African finch with large and small beaks). (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-03",
+      "q": "What is directional selection?",
+      "answer": "A shift in one direction",
+      "wrong": [
+        "Favouring the middle",
+        "Favouring both ends",
+        "Choosing mates"
+      ],
+      "e": "Directional: allele frequencies shift in one direction. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-04",
+      "q": "What drove dark moths' success?",
+      "answer": "Bird predation in polluted air",
+      "wrong": [
+        "Female choice of colour",
+        "Genetic drift on islands",
+        "Breeding by farmers"
+      ],
+      "e": "Peppered moth: industrial melanism, more dark forms because of air pollution; mechanism: bird predation. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-05",
+      "q": "What is sexual selection about?",
+      "answer": "Reproduction",
+      "wrong": [
+        "Food supply",
+        "Climate",
+        "Disease"
+      ],
+      "e": "Sexual selection is about reproduction: female choice or male–male competition. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-06",
+      "q": "What explains the giraffe's long neck?",
+      "answer": "Sexual selection",
+      "wrong": [
+        "Reaching tall trees",
+        "Stretching in life",
+        "Genetic drift"
+      ],
+      "e": "The giraffe's neck = result of sexual selection (males fight with necks), not an adaptation to tall trees. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-07",
+      "q": "Why are male peafowl colourful?",
+      "answer": "Female choice",
+      "wrong": [
+        "Camouflage",
+        "Drift",
+        "Bird predation"
+      ],
+      "e": "Male birds are often more colourful (female choice), e.g. the blue peafowl. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-08",
+      "q": "Which is a possible response to change?",
+      "answer": "Migration",
+      "wrong": [
+        "Inventing new alleles on demand",
+        "Acquiring traits at will",
+        "Merging species"
+      ],
+      "e": "A population facing change can migrate, be already adapted, or die (local extinction).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-09",
+      "q": "How do new alleles arise?",
+      "answer": "By mutation",
+      "wrong": [
+        "By need",
+        "By selection",
+        "By migration of the climate"
+      ],
+      "e": "Selection acts only on alleles already present. The environment does not create good traits. New alleles arise by mutation.",
+      "m": true
+    },
+    {
+      "id": "t12-c4-01",
+      "q": "Is every mutation useful?",
+      "answer": "No, it depends on surroundings",
+      "wrong": [
+        "Yes, every mutation is helpful",
+        "No mutation is ever helpful",
+        "Only mutations in animals are"
+      ],
+      "e": "Mutation: change in DNA; may or may not be adaptive, depending on the environment. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-02",
+      "q": "What causes gene flow?",
+      "answer": "Migration",
+      "wrong": [
+        "Mutation",
+        "Selection",
+        "Extinction"
+      ],
+      "e": "Gene flow: alleles move by emigration and immigration. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-03",
+      "q": "Where is drift strongest?",
+      "answer": "In small populations",
+      "wrong": [
+        "In large populations",
+        "In plants only",
+        "In every size equally"
+      ],
+      "e": "Genetic drift: random change in allele frequencies; leads to loss of diversity; strongest in small populations. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-04",
+      "q": "What causes a bottleneck?",
+      "answer": "A sudden population crash",
+      "wrong": [
+        "A few migrants leaving",
+        "Female choice",
+        "Slow mutation"
+      ],
+      "e": "Bottleneck: a sudden drop in population size (catastrophe) changes allele proportions. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-05",
+      "q": "Which effect involves a few colonisers?",
+      "answer": "Founder effect",
+      "wrong": [
+        "Bottleneck",
+        "Sexual selection",
+        "Adaptive radiation"
+      ],
+      "e": "Founder effect: a new population founded by very few individuals loses variation (e.g. O blood group distribution). (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-06",
+      "q": "How were Chihuahuas made?",
+      "answer": "Artificial selection",
+      "wrong": [
+        "Natural selection",
+        "Genetic drift only",
+        "Spontaneous change"
+      ],
+      "e": "Domestication: dog breeds come from artificial selection, not natural. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-07",
+      "q": "What separates populations in allopatric speciation?",
+      "answer": "Geography",
+      "wrong": [
+        "Mating season",
+        "Food choice",
+        "Body size"
+      ],
+      "e": "Speciation. Speciation = one species splits into two or more. (p. 30). Allopatric = by geographic separation (Charis butterflies). (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-08",
+      "q": "What is adaptive radiation?",
+      "answer": "Fast diversification of one line",
+      "wrong": [
+        "Slow change of one single trait",
+        "Sudden death of very many groups",
+        "Damage caused by rays of the sun"
+      ],
+      "e": "Adaptive radiation = rapid diversification of one ancestral line. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-09",
+      "q": "Which fish radiated in Lake Tanganyika?",
+      "answer": "Cichlids",
+      "wrong": [
+        "Salmon",
+        "Trout",
+        "Sharks"
+      ],
+      "e": "Examples: Galápagos finches (many beaks) and cichlid fishes of Lake Tanganyika. (p. 32–33).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-10",
+      "q": "Which model has long stability and sudden change?",
+      "answer": "Punctuated equilibrium",
+      "wrong": [
+        "Gradualism",
+        "Founder effect",
+        "Stabilising selection"
+      ],
+      "e": "Gradualism: slow, continuous change. Punctuated equilibrium: long stability, then sudden change (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-01",
+      "q": "How do we know of extinct groups?",
+      "answer": "From fossils",
+      "wrong": [
+        "From DNA tests of all",
+        "From history books only",
+        "From zoos"
+      ],
+      "e": "Extinction = the end of an organism or group, known from fossils. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-02",
+      "q": "When did life begin?",
+      "answer": "3.6–3.8 billion years ago",
+      "wrong": [
+        "4.6 billion years ago",
+        "65 million years ago",
+        "1 million years ago"
+      ],
+      "e": "Origin of life: 3.6–3.8 billion years ago. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-03",
+      "q": "Who came onto land first?",
+      "answer": "Plants",
+      "wrong": [
+        "Insects",
+        "Amphibians",
+        "Mammals"
+      ],
+      "e": "Order: plants invade land → insects and amphibians → age of reptiles → age of mammals (from 65 million years ago). (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-04",
+      "q": "When do modern humans appear on the clock?",
+      "answer": "About 2 seconds before midnight",
+      "wrong": [
+        "At noon",
+        "One hour before midnight",
+        "At the start"
+      ],
+      "e": "On a 24-hour clock of life, modern humans appear about 2 seconds before midnight; recorded history ¼ second before. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-05",
+      "q": "How many mass extinctions were there?",
+      "answer": "Five",
+      "wrong": [
+        "Three",
+        "Seven",
+        "Two"
+      ],
+      "e": "Mass extinction = loss of > 75 % of organisms in a short time. There were five. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-06",
+      "q": "Which extinction ended the dinosaurs?",
+      "answer": "End-Cretaceous",
+      "wrong": [
+        "End-Permian",
+        "End-Triassic",
+        "Late Devonian"
+      ],
+      "e": "The five: end-Ordovician, late Devonian, end-Permian, end-Triassic, end-Cretaceous (dinosaurs, asteroid). (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-07",
+      "q": "Which is a listed textbook author?",
+      "answer": "Ridley",
+      "wrong": [
+        "Mendel",
+        "Linnaeus",
+        "Liebig"
+      ],
+      "e": "Literature: Ridley (2003) Evolution; Flégr (2018) Evoluční biologie.",
+      "m": true
+    },
+    {
+      "id": "t12-c3-10",
+      "q": "What is Biston betularia?",
+      "answer": "The peppered moth",
+      "wrong": [
+        "The blue peafowl",
+        "A finch",
+        "A ladybird"
+      ],
+      "e": "The peppered moth is Biston betularia. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-11",
+      "q": "Where do the moths mostly rest?",
+      "answer": "On branches",
+      "wrong": [
+        "On leaves",
+        "Under stones",
+        "On flowers"
+      ],
+      "e": "The moth story is somewhat controversial: moths rest mostly on branches. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t12-c3-12",
+      "q": "Which bird shows two beak sizes?",
+      "answer": "Seedcracker",
+      "wrong": [
+        "Peafowl",
+        "Giraffe",
+        "Sparrow"
+      ],
+      "e": "The finch with two beak sizes is the black-bellied seedcracker. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-11",
+      "q": "Which species shows drift in colour forms?",
+      "answer": "Harmonia axyridis",
+      "wrong": [
+        "Biston betularia",
+        "Pavo cristatus",
+        "Canis lupus"
+      ],
+      "e": "Drift example: colour forms of Harmonia axyridis. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t12-c4-12",
+      "q": "What are Galápagos finches called?",
+      "answer": "Neoendemics",
+      "wrong": [
+        "Cichlids",
+        "Outgroups",
+        "Fossils"
+      ],
+      "e": "Galápagos finches (Geospizidae) are neoendemics. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t12-c5-08",
+      "q": "How can a fossil be preserved?",
+      "answer": "In amber",
+      "wrong": [
+        "In a gene pool",
+        "In living cells",
+        "In seawater"
+      ],
+      "e": "Fossils survive as compressions or amber inclusions. (p. 35).",
+      "m": true
     }
   ],
   "vocab": [

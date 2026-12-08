@@ -152,6 +152,798 @@
         "convergence"
       ],
       "e": "Homology, e.g. vertebrate forelimb bones. (Slides: p. 18)"
+    },
+    {
+      "id": "t11-c1-01",
+      "q": "What is taxonomy?",
+      "answer": "The science of classification",
+      "wrong": [
+        "The study of body tissues",
+        "The study of heredity",
+        "The study of cell division"
+      ],
+      "e": "Taxonomy = the science of classifying living and extinct organisms. Greek taxis (arrangement) + nomos (law). (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-02",
+      "q": "Which is one of the four parts?",
+      "answer": "Nomenclature",
+      "wrong": [
+        "Fermentation",
+        "Translation",
+        "Physiology"
+      ],
+      "e": "Four parts: description, identification, nomenclature, classification, usually done hierarchically. (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-03",
+      "q": "Why do we need taxonomy?",
+      "answer": "To organise and name species",
+      "wrong": [
+        "To cure human diseases",
+        "To clone rare animals",
+        "To date very old rocks"
+      ],
+      "e": "Why: to organise the millions of species and name them by a standard international method. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-04",
+      "q": "Where was Linnaeus from?",
+      "answer": "Sweden",
+      "wrong": [
+        "England",
+        "France",
+        "Germany"
+      ],
+      "e": "Carolus Linnaeus (Carl von Linné), 1707–1778, a Swedish biologist. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-05",
+      "q": "How many levels did Linnaeus use?",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "3",
+        "10"
+      ],
+      "e": "He built a 7-level classification based on similarities; each level is more specific. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-06",
+      "q": "Which rank is just below Class?",
+      "answer": "Order",
+      "wrong": [
+        "Family",
+        "Phylum",
+        "Genus"
+      ],
+      "e": "Broad → specific: Kingdom → Phylum → Class → Order → Family → Genus → Species. Above: Domain. Below: subspecies. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-07",
+      "q": "What is the genus of Rosa gallica?",
+      "answer": "Rosa",
+      "wrong": [
+        "Rosales",
+        "Rosaceae",
+        "Plantae"
+      ],
+      "e": "Plant example: Plantae → Angiospermae → Dicotyledonae → Rosales → Rosaceae → Rosa → Rosa gallica. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-08",
+      "q": "About how many species are in the genus Rosa?",
+      "answer": "About 500",
+      "wrong": [
+        "About 18,000",
+        "About 3,500",
+        "About 280,000"
+      ],
+      "e": "Rough numbers: Plantae ~280,000, Angiospermae ~250,000, Dicotyledonae ~235,000 species. Rosales ~18,000, Rosaceae ~3,500, Rosa ~500. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-09",
+      "q": "Which ending marks a plant family?",
+      "answer": "-aceae",
+      "wrong": [
+        "-ales",
+        "-ae only",
+        "-opsida"
+      ],
+      "e": "Ranks have specific endings, e.g. -ales (order), -aceae (family). (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-10",
+      "q": "Which order does the wolf belong to?",
+      "answer": "Carnivora",
+      "wrong": [
+        "Canidae",
+        "Chordata",
+        "Mammalia"
+      ],
+      "e": "Animal example: Eukarya → Animalia → Chordata → Mammalia → Carnivora → Canidae → Canis → Canis lupus. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t11-c1-11",
+      "q": "What rank is the domestic dog here?",
+      "answer": "Subspecies",
+      "wrong": [
+        "Genus",
+        "Family",
+        "Species group"
+      ],
+      "e": "Canis lupus familiaris = the domestic dog, a subspecies. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-01",
+      "q": "\"Orange\" body colour is what?",
+      "answer": "A character state",
+      "wrong": [
+        "A character",
+        "A taxon",
+        "A rank"
+      ],
+      "e": "Character = a feature (e.g. body colour). Character state = a form of it (orange or black). (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-02",
+      "q": "What does \"dichotomous\" mean here?",
+      "answer": "Two choices each step",
+      "wrong": [
+        "Only pictures",
+        "Three ranks at once",
+        "No choices"
+      ],
+      "e": "Identification keys are textual, usually dichotomous (two choices each step), or pictorial. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-03",
+      "q": "What is a taxon?",
+      "answer": "A taxonomic group",
+      "wrong": [
+        "A single feature",
+        "A naming rule",
+        "A tree branch point"
+      ],
+      "e": "Taxon (plural taxa) = a taxonomic group. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-04",
+      "q": "Grouping bats with birds is which type?",
+      "answer": "Intuitive",
+      "wrong": [
+        "Cladistic",
+        "Phenetic",
+        "Phylogenetic"
+      ],
+      "e": "Intuitive classification: e.g. grouping bats with birds because both fly. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-05",
+      "q": "What is phenetic classification based on?",
+      "answer": "Overall similarity",
+      "wrong": [
+        "Shared derived traits",
+        "Habitat",
+        "Body size only"
+      ],
+      "e": "Phenetic: based on overall similarity; can be arbitrary. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-06",
+      "q": "What does cladistic classification use?",
+      "answer": "Shared derived characters",
+      "wrong": [
+        "Overall outward looks",
+        "Common everyday names",
+        "Alphabetical ordering"
+      ],
+      "e": "Cladistic (phylogenetic): based on shared derived characters, i.e. evolutionary history. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-07",
+      "q": "What is a polytomy?",
+      "answer": "A node with more than 2 branches",
+      "wrong": [
+        "A single pair of two sister taxa",
+        "The oldest ancestor on the tree",
+        "One lineage with no side branches"
+      ],
+      "e": "Tree words: node (branch point), common ancestor, sister taxa. (p. 12). Polytomy = unresolved node with more than 2 branches.",
+      "m": true
+    },
+    {
+      "id": "t11-c2-08",
+      "q": "What is an apomorphy?",
+      "answer": "A derived character state",
+      "wrong": [
+        "An ancestral old state",
+        "A mistake in the name",
+        "A kept type specimen"
+      ],
+      "e": "Apomorphy = a newly evolved, derived character state. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-09",
+      "q": "What is a synapomorphy?",
+      "answer": "A shared derived state",
+      "wrong": [
+        "A unique derived state",
+        "A shared ancestral state",
+        "A state from convergence"
+      ],
+      "e": "Synapomorphy = a shared derived state that defines a lineage. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-10",
+      "q": "What is an autapomorphy?",
+      "answer": "A trait unique to one taxon",
+      "wrong": [
+        "A trait shared by all life",
+        "A lost trait",
+        "A false similarity"
+      ],
+      "e": "Autapomorphy = a derived trait unique to one taxon. Slide example: feathers for birds and related dinosaurs. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-11",
+      "q": "Fur shared by mouse and human is what?",
+      "answer": "A synapomorphy",
+      "wrong": [
+        "A homoplasy",
+        "A polytomy",
+        "A homonym"
+      ],
+      "e": "Syn- or autapomorphy depends on the set of taxa: fur is a synapomorphy for mouse, chimpanzee and human (also platypus, kangaroo, elephant). (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-12",
+      "q": "What does the amniotic egg unite here?",
+      "answer": "Turtle and leopard",
+      "wrong": [
+        "Tuna and lamprey",
+        "Lancelet and tuna",
+        "Salamander and tuna"
+      ],
+      "e": "Example matrix: lancelet is the outgroup; vertebral column → jaws → four legs → amniotic egg → hair. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-13",
+      "q": "What does parsimony analysis build?",
+      "answer": "Trees",
+      "wrong": [
+        "Keys",
+        "Names",
+        "Codes"
+      ],
+      "e": "Parsimony analysis of body characters builds trees. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-14",
+      "q": "What is homology?",
+      "answer": "Similarity from common ancestry",
+      "wrong": [
+        "Similarity by chance habitat",
+        "Two names for one taxon",
+        "One name for two taxa"
+      ],
+      "e": "Homology = similarity from common ancestry (forelimb bones of human, cat, dolphin, bat). (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-15",
+      "q": "Is homoplasy due to common ancestry?",
+      "answer": "No",
+      "wrong": [
+        "Yes",
+        "Only in plants",
+        "Only in animals"
+      ],
+      "e": "Homoplasy = similarity not from common ancestry. A problem for classification. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-16",
+      "q": "Spines of cacti and euphorbs show what?",
+      "answer": "Convergence",
+      "wrong": [
+        "Homology",
+        "Synapomorphy",
+        "Reversal"
+      ],
+      "e": "Convergence: e.g. spines of cacti and euphorbs, which are not closely related. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-17",
+      "q": "Eye loss in cave beetles is an example of?",
+      "answer": "Reversal",
+      "wrong": [
+        "Homology",
+        "Apomorphy of all insects",
+        "Polytomy"
+      ],
+      "e": "Reversal: e.g. reduced eyes and lost pigment in unrelated cave beetles. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t11-c2-18",
+      "q": "Who is the crocodile's sister phylogenetically?",
+      "answer": "Bird",
+      "wrong": [
+        "Lizard",
+        "Turtle",
+        "Frog"
+      ],
+      "e": "Lizard, crocodile, bird: phylogenetic: crocodile + bird are sisters. phenetic: lizard + crocodile together (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-01",
+      "q": "What is the aim of nomenclature rules?",
+      "answer": "Stability of names",
+      "wrong": [
+        "Shorter names",
+        "New names yearly",
+        "One language only"
+      ],
+      "e": "Nomenclature = rules for handling names. Plants (incl. fungi) and animals have slightly different rules. The aim is stability. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-02",
+      "q": "Which part of the name starts with a capital?",
+      "answer": "The genus",
+      "wrong": [
+        "The species word",
+        "Both parts",
+        "Neither part"
+      ],
+      "e": "Binominal names: Genus capitalised, species word never capitalised, both italicised (Homo sapiens). (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-03",
+      "q": "What is left out after a plant name?",
+      "answer": "The year",
+      "wrong": [
+        "The author",
+        "The genus",
+        "The species word"
+      ],
+      "e": "Botany: Artemisia vulgaris L.: author abbreviated, no year. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-04",
+      "q": "Who is Nakai here?",
+      "answer": "The original author",
+      "wrong": [
+        "The one who moved it",
+        "The species",
+        "The year"
+      ],
+      "e": "Botany, moved species: Artemisia montana (Nakai) Pamp. Original author in brackets + the author who moved it. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-05",
+      "q": "What does zoology add after the author?",
+      "answer": "The year",
+      "wrong": [
+        "A rank",
+        "A country",
+        "A code number"
+      ],
+      "e": "Zoology: Homo sapiens Linnaeus, 1758: author + year. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-06",
+      "q": "What do the brackets show here?",
+      "answer": "The species changed genus",
+      "wrong": [
+        "The name is invalid",
+        "The author is unknown",
+        "It is a subspecies"
+      ],
+      "e": "Zoology, moved species: Pan troglodytes (Blumenbach, 1775). Author + year in brackets; the mover is not given. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-07",
+      "q": "Where are family names italic?",
+      "answer": "In botany",
+      "wrong": [
+        "In zoology",
+        "In both",
+        "In neither"
+      ],
+      "e": "Botany italicises higher taxa (Asteraceae); zoology does not (Hominidae). (p. 24–25).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-08",
+      "q": "What is the starting year for zoology?",
+      "answer": "1758",
+      "wrong": [
+        "1753",
+        "1707",
+        "1999"
+      ],
+      "e": "Starting points: 1753 = botany and mycology. 1758 = zoology (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-09",
+      "q": "Which code covers animals?",
+      "answer": "ICZN",
+      "wrong": [
+        "ICN",
+        "ICNP",
+        "PhyloCode"
+      ],
+      "e": "ICN (algae, fungi, plants): latest 2017 (Shenzhen). ICZN (animals): 1999 (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-10",
+      "q": "Which code covers bacteria?",
+      "answer": "ICNP",
+      "wrong": [
+        "ICN",
+        "ICZN",
+        "BioCode"
+      ],
+      "e": "ICNP (bacteria, archaea): latest 2015. Other codes cover cultivated plants and viruses. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-11",
+      "q": "Which draft has no mandatory ranks?",
+      "answer": "PhyloCode",
+      "wrong": [
+        "BioCode",
+        "ICZN",
+        "ICN"
+      ],
+      "e": "BioCode (1997/2011): harmonise terms across fields. PhyloCode (1998): phylogenetic naming, no mandatory ranks (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-12",
+      "q": "Which one is the science?",
+      "answer": "Taxonomy",
+      "wrong": [
+        "Nomenclature",
+        "Both equally",
+        "Neither"
+      ],
+      "e": "Nomenclature only follows taxonomy: taxonomy is the science, nomenclature the tool. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-13",
+      "q": "Which is one of the five principles?",
+      "answer": "Typification",
+      "wrong": [
+        "Parsimony",
+        "Convergence",
+        "Totipotency"
+      ],
+      "e": "Five principles: priority, availability, typification, homonymy, synonymy. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-01",
+      "q": "Which name wins by priority?",
+      "answer": "The oldest",
+      "wrong": [
+        "The newest",
+        "The shortest",
+        "The most popular"
+      ],
+      "e": "Priority: the oldest name is used; later names for the same taxon are junior synonyms. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-02",
+      "q": "Which is the junior synonym?",
+      "answer": "gibbifrons (1887)",
+      "wrong": [
+        "japonica (1879)",
+        "Both are valid",
+        "Neither is valid"
+      ],
+      "e": "Example: japonica (1879) and gibbifrons (1887) proved identical. So gibbifrons is the junior synonym. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-03",
+      "q": "How is \"mülleri\" written?",
+      "answer": "muelleri",
+      "wrong": [
+        "mülleri",
+        "muller",
+        "mullerius"
+      ],
+      "e": "Availability needs: published after 1753 (plants) / 1758 (animals), binominal, Latin alphabet (mülleri → muelleri). (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-04",
+      "q": "What must online animal names be registered in?",
+      "answer": "ZooBank",
+      "wrong": [
+        "BioCode",
+        "A museum",
+        "A newspaper"
+      ],
+      "e": "Publication: on paper; CD-ROM only 1985–2013; online after 1 Jan 2013 if registered in ZooBank. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-05",
+      "q": "What is a holotype?",
+      "answer": "The specimen fixing a species name",
+      "wrong": [
+        "The oldest name ever printed for it",
+        "The family name that sits above it",
+        "A drawing of where the animal lives"
+      ],
+      "e": "Typification: species names are tied to a holotype, a specimen kept in a museum (formerly syntypes). (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-06",
+      "q": "What is the type of a family name?",
+      "answer": "A type genus",
+      "wrong": [
+        "A holotype",
+        "A type species",
+        "A type order"
+      ],
+      "e": "Genus names → type species. Family names → type genus. Example: the holotype of Pteroloma harmandi (1903) is in Paris. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-07",
+      "q": "What happens to a junior homonym?",
+      "answer": "It must be replaced",
+      "wrong": [
+        "It becomes valid",
+        "It is merged",
+        "Nothing"
+      ],
+      "e": "Homonymy: the same name can't be used for different taxa. The older (senior) one stays; the junior is replaced. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-08",
+      "q": "Are Laridae and Larridae homonyms?",
+      "answer": "No",
+      "wrong": [
+        "Yes",
+        "Only in botany",
+        "Only after 2013"
+      ],
+      "e": "One letter is enough: Laridae (birds) and Larridae (wasps) are not homonyms. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-09",
+      "q": "Why was paleosibiricus created?",
+      "answer": "To replace a junior homonym",
+      "wrong": [
+        "To mark a new species",
+        "To honour a country",
+        "To follow botany"
+      ],
+      "e": "Example: a moved sibiricus became a junior homonym and was renamed H. paleosibiricus. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-10",
+      "q": "When can two groups share a name?",
+      "answer": "Under different codes",
+      "wrong": [
+        "Never",
+        "Within one code",
+        "Only if extinct"
+      ],
+      "e": "Homonyms are allowed across codes: Iris (plant and mantid), Bacillus (bacterium and stick insect). (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-11",
+      "q": "What are synonyms?",
+      "answer": "Different names, same taxon",
+      "wrong": [
+        "Same name, different taxa",
+        "Names without authors",
+        "Names in two languages"
+      ],
+      "e": "Synonymy = different names for the same taxon; the oldest is valid. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-01",
+      "q": "What are everyday language names called?",
+      "answer": "Vernacular",
+      "wrong": [
+        "Scientific",
+        "Binominal",
+        "Typified"
+      ],
+      "e": "Vernacular names differ by language (dog, pes, Hund). Scientific names come from Latin, Greek or modern languages (Canis = dog, arctos = bear). (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-02",
+      "q": "Which is a very short genus name?",
+      "answer": "Aa",
+      "wrong": [
+        "Agra",
+        "Iris",
+        "Pan"
+      ],
+      "e": "Names can be puns (Jentozkus, Bezesporum) or curious: Aa (shortest), Oops (a spider), This (a fly). (p. 39–41).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-03",
+      "q": "The 64-character name belongs to what?",
+      "answer": "A bacterium",
+      "wrong": [
+        "A fly",
+        "A beetle",
+        "A plant"
+      ],
+      "e": "Longest: a fly, Parastratiosphecomyia (42 characters), and a bacterium, Myxococcus llanfair… (64 characters, after a Welsh village). (p. 42–43).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-04",
+      "q": "Which genus has Agra cadabra?",
+      "answer": "Beetles",
+      "wrong": [
+        "Spiders",
+        "Moths",
+        "Fungi"
+      ],
+      "e": "Agra beetles (> 600 species; Terry Erwin named about half): Agra cadabra, A. phobia. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-05",
+      "q": "What is Neopalpa donaldtrumpi?",
+      "answer": "A moth",
+      "wrong": [
+        "A fungus",
+        "A beetle",
+        "A snail"
+      ],
+      "e": "Spongiforma squarepantsii: fungus. Agathidium vaderi: beetle. Neopalpa donaldtrumpi: moth. Daimophyllon dio, D. ozzyosbournei: rove beetles (2025) (p. 45–49).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-06",
+      "q": "Which classification is preferred?",
+      "answer": "Cladistic",
+      "wrong": [
+        "Phenetic",
+        "Intuitive",
+        "Alphabetical"
+      ],
+      "e": "Conclusions. Cladistic classification is preferred, though many groups still lack modern classifications. Ask a taxonomist before publishing names.",
+      "m": true
+    },
+    {
+      "id": "t11-c3-14",
+      "q": "What is shortened in A. vulgaris L.?",
+      "answer": "The genus",
+      "wrong": [
+        "The year",
+        "The family",
+        "The species word"
+      ],
+      "e": "A. vulgaris L. has the genus abbreviated. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-15",
+      "q": "What is a three-part name called?",
+      "answer": "Trinomen",
+      "wrong": [
+        "Binomen",
+        "Synonym",
+        "Homonym"
+      ],
+      "e": "Homo sapiens sapiens is a trinomen (a subspecies). (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-16",
+      "q": "What do brackets inside Homo (Homo) show?",
+      "answer": "A subgenus",
+      "wrong": [
+        "The author",
+        "The year",
+        "A family"
+      ],
+      "e": "Homo (Homo) sapiens: the brackets show the subgenus. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t11-c3-17",
+      "q": "In which genus was the chimpanzee first?",
+      "answer": "Simia",
+      "wrong": [
+        "Pan",
+        "Homo",
+        "Canis"
+      ],
+      "e": "Pan troglodytes was first named Simia troglodytes. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t11-c4-12",
+      "q": "Where were both species moved?",
+      "answer": "Pseudopyrochroa",
+      "wrong": [
+        "Helophorus",
+        "Pteroloma",
+        "Bacillus"
+      ],
+      "e": "In the synonym example both species were moved to Pseudopyrochroa. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-07",
+      "q": "What are Aaadonta and Zyzzyxdonta?",
+      "answer": "Snails",
+      "wrong": [
+        "Beetles",
+        "Spiders",
+        "Moths"
+      ],
+      "e": "Aaadonta and Zyzzyxdonta are snails. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t11-c5-08",
+      "q": "What does africanus mean?",
+      "answer": "African",
+      "wrong": [
+        "Ancient",
+        "Small",
+        "Dark"
+      ],
+      "e": "africanus means African; Yamagutiplectognathotrema is a very long name. (p. 38–41).",
+      "m": true
     }
   ],
   "vocab": [

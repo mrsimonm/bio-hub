@@ -152,6 +152,666 @@
         "NADPH"
       ],
       "e": "Complex I reduces ubiquinone to ubiquinol, which passes electrons on. (Slides: s. 37)"
+    },
+    {
+      "id": "t7-c1-01",
+      "q": "What does catabolism do?",
+      "answer": "Breaks molecules down",
+      "wrong": [
+        "Builds large molecules",
+        "Copies DNA",
+        "Divides the cell"
+      ],
+      "e": "Catabolism: breaks complex molecules into simple ones, captures energy and gives building material. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-02",
+      "q": "What does anabolism do?",
+      "answer": "Builds larger molecules",
+      "wrong": [
+        "Breaks molecules down",
+        "Releases all energy as heat",
+        "Digests food"
+      ],
+      "e": "Anabolism: uses energy and simple molecules to build larger ones. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-03",
+      "q": "Where is the energy in food?",
+      "answer": "In chemical bonds",
+      "wrong": [
+        "In the nuclei",
+        "In water only",
+        "In vitamins only"
+      ],
+      "e": "Food = a mixture of molecules whose chemical bonds provide energy. (s. 5).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-04",
+      "q": "How do cells oxidise food?",
+      "answer": "Gradually, step by step",
+      "wrong": [
+        "In one sudden burst",
+        "Without enzymes",
+        "Only with light"
+      ],
+      "e": "Cells get energy by gradual, stepwise, enzyme-catalysed oxidation, so it can be harvested. (s. 6).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-05",
+      "q": "What is oxidation?",
+      "answer": "Removal of electrons",
+      "wrong": [
+        "Gain of electrons",
+        "Gain of hydrogen",
+        "Loss of oxygen"
+      ],
+      "e": "Oxidation & reduction. Oxidation = adding oxygen, or more generally removing electrons (Fe²⁺ → Fe³⁺). (s. 7).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-06",
+      "q": "What always accompanies oxidation?",
+      "answer": "Reduction",
+      "wrong": [
+        "Condensation",
+        "Hydrolysis",
+        "Fermentation"
+      ],
+      "e": "Electrons are conserved, so oxidation always occurs together with reduction (redox). This even applies to partial electron shifts. (s. 7–8).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-07",
+      "q": "Dehydrogenation is what?",
+      "answer": "Oxidation",
+      "wrong": [
+        "Reduction",
+        "Condensation",
+        "Phosphorylation"
+      ],
+      "e": "Picking up e⁻ usually picks up H⁺ too: A + e⁻ + H⁺ → AH. Hydrogenation = reduction, dehydrogenation = oxidation. (s. 9).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-08",
+      "q": "Which has the most C–H bonds?",
+      "answer": "Methane",
+      "wrong": [
+        "Methanol",
+        "Formic acid",
+        "CO₂"
+      ],
+      "e": "In organic molecules, reduction increases the number of C–H bonds; oxidation lowers it. Methane → methanol → formaldehyde → formic acid → CO₂. (s. 10).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-01",
+      "q": "Which is an activated carrier?",
+      "answer": "NADH",
+      "wrong": [
+        "Glucose",
+        "Oxygen",
+        "Water"
+      ],
+      "e": "Activated carriers store energy for a short time and move it to where building happens. Main ones: ATP, NADH, NADPH. (s. 11).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-02",
+      "q": "What are carriers' formations coupled to?",
+      "answer": "A favourable reaction",
+      "wrong": [
+        "An unfavourable one",
+        "DNA replication",
+        "Cell division"
+      ],
+      "e": "Their formation is coupled to an energetically favourable reaction. (s. 12).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-03",
+      "q": "Which reaction is favourable?",
+      "answer": "ATP → ADP",
+      "wrong": [
+        "ADP → ATP",
+        "Both",
+        "Neither"
+      ],
+      "e": "ATP: making it from ADP is unfavourable; splitting it back is favourable. (s. 13).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-04",
+      "q": "What does ATP often transfer?",
+      "answer": "Its terminal phosphate",
+      "wrong": [
+        "Its adenine",
+        "Its sugar",
+        "An electron pair"
+      ],
+      "e": "ATP drives unfavourable reactions, often by passing its terminal phosphate to another molecule. (s. 14).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-05",
+      "q": "What forms in step 1?",
+      "answer": "A high-energy intermediate",
+      "wrong": [
+        "The final product A–B",
+        "A new ATP",
+        "A molecule of oxygen"
+      ],
+      "e": "Condensation with ATP, step 1: B–OH + ATP → a high-energy intermediate (B–O–PO₃) + ADP. (s. 15).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-06",
+      "q": "What is released in step 2?",
+      "answer": "Pi",
+      "wrong": [
+        "ATP",
+        "CO₂",
+        "NADH"
+      ],
+      "e": "Step 2: A–H + intermediate → A–B + Pi. (s. 15).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-07",
+      "q": "What is added to glutamic acid to make glutamine?",
+      "answer": "NH₃",
+      "wrong": [
+        "CO₂",
+        "NADH",
+        "Glucose"
+      ],
+      "e": "Example: synthesis of glutamine from glutamic acid + NH₃, using ATP. (s. 16).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-08",
+      "q": "What do NAD⁺ and NADP⁺ carry?",
+      "answer": "Electrons and hydrogen",
+      "wrong": [
+        "Phosphate groups",
+        "Amino acids",
+        "Oxygen"
+      ],
+      "e": "NAD⁺ and NADP⁺ carry high-energy electrons and hydrogen in redox reactions. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-09",
+      "q": "How many electrons does NAD⁺ accept?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "3"
+      ],
+      "e": "They become NADH / NADPH by accepting 2 e⁻ + H⁺ (a hydride ion) on the nicotinamide ring. (s. 17).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-10",
+      "q": "What does NADP⁺ have extra?",
+      "answer": "A phosphate group",
+      "wrong": [
+        "A second ring",
+        "An electron",
+        "A methyl group"
+      ],
+      "e": "NADP⁺ has an extra phosphate group. It changes the shape, not the electron carrying, so they bind different enzymes. (s. 18).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-11",
+      "q": "Which carrier serves anabolism?",
+      "answer": "NADPH",
+      "wrong": [
+        "NADH",
+        "FADH₂",
+        "ADP"
+      ],
+      "e": "NADPH → anabolism. NADH → catabolism (s. 19).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-01",
+      "q": "Where does glycolysis happen?",
+      "answer": "Cytosol",
+      "wrong": [
+        "Matrix",
+        "Nucleus",
+        "Golgi"
+      ],
+      "e": "Glycolysis. The central ATP-producing pathway: anaerobic, in all organisms, in the cytosol. (s. 20).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-02",
+      "q": "What does one glucose become?",
+      "answer": "2 pyruvate",
+      "wrong": [
+        "1 pyruvate",
+        "6 CO₂",
+        "2 citrate"
+      ],
+      "e": "1 glucose (6C) → 2 pyruvate (3C), using NAD⁺. (s. 20).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-03",
+      "q": "What is the net ATP of glycolysis?",
+      "answer": "2",
+      "wrong": [
+        "4",
+        "30",
+        "36"
+      ],
+      "e": "It uses 2 ATP early and yields 4 ATP later. Net: 2 ATP + 2 NADH per glucose. (s. 21).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-04",
+      "q": "What is the end product of glycolysis?",
+      "answer": "Pyruvate",
+      "wrong": [
+        "Acetyl-CoA",
+        "Lactate",
+        "Citrate"
+      ],
+      "e": "Late steps: glyceraldehyde 3-phosphate → … → phosphoenolpyruvate → pyruvate (+ATP). (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-05",
+      "q": "What happens without O₂?",
+      "answer": "Fermentation",
+      "wrong": [
+        "Respiration",
+        "Citric acid cycle",
+        "Photosynthesis"
+      ],
+      "e": "Fermentation vs respiration. For most animal and plant cells, glycolysis is only a prelude. Without O₂ → fermentation; with O₂ → respiration. (s. 25).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-06",
+      "q": "Which is a fermentation product?",
+      "answer": "Lactate",
+      "wrong": [
+        "Acetyl-CoA",
+        "Citrate",
+        "Glucose"
+      ],
+      "e": "In fermentation pyruvate stays in the cytosol and is excreted as ethanol + CO₂ or lactate. (s. 26).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-07",
+      "q": "What does fermentation regenerate?",
+      "answer": "NAD⁺",
+      "wrong": [
+        "ATP synthase",
+        "Oxygen",
+        "Glucose"
+      ],
+      "e": "Why ferment? NADH gives up electrons, so NAD⁺ is regenerated for more glycolysis. (s. 27).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-08",
+      "q": "Which human tissue can ferment?",
+      "answer": "Skeletal muscle",
+      "wrong": [
+        "Compact bone",
+        "Nerve fibres",
+        "Outer skin"
+      ],
+      "e": "It happens in yeasts and bacteria, and in skeletal muscle short of O₂. (s. 28).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-09",
+      "q": "Which fermentation releases CO₂?",
+      "answer": "Alcoholic",
+      "wrong": [
+        "Lactate",
+        "Both",
+        "Neither"
+      ],
+      "e": "Lactate fermentation: pyruvate → lactate. Alcoholic: pyruvate → acetaldehyde + CO₂ → ethanol. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-10",
+      "q": "What does pyruvate become in mitochondria?",
+      "answer": "Acetyl-CoA and CO₂",
+      "wrong": [
+        "Lactate and water",
+        "Ethanol and oxygen",
+        "Glucose and NADH"
+      ],
+      "e": "Respiration needs O₂: pyruvate enters the mitochondrion → CO₂ + acetyl-CoA. (s. 29).",
+      "m": true
+    },
+    {
+      "id": "t7-c3-11",
+      "q": "What are the final products?",
+      "answer": "CO₂ and water",
+      "wrong": [
+        "Ethanol and O₂",
+        "Lactate and ATP",
+        "Glucose and CO₂"
+      ],
+      "e": "The acetyl group is fully oxidised to CO₂ + H₂O, using an electron chain and an H⁺ gradient. Fats and proteins are oxidised too. (s. 29).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-01",
+      "q": "Where is the respiratory chain?",
+      "answer": "Crista membranes",
+      "wrong": [
+        "Outer membrane",
+        "Matrix",
+        "Cytosol"
+      ],
+      "e": "Mitochondrion. The inner boundary membrane handles protein import and new membrane. Crista membranes hold ATP synthase and the respiratory chain. (s. 32).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-02",
+      "q": "What is the second step?",
+      "answer": "Citric acid cycle",
+      "wrong": [
+        "Glycolysis",
+        "Oxidative phosphorylation",
+        "Electron-transport chain"
+      ],
+      "e": "Four steps of respiration: Glycolysis. Citric acid cycle. Electron-transport chain. Oxidative phosphorylation.",
+      "m": true
+    },
+    {
+      "id": "t7-c4-03",
+      "q": "Where does the citric acid cycle run?",
+      "answer": "Mitochondrial matrix",
+      "wrong": [
+        "Cytosol",
+        "Crista membrane",
+        "Nucleus"
+      ],
+      "e": "Citric acid cycle. It runs in the mitochondrial matrix. Main products: CO₂, NADH and FADH₂. (s. 33).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-04",
+      "q": "Which step uses O₂ directly?",
+      "answer": "Oxidative phosphorylation",
+      "wrong": [
+        "Glycolysis in the cytosol",
+        "The citric acid cycle",
+        "Alcoholic fermentation"
+      ],
+      "e": "It needs O₂ only indirectly, to get NAD⁺ back. Only oxidative phosphorylation uses O₂ directly. (s. 33).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-05",
+      "q": "What joins the acetyl group?",
+      "answer": "Oxaloacetate",
+      "wrong": [
+        "Pyruvate",
+        "Citrate",
+        "Ubiquinone"
+      ],
+      "e": "Acetyl (2C) + oxaloacetate (4C) → citric acid (6C). (s. 34).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-06",
+      "q": "What is regenerated each turn?",
+      "answer": "Oxaloacetate",
+      "wrong": [
+        "Acetyl-CoA",
+        "Glucose",
+        "Oxygen"
+      ],
+      "e": "Citric acid is oxidised 6C → 5C → 4C, and oxaloacetate is regenerated. (s. 34).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-07",
+      "q": "How many NADH per turn?",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "8"
+      ],
+      "e": "Per turn: 3 NADH, 1 GTP, 1 FADH₂, 2 CO₂ (8 steps) (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-08",
+      "q": "Where is most energy released?",
+      "answer": "Electron-transport chain",
+      "wrong": [
+        "Glycolysis in the cytosol",
+        "The citric acid cycle",
+        "Lactate fermentation"
+      ],
+      "e": "Electron-transport chain. Most chemical energy is released here. NADH and FADH₂ pass electrons to the chain in the inner membrane. (s. 35).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-09",
+      "q": "Where is H⁺ pumped to?",
+      "answer": "Intermembrane space",
+      "wrong": [
+        "Mitochondrial matrix",
+        "Cytosol of the cell",
+        "Nucleus of the cell"
+      ],
+      "e": "The energy pumps H⁺ from the matrix to the intermembrane space. The gradient powers ATP synthesis. (s. 35).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-10",
+      "q": "Which complex accepts electrons from NADH?",
+      "answer": "Complex I",
+      "wrong": [
+        "Cytochrome c oxidase",
+        "Cytochrome b-c1",
+        "ATP synthase"
+      ],
+      "e": "Complex I (NADH dehydrogenase) takes electrons from NADH, passing them via FMN and 8 iron–sulfur clusters. (s. 37).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-11",
+      "q": "What is reduced ubiquinone called?",
+      "answer": "Ubiquinol",
+      "wrong": [
+        "Cytochrome c",
+        "FADH₂",
+        "Hydride"
+      ],
+      "e": "It passes them to ubiquinone (a lipid-soluble carrier, Q), which becomes ubiquinol. Succinate dehydrogenase also feeds ubiquinone. (s. 37).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-12",
+      "q": "Where does b-c1 send electrons?",
+      "answer": "Cytochrome c",
+      "wrong": [
+        "Oxygen",
+        "NAD⁺",
+        "Complex I"
+      ],
+      "e": "Cytochrome b-c1 complex: a dimer, each half with 3 hemes + 1 Fe–S cluster. It passes electrons to cytochrome c. (s. 38).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-13",
+      "q": "How many electrons does cytochrome c carry?",
+      "answer": "One",
+      "wrong": [
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "e": "Cytochrome c: a small soluble protein in the crista space, carrying one electron at a time. (s. 38).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-14",
+      "q": "Which metal does cytochrome c oxidase contain?",
+      "answer": "Copper",
+      "wrong": [
+        "Zinc",
+        "Magnesium",
+        "Calcium"
+      ],
+      "e": "Cytochrome c oxidase: 2 hemes + 3 copper atoms. It passes electrons to O₂. (s. 39).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-15",
+      "q": "One O₂ gives how many water molecules?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "6"
+      ],
+      "e": "4 electrons + 4 protons turn 1 O₂ into 2 H₂O. (s. 39–40).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-16",
+      "q": "How much ATP from complete oxidation of glucose?",
+      "answer": "About 30",
+      "wrong": [
+        "About 2",
+        "About 100",
+        "About 4"
+      ],
+      "e": "1 glucose fully oxidised → about 30 ATP. Glycolysis alone → 2 ATP. (s. 41).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-17",
+      "q": "What do other foods do?",
+      "answer": "Enter the same pathways",
+      "wrong": [
+        "Skip mitochondria",
+        "Need light",
+        "Become DNA"
+      ],
+      "e": "Proteins → amino acids, carbohydrates → sugars, fats → glycerol + fatty acids. They all enter the same pathways. (s. 42).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-09",
+      "q": "What is released besides products?",
+      "answer": "Heat and wastes",
+      "wrong": [
+        "Light and DNA",
+        "Nothing",
+        "Chlorophyll"
+      ],
+      "e": "Metabolism releases heat and wastes. (s. 3).",
+      "m": true
+    },
+    {
+      "id": "t7-c1-10",
+      "q": "Which proteins does cell energy power?",
+      "answer": "Motor proteins",
+      "wrong": [
+        "Histone proteins",
+        "Capsid proteins",
+        "Lamin proteins"
+      ],
+      "e": "Cell energy also powers motor and carrier proteins. (s. 2).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-12",
+      "q": "What does ATP stand for?",
+      "answer": "Adenosine triphosphate",
+      "wrong": [
+        "Adenine diphosphate",
+        "Amino tripeptide",
+        "Acetyl phosphate"
+      ],
+      "e": "ATP stands for adenosine triphosphate. (s. 13).",
+      "m": true
+    },
+    {
+      "id": "t7-c2-13",
+      "q": "How can a carrier hold energy?",
+      "answer": "As electrons",
+      "wrong": [
+        "As light",
+        "As body heat",
+        "As water"
+      ],
+      "e": "Carriers hold energy as a transferable chemical group or as high-energy electrons. (s. 11).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-18",
+      "q": "What does FMN stand for?",
+      "answer": "Flavin mononucleotide",
+      "wrong": [
+        "Ferric metal nucleus",
+        "Folded membrane net",
+        "Free matrix nitrogen"
+      ],
+      "e": "FMN stands for flavin mononucleotide. (s. 37).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-19",
+      "q": "What else is cytochrome b-c1 called?",
+      "answer": "Cytochrome c reductase",
+      "wrong": [
+        "Cytochrome c oxidase",
+        "NADH dehydrogenase",
+        "ATP synthase"
+      ],
+      "e": "The cytochrome b-c1 complex is also called cytochrome c reductase. (s. 37).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-20",
+      "q": "Where is new membrane inserted?",
+      "answer": "Inner boundary membrane",
+      "wrong": [
+        "Outer mitochondrial membrane",
+        "Tips of the cristae",
+        "Middle of the matrix"
+      ],
+      "e": "The inner boundary membrane inserts new membrane. (s. 32).",
+      "m": true
+    },
+    {
+      "id": "t7-c4-21",
+      "q": "What is assembled at the inner boundary membrane?",
+      "answer": "Respiratory complexes",
+      "wrong": [
+        "Chromosomes",
+        "Cytosol ribosomes",
+        "Cell walls"
+      ],
+      "e": "Respiratory complexes are assembled there too. (s. 32).",
+      "m": true
     }
   ],
   "vocab": [

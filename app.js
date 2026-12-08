@@ -42,7 +42,8 @@ var ALL=GEO.ALL,CUR=null;
 GEO.register=function(t){
   t.Q=t.Q||[];t.VOC=t.VOC||[];t.VCON=t.VCON||[];t.steps=t.steps||[];
   GEO.topics.push(t);GEO.byId[t.id]=t;
-  t.Q.forEach(function(q){if(ALL[q.id])console.error("Duplicate question id "+q.id);q.t=t.id;ALL[q.id]=q});
+  /* M = the small card questions of Learn: reviewable, but not part of the tests */
+  t.Q.concat(t.M||[]).forEach(function(q){if(ALL[q.id])console.error("Duplicate question id "+q.id);q.t=t.id;ALL[q.id]=q});
 };
 GEO.planned=[];
 
@@ -257,14 +258,16 @@ function giveHint(box,q,order,btn){
 function renderCheck(elm){
   var q=ALL[elm.getAttribute("data-q")];if(!q){elm.innerHTML='<p style="color:var(--no)">Missing question '+esc(elm.getAttribute("data-q"))+'</p>';console.error("Missing question "+elm.getAttribute("data-q"));return}
   var o=optsHTML(q);
-  elm.innerHTML='<div class="qh">Check'+(q.y?' · why question':'')+'</div><p class="qtext">'+esc(q.q)+'</p><div class="opts">'+o.html+'</div><button class="ghost" style="margin-top:8px" data-hint>Hint</button><div class="hint" hidden>'+esc(q.h)+'</div><div class="fb" hidden></div>';
+  elm._ok=false;if(q.m)elm.classList.add("mini");
+  elm.innerHTML='<div class="qh">'+(elm.classList.contains("recall")?'Remember this?':'Check')+(q.y?' · why question':'')+'</div><p class="qtext">'+esc(q.q)+'</p><div class="opts">'+o.html+'</div><button class="ghost" style="margin-top:8px" data-hint>Hint</button><div class="hint" hidden>'+esc(q.h)+'</div><div class="fb" hidden></div>';
   elm.onclick=function(ev){
     var hb=ev.target.closest("[data-hint]");if(hb){giveHint(elm,q,o.order,hb);return}
+    if(ev.target.closest("[data-retry]")){renderCheck(elm);if(GEO._chk)GEO._chk(elm);return}
     var b=ev.target.closest(".opt");if(!b||b.disabled)return;
-    var k=+b.getAttribute("data-k"),ok=o.order[k].ok;
+    var k=+b.getAttribute("data-k"),ok=o.order[k].ok;elm._ok=ok;
     $$(".opt",elm).forEach(function(x,n){x.disabled=true;if(o.order[n].ok)x.classList.add("ok");else if(n===k)x.classList.add("no")});
     var fb=$(".fb",elm);fb.hidden=false;fb.className="fb "+(ok?"good":"bad");
-    fb.innerHTML=(ok?"<b>✓ Correct!</b> ":"<b>✗ Not quite.</b> The answer is <b>"+esc(q.o[0])+"</b>. ")+esc(q.e)+(ok?"":glossWhy(q.o[0],o.order[k].t))+(ok?"":" <i>Added to Review.</i>");
+    fb.innerHTML=(ok?"<b>✓ Correct!</b> ":"<b>✗ Not quite.</b> The answer is <b>"+esc(q.o[0])+"</b>. ")+esc(q.e)+(ok?"":glossWhy(q.o[0],o.order[k].t))+(ok?"":" <i>Added to Review.</i>")+(!ok&&q.m?'<div><button class="btn" data-retry>Try again</button></div>':'');
     mark(q,ok);xp(ok?10:2);fx(elm,ok?"pop":"shake");
     if(GEO._chk)GEO._chk(elm);
   };
@@ -460,14 +463,16 @@ function showStep(n){
   el("stepnum").textContent="Step "+(n+1)+" of "+steps.length+": "+steps[n].getAttribute("data-title");
   drawBites(n);
   el("prev").disabled=n===0;
-  el("next").textContent=n===steps.length-1?"Finish ✓":"Next →";
+  el("next").textContent=n===steps.length-1?"Finish ✓":"Next step →";
   el("navmid").textContent=(n+1)+" / "+steps.length;
   rail();window.scrollTo(0,0);
 }
 el("rail").onclick=function(ev){var b=ev.target.closest("button[data-n]");if(b)showStep(+b.getAttribute("data-n"))};
 el("prev").onclick=function(){showStep(tp(CUR.id).step-1)};
 function stepDone(n){var st=tp(CUR.id);if(!st.done[n]){st.done[n]=true;save();xp(20,"step "+(n+1)+" done");if(Object.keys(st.done).filter(function(k){return st.done[k]&&+k<steps.length}).length===steps.length){confetti();setTimeout(function(){toast("Every step of this lecture done!",true)},300)}}}
-el("next").onclick=function(){var st=tp(CUR.id),n=st.step;if(drillBlocks(n)){drillNag(n);return}stepDone(n);if(n===steps.length-1)go(CUR.id+"-cards");else showStep(n+1)};
+/* in bite mode a step that is not done yet cannot be skipped: be on its last card with it answered */
+function cardsLeft(n){var a=steps[n];if(!a||S.full||tp(CUR.id).done[n])return false;var b=$$(".bite",a),at=a._at||1;return at<b.length||$$(".chk",b[at-1]).some(chkOpen)}
+el("next").onclick=function(){var st=tp(CUR.id),n=st.step;if(cardsLeft(n)){toast("Finish the cards in this step first");return}if(drillBlocks(n)){drillNag(n);return}stepDone(n);if(n===steps.length-1)go(CUR.id+"-cards");else showStep(n+1)};
 el("steps").addEventListener("click",function(e){if(e.target.closest("[data-gocards]")){if(drillBlocks(steps.length-1)){drillNag(steps.length-1);return}stepDone(steps.length-1);go(CUR.id+"-cards")}});
 
 /* ---------- bite-size learning: each step is cut into short bits, revealed one at a time ---------- */
@@ -745,9 +750,45 @@ function addActivities(art){
     else GEO.sorter(host,a.items.map(function(x){return [x[0],String(x[1]),x[2]||""]}),a.groups.map(function(g,i){return [String(i),g]}));
   });
 }
+/* a long list is cut into small lists; a "↳" line stays with the line above it when it fits */
+function splitLists(art){
+  $$(":scope > ul, :scope > ol",art).forEach(function(l){
+    var groups=[],g=null,len=0,num=1;
+    Array.prototype.slice.call(l.children).forEach(function(li){
+      var t=(li.textContent||"").trim(),max=t.charAt(0)==="↳"?340:200;
+      if(!g||len+t.length>max){g=[];groups.push(g);len=0}
+      g.push(li);len+=t.length;
+    });
+    if(groups.length<2)return;
+    groups.forEach(function(g){var c=l.cloneNode(false);if(l.tagName==="OL"){c.start=num;num+=g.length}g.forEach(function(li){c.appendChild(li)});l.parentNode.insertBefore(c,l)});
+    l.remove();
+  });
+}
+/* steps with card questions: one card = the text written before a question, then that question.
+   Each question comes back two cards later, so every fact is asked at least twice. */
+function authoredCards(kids){
+  var out=[],cur=[],asked=[],later=[],drill=null;
+  function recall(id){var d=document.createElement("div");d.className="chk recall";d.setAttribute("data-q",id);renderCheck(d);out.push([d])}
+  kids.forEach(function(nd){
+    if(nd.classList.contains("sdwrap")){drill=nd;return}
+    if(nd.classList.contains("chk")){
+      var q=ALL[nd.getAttribute("data-q")];
+      if(!q||!q.m){later.push(nd);return}
+      cur.push(nd);out.push(cur);cur=[];asked.push(q.id);
+      if(asked.length>2)recall(asked[asked.length-3]);
+      return;
+    }
+    cur.push(nd);
+  });
+  if(cur.length)out.push(cur);
+  asked.slice(-2).forEach(recall);
+  later.forEach(function(c){out.push([c])});
+  if(drill)out.push([drill]);
+  return out;
+}
 function makeBites(art){
   var hadWidget=!!art.querySelector(WSEL);
-  splitTables(art);testMe(art);addActivities(art);
+  splitTables(art);splitLists(art);testMe(art);addActivities(art);
   {var dr=stepDrill(art,steps.indexOf(art));if(dr){var ch=$$(":scope > .chk",art)[0],tl=$$(":scope > .row",art).filter(function(r){return r.querySelector("[data-gocards]")})[0];art.insertBefore(dr,ch||tl||null)}}
   var kids=Array.prototype.slice.call(art.children),h2=kids.shift(),tail=null;
   if(kids.length&&kids[kids.length-1].querySelector&&kids[kids.length-1].querySelector("[data-gocards]"))tail=kids.pop();
@@ -756,12 +797,14 @@ function makeBites(art){
   function push(){if(cur.length){chunks.push(cur);cur=[];len=0}}
   body.forEach(function(nd){
     var tag=nd.tagName.toLowerCase(),box=nd.classList.contains("box"),flow=tag==="p"||tag==="ul"||tag==="ol"||nd.classList.contains("tw")||nd.classList.contains("twg");
-    if(tag==="h3"||nd.classList.contains("sdwrap")||nd.classList.contains("act")||(box&&len>220)||(flow&&len>450))push();
+    if(tag==="h3"||nd.classList.contains("sdwrap")||nd.classList.contains("act")||(box&&len>220)||(flow&&len>220))push();
     cur.push(nd);len+=(nd.textContent||"").length;
   });
   push();
   for(var i=0;i<chunks.length-1;i++){if(txtLen(chunks[i])<140&&!interactive(chunks[i])){chunks[i+1]=chunks[i].concat(chunks[i+1]);chunks.splice(i,1);i--}}
   if(!chunks.length)chunks=[[]];
+  var authored=checks.some(function(c){var q=ALL[c.getAttribute("data-q")];return q&&q.m});
+  if(authored){chunks=authoredCards(kids);checks=[];art.classList.add("micro")}
   /* put each check right after the bit that teaches its answer */
   var cum=[],acc="";chunks.forEach(function(c){acc+=" "+c.map(function(n){return n.textContent||""}).join(" ").toLowerCase();cum.push(acc)});
   checks.forEach(function(c){
@@ -778,31 +821,47 @@ function makeBites(art){
   if(tail)tail.classList.add("steptail");
 }
 function curStepN(){var st=tp(CUR.id),v=el("v-learn");if(v&&!v.hidden&&steps.length){var k=steps.findIndex(function(a){return !a.hidden});if(k>=0&&k!==st.step){st.step=k;save()}}return st.step}
+function chkOpen(c){if(c.classList.contains("mini"))return !c._ok;var f=$(".fb",c);return !!(f&&f.hidden)}
+/* one card on screen at a time. st.bites = the furthest card reached, art._at = the card being looked at */
 function drawBites(n,scroll){
   var art=steps[n];if(!art)return;var st=tp(CUR.id),bites=$$(".bite",art),N=bites.length,full=S.full;
-  var r=full?N:Math.max(1,Math.min(N,+st.bites[n]||1));
+  var r=full?N:Math.max(1,Math.min(N,+st.bites[n]||1)),v=Math.max(1,Math.min(r,art._at||r));art._at=v;
   el("v-learn").classList.toggle("full",full);el("fulltoggle").textContent=full?"Bite-size mode":"Show whole step";
-  bites.forEach(function(b,i){b.hidden=i>=r});
-  var hasTest=bites.slice(0,r).some(function(b){return b.querySelector(".chk,.act,.sdwrap")}),nbtn=hasTest?'<button class="ghost notesbtn" data-notes style="margin-left:auto">'+(art.classList.contains("notes-off")?"Show notes":"Hide notes")+'</button>':"";
-  $(".pips",art).innerHTML=(N>1?bites.map(function(b,i){return '<i class="'+(i<r?"on":"")+'"></i>'}).join("")+'<span style="font-size:.8rem;color:var(--mute);margin-left:6px">bit '+r+' of '+N+'</span>':"")+nbtn;
-  var tail=$(".steptail",art);if(tail)tail.hidden=!full;
-  var bar=$(".bitebar",art),last=bites[r-1];
-  var open=$$(".chk",last).filter(function(c){var f=$(".fb",c);return f&&f.hidden});
-  var sp=canSpeak()?'<button class="speak" data-speak aria-pressed="false">Read aloud</button>':'';
-  /* a test is on screen: offer to hide the notes so the answer cannot just be looked up */
-  if(hasTest)sp+='<button class="ghost notesbtn" data-notes>'+(art.classList.contains("notes-off")?"Show notes":"Hide notes")+'</button>';
-  var isLastStep=n===steps.length-1,MORE=["Got it, next bit →","Okay, more →","Next bit →","Keep going →"];
-  if(full){bar.hidden=true}
-  else{bar.hidden=false;
-    if(r<N)bar.innerHTML='<span class="bn">Bit '+r+' of '+N+'</span>'+sp+(open.length?'<span class="wait">Answer the check above to unlock the next bit ↑</span>':'')+'<button class="btn" data-more'+(open.length?' disabled':'')+'>'+MORE[r%MORE.length]+'</button>';
-    else bar.innerHTML='<span class="bn">Step '+(n+1)+' finished</span>'+sp+(open.length?'<span class="wait">Answer the check above first ↑</span>':drillBlocks(n)?'<span class="wait">Finish the quick drill above first ↑</span>':'')+'<button class="btn" data-stepnext'+(open.length||drillBlocks(n)?' disabled':'')+'>'+(isLastStep?"Go to the "+esc(CUR.cards.tab)+" →":"Next step →")+'</button>';
+  bites.forEach(function(b,i){b.hidden=!full&&i!==v-1;b.classList.remove("reading","asking")});
+  var last=bites[v-1],checks=$$(".chk",last),open=checks.filter(chkOpen);
+  /* a card with its own question: first read, then the text is hidden while you answer */
+  var hasText=Array.prototype.slice.call(last.children).some(function(x){return !x.classList.contains("chk")}),mini=checks.some(function(c){return c.classList.contains("mini")});
+  var phase="";
+  if(!full&&hasText&&checks.length&&open.length){
+    var answered=checks.some(function(c){return !$(".fb",c).hidden});
+    if(!answered){phase=last._asked?"asking":"reading";last.classList.add(phase)}
   }
-  if(scroll&&last){var y=last.getBoundingClientRect().top+window.scrollY-110;window.scrollTo({top:y,behavior:"smooth"})}
+  var hasTest=!art.classList.contains("micro")&&bites.slice(0,r).some(function(b){return b.querySelector(".chk,.act,.sdwrap")}),off=art.classList.contains("notes-off");
+  $(".pips",art).innerHTML=N>1?'<span class="cardbar"><i style="width:'+Math.round(r/N*100)+'%"></i></span><span style="font-size:.8rem;color:var(--mute);margin-left:6px">card '+v+' of '+N+'</span>':"";
+  var tail=$(".steptail",art);if(tail)tail.hidden=!full;
+  var bar=$(".bitebar",art);
+  if(full){bar.hidden=true;return}
+  bar.hidden=false;
+  var h=v>1?'<button class="ghost" data-back>← Back</button>':'';
+  h+='<span class="bn">Card '+v+' of '+N+'</span>';
+  if(canSpeak()&&hasText&&phase!=="asking")h+='<button class="speak" data-speak aria-pressed="false">Read aloud</button>';
+  if(hasTest&&hasText&&checks.length)h+='<button class="ghost notesbtn" data-notes>'+(off?"Show notes":"Hide notes")+'</button>';
+  if(phase==="reading")h+='<button class="btn" data-more data-ask>Hide it and test me →</button>';
+  else if(phase==="asking")h+='<button class="ghost" data-peek>Peek at the card</button>';
+  else if(open.length)h+='<span class="wait">'+(mini?"Get it right to go on ↑":"Answer the check above first ↑")+'</span><button class="btn" data-more disabled>Next →</button>';
+  else if(v<N)h+='<button class="btn" data-more>Next →</button>';
+  else{var blk=drillBlocks(n);h+=(blk?'<span class="wait">Finish the quick drill above first ↑</span>':'')+'<button class="btn" data-stepnext'+(blk?' disabled':'')+'>'+(n===steps.length-1?"Go to the "+esc(CUR.cards.tab)+" →":"Next step →")+'</button>'}
+  bar.innerHTML=h;
+  if(scroll){var y=art.getBoundingClientRect().top+window.scrollY-110;window.scrollTo({top:Math.max(0,y),behavior:"smooth"})}
 }
 GEO._chk=function(c){var art=c.closest(".step");if(!art||el("v-learn").hidden)return;var n=steps.indexOf(art);if(n===curStepN())drawBites(n)};
 el("steps").addEventListener("click",function(e){
   var n=curStepN(),st=tp(CUR.id);
-  if(e.target.closest("[data-more]")){stopSpeak();st.bites[n]=Math.max(1,+st.bites[n]||1)+1;save();xp(3);drawBites(n,true);return}
+  var art=steps[n],at=art._at||1,card=$$(".bite",art)[at-1];
+  if(e.target.closest("[data-ask]")){stopSpeak();card._asked=true;drawBites(n,true);return}
+  if(e.target.closest("[data-peek]")){card._asked=false;drawBites(n);return}
+  if(e.target.closest("[data-back]")){stopSpeak();art._at=at-1;card=$$(".bite",art)[at-2];if(card)card._asked=false;drawBites(n,true);return}
+  if(e.target.closest("[data-more]")){stopSpeak();if(at>=(+st.bites[n]||1)){st.bites[n]=at+1;save();xp(3)}art._at=at+1;drawBites(n,true);return}
   if(e.target.closest("[data-stepnext]")){stopSpeak();el("next").click();return}
   var nb=e.target.closest("[data-notes]");if(nb){var na=nb.closest(".step");if(!na)return;var off=na.classList.toggle("notes-off");$$("[data-notes]",na).forEach(function(x){x.textContent=off?"Show notes":"Hide notes"});toast(off?"Notes hidden. Answer from memory.":"Notes shown");return}
   var sb=e.target.closest("[data-speak]");if(sb){var bs=$$(".bite",steps[n]).filter(function(b){return !b.hidden}),b=bs[bs.length-1];

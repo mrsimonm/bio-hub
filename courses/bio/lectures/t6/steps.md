@@ -1,91 +1,294 @@
-## Why a cell cycle · Interphase & gap phases | 2 min
-- Cells reproduce by **duplication and division**. Main task: pass genetic information to daughter cells, which means replicating it, distributing copies, duplicating organelles and macromolecules, and coordinating growth with division (s. 2)
-- Basic function: **duplicate the DNA and segregate the copies into two genetically identical daughter cells** (s. 3)
-- Two major phases (s. 3):
-- ↳ **S phase**: chromosome duplication (DNA **S**ynthesis)
-- ↳ **M phase**: **mitosis** (nuclear division) + **cytokinesis** (cytoplasmic division)
-- Cycle diagram: cell growth and chromosome replication → chromosome segregation → cell division (p. 4)
+## Why a cell cycle · Interphase & gap phases | 5 min
+Cells reproduce by **duplication and division**.
 
+The main task: pass genetic information to daughter cells. (s. 2)
 
-### Interphase & gap phases
-- **Interphase** = time between two mitoses; cells need more time to grow than to replicate and divide → **gap phases**; the eukaryotic cycle has **4 phases: G1, S, G2, M** (s. 5)
-- Gap phases let the cell grow and check its internal and external environment before S and M (s. 6)
-- **G1**: unfavourable conditions → **G0** (resting); favourable → **Start point** (commitment to DNA replication). In G1 the cell checks nutrients, growth signals, cell size and DNA status; it may pass the **restriction point**, enter G0 temporarily or permanently, differentiate, or with severe damage enter **senescence or apoptosis** (new) (s. 6)
-- **G2**: favourable conditions → mitosis (s. 6)
+{{q:t6-c1-01}}
 
+The job: **duplicate the DNA and segregate the copies into two genetically identical daughter cells**. (s. 3)
+
+{{q:t6-c1-02}}
+
+**S phase** = chromosome duplication (**S** for synthesis). (s. 3)
+
+{{q:t6-c1-03}}
+
+**M phase** = **mitosis** (nucleus divides) + **cytokinesis** (cytoplasm divides). (s. 3)
+
+{{q:t6-c1-04}}
+
+**Interphase** = the time between two mitoses.
+
+Cells need more time to grow than to divide, so there are **gap phases**. (s. 5)
+
+{{q:t6-c1-05}}
+
+The eukaryotic cycle has **4 phases: G1, S, G2, M**. (s. 5)
+
+{{q:t6-c1-06}}
+
+Gap phases let the cell grow and check its surroundings before S and M. (s. 6)
+
+{{q:t6-c1-07}}
+
+In **G1**, bad conditions → **G0** (resting).
+
+Good conditions → **Start point**: commitment to replicate DNA. (s. 6)
+
+{{q:t6-c1-08}}
+
+In G1 the cell checks nutrients, growth signals, size and DNA.
+
+It may pass the **restriction point**. With severe damage: **senescence or apoptosis**. (s. 6)
+
+{{q:t6-c1-09}}
+
+**G2**: if conditions are good → mitosis. (s. 6)
+
+{{q:t6-c1-10}}
+
+The cell must also **duplicate its organelles and macromolecules**. (s. 2)
+
+{{q:t6-c1-11}}
+
+It must **coordinate growth with division**. (s. 2)
+
+{{q:t6-c1-12}}
 
 {{q:t6-q10}}
 
-## Cell-cycle control system · Cdks & cyclins | 3 min
-- Delays the next phase if conditions are bad; a series of **biochemical switches**, each launching an event **completely and irreversibly**; robust even if parts fail; adaptable to cell type and signals (s. 7)
-- **Three major checkpoints (nodes)** (s. 8–9):
-- ↳ **Start (late G1 / G1-S)**: cell-cycle entry, chromosome duplication. Checks environment, growth signals, DNA damage
-- ↳ **G2/M transition**: entry into mitosis. Checks that **replication is complete and DNA is intact**
-- ↳ **Metaphase-to-anaphase**: completion of mitosis. Checks **correct kinetochore attachment and tension between sister chromatids**
-- The cycle stops at these points if a problem is detected (s. 8)
+## Cell-cycle control system · Cdks & cyclins | 7 min
+The control system is a series of **biochemical switches**.
 
+Each launches an event **completely and irreversibly**. (s. 7)
 
-### Cdks & cyclins
-- **Cyclin-dependent kinases (Cdks)**: enzymes that **phosphorylate** target proteins; their activity rises and falls through the cycle → cyclic phosphorylation that triggers the major events (s. 10)
-- Cdk activity is controlled by **cyclins** (s. 10)
-- (new) Kinases use the **Mg-ATP complex**; Mg²⁺ offsets the phosphate charges and orients ATP (s. 11)
-- **Cyclins**: cycle of synthesis and degradation each cycle; **4 types** by the stage at which they bind Cdks; activate Cdks and direct them to specific substrates; each cyclin–Cdk complex phosphorylates different proteins (s. 12)
-- ↳ **G1/S-cyclins**: trigger entry at Start; fall in S phase (s. 13)
-- ↳ **S-cyclins**: bind Cdks just after Start; stimulate **chromosome duplication**; stay high until mitosis and regulate early mitotic events (s. 14)
-- ↳ **M-cyclins**: activate Cdks for **entry into mitosis at G2/M**; fall in mid-mitosis (s. 15)
-- ↳ **G1-cyclins**: help the G1/S cyclins (s. 16)
-- **The metaphase-to-anaphase transition is NOT cyclin-dependent**; it is controlled by **APC/C (anaphase-promoting complex / cyclosome)**, a large complex of **11–13 subunits** (s. 17)
-- ↳ (new) **APC/C–Cdc20** (a ubiquitin ligase) tags **securin** and mitotic cyclins for degradation → released **separase** cleaves **cohesin** → sister chromatids separate (s. 17)
+{{q:t6-c2-01}}
 
+**Checkpoint 1: Start** (late G1): checks environment, growth signals, DNA damage. (s. 8)
+
+{{q:t6-c2-02}}
+
+**Checkpoint 2: G2/M**: is **replication complete and DNA intact**? (s. 9)
+
+{{q:t6-c2-03}}
+
+**Checkpoint 3: metaphase-to-anaphase**: correct **kinetochore attachment** and tension between sisters. (s. 9)
+
+{{q:t6-c2-04}}
+
+**Cyclin-dependent kinases (Cdks)** are enzymes that **phosphorylate** target proteins.
+
+Their activity rises and falls through the cycle. (s. 10)
+
+{{q:t6-c2-05}}
+
+Cdk activity is controlled by **cyclins**. (s. 10)
+
+Kinases use the **Mg-ATP complex**. (s. 11)
+
+{{q:t6-c2-06}}
+
+**Cyclins** are made and destroyed every cycle.
+
+There are **4 types**, named by when they bind Cdks. (s. 12)
+
+{{q:t6-c2-07}}
+
+**G1/S-cyclins**: trigger entry at Start; fall in S phase. (s. 13)
+
+{{q:t6-c2-08}}
+
+**S-cyclins**: stimulate **chromosome duplication**; stay high until mitosis. (s. 14)
+
+{{q:t6-c2-09}}
+
+**M-cyclins**: **entry into mitosis at G2/M**; fall in mid-mitosis.
+
+**G1-cyclins** help the G1/S cyclins. (s. 15–16)
+
+{{q:t6-c2-10}}
+
+**Metaphase-to-anaphase is NOT cyclin-dependent.**
+
+It is run by **APC/C** (anaphase-promoting complex / cyclosome), a complex of **11–13 subunits**. (s. 17)
+
+{{q:t6-c2-11}}
+
+**APC/C–Cdc20** tags **securin** (and M-cyclins) for breakdown.
+
+This frees **separase**. (s. 17)
+
+{{q:t6-c2-12}}
+
+**Separase** cuts **cohesin**, so sister chromatids separate. (s. 17)
+
+{{q:t6-c2-13}}
+
+The control system is **robust**: it works even if parts fail. (s. 7)
+
+{{q:t6-c2-14}}
+
+It is **adaptable** to cell type and signals. (s. 7)
+
+{{q:t6-c2-15}}
+
+**Mg²⁺** offsets the phosphate charges and orients ATP. (s. 11)
+
+{{q:t6-c2-16}}
+
+APC/C–Cdc20 is a **ubiquitin ligase**. (s. 17)
+
+{{q:t6-c2-17}}
 
 {{q:t6-q01}}
 {{q:t6-q02}}
 
-## S phase · Mitosis | 4 min
-- Duplicates DNA and chromosomal protein structures (s. 18)
-- Challenges: (1) copy **without errors** (repair mechanisms); (2) copy **only once per cycle** (**licensing of origins**) (s. 18)
-- (new) The cell separates replication "permission" (G1) from initiation (S), so an origin can't be licensed twice in one cycle (s. 18)
-- **Mechanism** (s. 19): in **G1**, inactive helicase is loaded on the origin → **pre-replicative complex**; in **S**, **S-Cdk activates the helicase** → replication → helicase removed → the origin can't be reused (no helicase, no unwinding)
-- At the end of S, each chromosome = **two identical sister chromatids** held along their length by **cohesin** (s. 20)
-- ↳ (new) Cohesin = **ring-shaped complex of SMC proteins**; holds sisters from S phase to anaphase; also organises chromatin and helps DNA repair (s. 20)
+## S phase · Mitosis | 7 min
+### S phase
 
+Two challenges: copy **without errors**, and copy **only once per cycle** (**licensing of origins**). (s. 18)
+
+{{q:t6-c3-01}}
+
+In **G1**, an inactive helicase is loaded on the origin → **pre-replicative complex**. (s. 19)
+
+{{q:t6-c3-02}}
+
+In **S**, **S-Cdk activates the helicase**. Afterwards the helicase is removed, so the origin can't be reused. (s. 19)
+
+{{q:t6-c3-03}}
+
+After S, each chromosome = **two identical sister chromatids** held by **cohesin**. (s. 20)
+
+{{q:t6-c3-04}}
+
+Cohesin is a **ring-shaped complex of SMC proteins**. It also helps DNA repair. (s. 20)
+
+{{q:t6-c3-05}}
 
 ### Mitosis
-- Mitosis = separation and segregation of sister chromatids; **cytokinesis** = splitting into two cells (s. 21)
-- **5 stages** (by chromosome behaviour under the microscope): **prophase, prometaphase, metaphase, anaphase, telophase** (s. 21)
-1. **Prophase** (s. 22): chromosomes **condense** (via **condensin**); the **mitotic spindle** assembles outside the nucleus between the **two centrosomes**; cohesin still holds sisters
-2. **Prometaphase** (s. 23): **nuclear envelope breaks down**; chromosomes attach to the spindle via **kinetochores** (protein structures on centromeres); microtubules search by polymerising/depolymerising; misattachments are corrected before anaphase
-3. **Metaphase** (s. 24): chromosomes align at the **spindle equator**; sister chromatids attached to **opposite poles**; the **spindle checkpoint** checks position and correct kinetochore attachment
-4. **Anaphase** (s. 25–26): sister chromatids **separate** and are pulled to opposite poles
-- ↳ **Anaphase A**: **kinetochore microtubules shorten**
-- ↳ **Anaphase B**: **spindle poles move apart**
-- ↳ (new) Spindle-checkpoint failure → **aneuploidy**; some stem cells divide **asymmetrically** (one stays a stem cell, one differentiates) (s. 27)
-5. **Telophase** (s. 28): chromosomes reach the poles and **decondense**; **nuclear envelopes re-form**; the **contractile ring** of **actin + myosin** starts dividing the cytoplasm
-- **Cytokinesis** (s. 29): two daughter cells
-- ↳ Animals: **contractile ring (actin + myosin II)**, furrowing/cleavage
-- ↳ (new) Plants: **cell plate** (mainly **pectins**, later cellulose and hemicellulose); vesicles fuse in the cell centre to form the precursor of a new wall, with no furrowing
 
+**5 stages**:
+
+**prophase, prometaphase, metaphase, anaphase, telophase**. (s. 21)
+
+{{q:t6-c3-06}}
+
+**Prophase**: chromosomes **condense** (via **condensin**).
+
+The **mitotic spindle** forms between **two centrosomes**. (s. 22)
+
+{{q:t6-c3-07}}
+
+**Prometaphase**: the **nuclear envelope breaks down**.
+
+Chromosomes attach to the spindle at **kinetochores**. (s. 23)
+
+{{q:t6-c3-08}}
+
+**Metaphase**: chromosomes line up at the **spindle equator**; sisters face **opposite poles**. (s. 24)
+
+{{q:t6-c3-09}}
+
+**Anaphase**: sister chromatids **separate** and move to opposite poles. (s. 25)
+
+{{q:t6-c3-10}}
+
+- **Anaphase A**: **kinetochore microtubules shorten**
+- **Anaphase B**: **spindle poles move apart** (s. 26)
+
+{{q:t6-c3-11}}
+
+Spindle-checkpoint failure → **aneuploidy**.
+
+Some stem cells divide **asymmetrically**. (s. 27)
+
+{{q:t6-c3-12}}
+
+**Telophase**: chromosomes **decondense**, **nuclear envelopes re-form**, the contractile ring starts. (s. 28)
+
+{{q:t6-c3-13}}
+
+Animal **cytokinesis**: a **contractile ring** of **actin + myosin II** pinches the cell. (s. 29)
+
+{{q:t6-c3-14}}
+
+Plant cytokinesis: vesicles build a **cell plate** (mainly **pectins**). No furrow. (s. 29)
+
+{{q:t6-c3-15}}
+
+Microtubules search for kinetochores by **polymerising and depolymerising**. (s. 23)
+
+{{q:t6-c3-16}}
+
+Wrong attachments are **corrected before anaphase**. (s. 23)
+
+{{q:t6-c3-17}}
 
 {{q:t6-q03}}
 {{q:t6-q04}}
 
-## Meiosis | 3 min
-- Sexual reproduction needs **gametes**; meiosis = division with **reduction of chromosome number**; **one duplication followed by two rounds of segregation** (s. 30)
-- ↳ **Meiosis I**: **homologous chromosomes** segregate to the poles
-- ↳ **Meiosis II**: **sister chromatids** separate at anaphase
-- ↳ (new) Meiotic recombination starts with **programmed DNA double-strand breaks**: the cell damages its DNA on purpose to create new allele combinations (s. 30)
-- Result: **meiosis → 4 haploid daughter cells**; **mitosis → 2 diploid daughter cells** (p. 29, p. 37–38)
-- **Bivalent** (s. 32): homologous chromosomes (one paternal, one maternal) tightly paired in prophase I; each has 2 sister chromatids; locked together by **homologous recombination**; exchange of large DNA portions = **crossing-over**
-- ↳ **Bivalent** = paired homologous chromosomes; **tetrad** = the 4 chromatids of a bivalent; **chiasma** = visible connection of homologs from crossing-over (new)
-- **Prophase I: 5 stages** (s. 33–37):
-- ↳ **Leptotene**: chromosomes condense; programmed DNA breaks start; pairing and recombination begin
-- ↳ **Zygotene**: **synaptonemal complex** begins to assemble; recombination events
-- ↳ **Pachytene**: synaptonemal complex **complete**; homologs **synapsed along their whole length**; recombination continues; can last **several days**
-- ↳ **Diplotene**: synaptonemal complex **disassembles**; chromosomes condense and shorten; crossovers visible as **chiasmata**
-- ↳ **Diakinesis**: **maximum condensation**, preparation for metaphase I
-- (new) In **human oocytes** a diplotene-like state can persist **for many years** (s. 38)
-- In meiosis I, sister kinetochores act together and homologs go to opposite poles; cohesin along the arms is lost in anaphase I, at the centromere only in anaphase II (p. 38)
+## Meiosis | 5 min
+**Meiosis** makes **gametes** with half the chromosome number:
 
+**one duplication, then two rounds of segregation**. (s. 30)
+
+{{q:t6-c4-01}}
+
+- **Meiosis I**: **homologous chromosomes** separate
+- **Meiosis II**: **sister chromatids** separate (s. 30)
+
+{{q:t6-c4-02}}
+
+Recombination starts with **programmed DNA double-strand breaks**, creating new allele mixes. (s. 30)
+
+{{q:t6-c4-03}}
+
+Result:
+
+**meiosis → 4 haploid** cells
+
+**mitosis → 2 diploid** cells (p. 29)
+
+{{q:t6-c4-04}}
+
+**Bivalent** = a paired maternal and paternal homolog in prophase I, each with 2 chromatids. They are locked together by **homologous recombination**. (s. 32)
+
+{{q:t6-c4-05}}
+
+- **Crossing-over**: exchange of large DNA parts
+- **Tetrad**: the 4 chromatids of a bivalent
+- **Chiasma**: the visible link left by crossing-over (s. 32)
+
+{{q:t6-c4-06}}
+
+Prophase I, stage 1: **Leptotene**: chromosomes condense, DNA breaks and pairing begin. (s. 33)
+
+{{q:t6-c4-07}}
+
+Stage 2: **Zygotene**: the **synaptonemal complex** begins to assemble. (s. 34)
+
+{{q:t6-c4-08}}
+
+Stage 3: **Pachytene**: the complex is **complete**, homologs joined along their **whole length**. Can last days. (s. 35)
+
+{{q:t6-c4-09}}
+
+Stage 4: **Diplotene**: the complex **disassembles**; crossovers show as **chiasmata**. (s. 36)
+
+{{q:t6-c4-10}}
+
+Stage 5: **Diakinesis**: **maximum condensation**, getting ready for metaphase I. (s. 37)
+
+{{q:t6-c4-11}}
+
+In **human oocytes** a diplotene-like state can last **many years**. (s. 38)
+
+{{q:t6-c4-12}}
+
+In meiosis I, arm cohesin is lost in **anaphase I**, centromere cohesin only in **anaphase II**. (p. 38)
+
+{{q:t6-c4-13}}
 
 {{q:t6-q06}}
 {{q:t6-q07}}

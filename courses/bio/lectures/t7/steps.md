@@ -1,96 +1,293 @@
-## Metabolism · Oxidation & reduction | 2 min
-- **Catabolism**: breaks complex molecules into simple ones; captures energy in usable form; provides material for biosynthesis (s. 2)
-- **Anabolism**: uses energy and simple molecules to **build** molecules and macromolecules; energy also powers enzymes, motor proteins, carrier proteins (s. 2)
-- Metabolism diagram: nutrients → catabolism → ATP + smaller molecules → anabolism → larger molecules; heat and wastes released (p. 3–4)
-- **Food** = mixture of molecules whose **chemical bonds** provide energy (s. 5)
-- Cells get energy by **gradual, stepwise, enzyme-catalysed oxidation** of organic molecules, so useful energy can be harvested (s. 6)
+## Metabolism · Oxidation & reduction | 4 min
+**Catabolism**: breaks complex molecules into simple ones, captures energy and gives building material. (s. 2)
 
+{{q:t7-c1-01}}
+
+**Anabolism**: uses energy and simple molecules to **build** larger ones. (s. 2)
+
+{{q:t7-c1-02}}
+
+**Food** = a mixture of molecules whose **chemical bonds** provide energy. (s. 5)
+
+{{q:t7-c1-03}}
+
+Cells get energy by **gradual, stepwise, enzyme-catalysed oxidation**, so it can be harvested. (s. 6)
+
+{{q:t7-c1-04}}
 
 ### Oxidation & reduction
-- Oxidation = addition of oxygen, or more generally **removal of electrons** (e.g. **Fe²⁺ → Fe³⁺**) (s. 7)
-- Electrons are conserved, so **oxidation always occurs together with reduction** (redox) (s. 7)
-- The terms apply even to **partial electron shifts** in covalent bonds (s. 8)
-- Picking up e⁻ usually also picks up H⁺ → adds a hydrogen atom: **A + e⁻ + H⁺ → AH** (s. 9)
-- ↳ **Hydrogenation = reduction**; **dehydrogenation = oxidation**
-- In organic molecules: **reduction increases the number of C–H bonds; oxidation decreases it** (methane → methanol → formaldehyde → formic acid → CO₂) (s. 10)
 
+**Oxidation** = adding oxygen, or more generally **removing electrons** (**Fe²⁺ → Fe³⁺**). (s. 7)
+
+{{q:t7-c1-05}}
+
+Electrons are conserved, so **oxidation always occurs together with reduction** (redox).
+
+This even applies to **partial electron shifts**. (s. 7–8)
+
+{{q:t7-c1-06}}
+
+Picking up e⁻ usually picks up H⁺ too: **A + e⁻ + H⁺ → AH**.
+
+**Hydrogenation = reduction**, **dehydrogenation = oxidation**. (s. 9)
+
+{{q:t7-c1-07}}
+
+In organic molecules, **reduction increases the number of C–H bonds**; oxidation lowers it.
+
+Methane → methanol → formaldehyde → formic acid → CO₂. (s. 10)
+
+{{q:t7-c1-08}}
+
+Metabolism releases **heat and wastes**. (s. 3)
+
+{{q:t7-c1-09}}
+
+Cell energy also powers **motor and carrier proteins**. (s. 2)
+
+{{q:t7-c1-10}}
 
 {{q:t7-q03}}
 
-## Activated carriers | 3 min
-- **Activated carriers**: temporarily store energy from food oxidation in energy-rich covalent bonds; diffuse quickly from energy-generating to biosynthetic sites; store energy as a transferable chemical group or as high-energy electrons; supply both energy and chemical groups. Main ones: **ATP, NADH, NADPH** (s. 11)
-- Their formation is **coupled to an energetically favourable reaction** (s. 12)
-- **ATP (adenosine triphosphate)** (s. 13–16):
-- ↳ Synthesis from ADP is **unfavourable**; hydrolysis to ADP is **favourable** (s. 13)
-- ↳ ATP hydrolysis is **coupled** to unfavourable reactions, often by transferring its **terminal phosphate** to another molecule (s. 14)
-- ↳ **Condensation**: A–H + B–OH → A–B + H₂O happens in two steps. (1) B–OH + ATP → B–O–PO₃ (**high-energy intermediate**) + ADP; (2) A–H + B–O–PO₃ → A–B + Pi. Net: **A–H + B–OH + ATP → A–B + ADP + Pi + H₂O** (s. 15)
-- ↳ Example: **synthesis of glutamine** from glutamic acid + NH₃ (activation by ATP → high-energy phosphorylated intermediate → condensation with ammonia) (s. 16, p. 16)
-- **Electron carriers NAD⁺ and NADP⁺** (s. 17–19):
-- ↳ Carry "high-energy" electrons and hydrogen in redox reactions
-- ↳ Reduced to **NADH / NADPH** by accepting **2 e⁻ + H⁺ (= hydride ion H⁻)** on the **nicotinamide ring**
-- ↳ **NADP⁺ has an extra phosphate group**, which does not change electron-transfer properties but changes the **shape**, so the two bind different enzymes (s. 18–19)
-- ↳ **NADPH → anabolism**; **NADH → catabolism** (s. 19)
+## Activated carriers | 5 min
+**Activated carriers** store energy for a short time and move it to where building happens.
 
+Main ones: **ATP, NADH, NADPH**. (s. 11)
+
+{{q:t7-c2-01}}
+
+Their formation is **coupled to an energetically favourable reaction**. (s. 12)
+
+{{q:t7-c2-02}}
+
+**ATP**: making it from ADP is **unfavourable**; splitting it back is **favourable**. (s. 13)
+
+{{q:t7-c2-03}}
+
+ATP drives unfavourable reactions, often by passing its **terminal phosphate** to another molecule. (s. 14)
+
+{{q:t7-c2-04}}
+
+**Condensation** with ATP, step 1:
+
+B–OH + ATP → a **high-energy intermediate** (B–O–PO₃) + ADP. (s. 15)
+
+{{q:t7-c2-05}}
+
+Step 2: A–H + intermediate → **A–B + Pi**. Net: **A–H + B–OH + ATP → A–B + ADP + Pi + H₂O**. (s. 15)
+
+{{q:t7-c2-06}}
+
+Example: **synthesis of glutamine** from glutamic acid + NH₃, using ATP. (s. 16)
+
+{{q:t7-c2-07}}
+
+**NAD⁺ and NADP⁺** carry high-energy electrons and hydrogen in redox reactions. (s. 17)
+
+{{q:t7-c2-08}}
+
+They become **NADH / NADPH** by accepting **2 e⁻ + H⁺** (a hydride ion) on the **nicotinamide ring**. (s. 17)
+
+{{q:t7-c2-09}}
+
+**NADP⁺ has an extra phosphate group**.
+
+It changes the **shape**, not the electron carrying, so they bind different enzymes. (s. 18)
+
+{{q:t7-c2-10}}
+
+**NADPH → anabolism**
+
+**NADH → catabolism** (s. 19)
+
+{{q:t7-c2-11}}
+
+**ATP** stands for **adenosine triphosphate**. (s. 13)
+
+{{q:t7-c2-12}}
+
+Carriers hold energy as a **transferable chemical group** or as **high-energy electrons**. (s. 11)
+
+{{q:t7-c2-13}}
 
 {{q:t7-q04}}
 
-## Glycolysis · Fermentation vs respiration | 2 min
-- **Central ATP-producing pathway**; **anaerobic** (no O₂ needed); common to **all organisms**; in the **cytosol** (s. 20)
-- Oxidation uses **NAD⁺**; **1 glucose (6C) → 2 pyruvate (3C)** (s. 20)
-- **Uses 2 ATP** in early steps, **yields 4 ATP** in final steps → **net 2 ATP + 2 NADH per glucose** (s. 21)
-- Detailed energy-generating steps 6–10 (glyceraldehyde 3-phosphate → 1,3-bisphosphoglycerate (+NADH) → 3-phosphoglycerate (+ATP) → 2-phosphoglycerate → phosphoenolpyruvate → pyruvate (+ATP)) (p. 22–23)
+## Glycolysis · Fermentation vs respiration | 4 min
+### Glycolysis
 
+The **central ATP-producing pathway**: **anaerobic**, in **all organisms**, in the **cytosol**. (s. 20)
+
+{{q:t7-c3-01}}
+
+**1 glucose (6C) → 2 pyruvate (3C)**, using NAD⁺. (s. 20)
+
+{{q:t7-c3-02}}
+
+It **uses 2 ATP** early and **yields 4 ATP** later.
+
+**Net: 2 ATP + 2 NADH** per glucose. (s. 21)
+
+{{q:t7-c3-03}}
+
+Late steps:
+
+glyceraldehyde 3-phosphate → 1,3-bisphosphoglycerate (+NADH) → 3-phosphoglycerate (+ATP) → 2-phosphoglycerate → phosphoenolpyruvate → **pyruvate** (+ATP). (p. 22)
+
+{{q:t7-c3-04}}
 
 ### Fermentation vs respiration
-- For most animal and plant cells, glycolysis is only a **prelude** to the final breakdown (s. 25)
-- ↳ **Without O₂ → fermentation**; **with O₂ → respiration** (s. 25)
-- **Fermentation** (s. 26–28):
-- ↳ Pyruvate and NADH stay in the **cytosol**; pyruvate is converted and excreted (**ethanol + CO₂**, or **lactate**)
-- ↳ **Glycolysis is the main ATP source**; NADH gives up its electrons → **NAD⁺ regenerated** for further glycolysis
-- ↳ In **anaerobic organisms** (yeasts, bacteria) and in some cells of aerobic organisms when O₂ is short (**skeletal muscle**)
-- ↳ **Lactate fermentation**: pyruvate → lactate. **Alcoholic fermentation**: pyruvate → acetaldehyde + CO₂ → ethanol (p. 26–27)
-- **Respiration** (s. 29): needs **O₂**; pyruvate enters the **mitochondrion** → **CO₂ + acetyl-CoA**; the acetyl group is completely oxidised by O₂ to **CO₂ + H₂O**; uses a transmembrane ETC and an **H⁺ gradient** to make ATP; proteins and fats are oxidised too
 
+For most animal and plant cells, glycolysis is only a **prelude**.
+
+**Without O₂ → fermentation**; **with O₂ → respiration**. (s. 25)
+
+{{q:t7-c3-05}}
+
+In fermentation pyruvate stays in the **cytosol** and is excreted as **ethanol + CO₂** or **lactate**. (s. 26)
+
+{{q:t7-c3-06}}
+
+Why ferment? NADH gives up electrons, so **NAD⁺ is regenerated** for more glycolysis. Here **glycolysis is the main ATP source**. (s. 27)
+
+{{q:t7-c3-07}}
+
+It happens in yeasts and bacteria, and in **skeletal muscle** short of O₂. (s. 28)
+
+{{q:t7-c3-08}}
+
+**Lactate fermentation**: pyruvate → lactate.
+
+**Alcoholic**: pyruvate → acetaldehyde + CO₂ → ethanol. (p. 26)
+
+{{q:t7-c3-09}}
+
+**Respiration** needs **O₂**: pyruvate enters the **mitochondrion** → **CO₂ + acetyl-CoA**. (s. 29)
+
+{{q:t7-c3-10}}
+
+The acetyl group is fully oxidised to **CO₂ + H₂O**, using an electron chain and an **H⁺ gradient**.
+
+Fats and proteins are oxidised too. (s. 29)
+
+{{q:t7-c3-11}}
 
 {{q:t7-q01}}
 {{q:t7-q02}}
 
-## Mitochondrion · Four basic steps of respiration · Citric acid cycle (Krebs cycle) · Electron-transport chain & oxidative phosphorylation | 5 min
-- Outer and inner membrane, intermembrane space, **cristae**, **matrix**, ribosomes, granules, **DNA**, **ATP synthase** particles (p. 29)
-- **Inner boundary membrane**: protein-import machinery, insertion of new membrane, assembly of respiratory complexes. **Crista membranes**: **ATP synthase** + **respiratory chain** (s. 32)
+## Mitochondrion · Four basic steps of respiration · Citric acid cycle (Krebs cycle) · Electron-transport chain & oxidative phosphorylation | 8 min
+### Mitochondrion
 
+The **inner boundary membrane** handles protein import and new membrane.
 
-### Four basic steps of respiration
+**Crista membranes** hold **ATP synthase** and the **respiratory chain**. (s. 32)
+
+{{q:t7-c4-01}}
+
+Four steps of respiration:
 1. **Glycolysis**
 2. **Citric acid cycle**
 3. **Electron-transport chain**
 4. **Oxidative phosphorylation**
 
+{{q:t7-c4-02}}
 
-### Citric acid cycle (Krebs cycle)
-- Takes place in the **mitochondrial matrix** (s. 33)
-- Main products: **CO₂** and high-energy electrons as **NADH and FADH₂**, which go to the ETC (s. 33)
-- Needs O₂ indirectly: there is no other efficient way to regenerate NAD⁺ from NADH (s. 33)
-- **Oxidative phosphorylation is the only step of oxidative catabolism that uses O₂ directly** (s. 33)
-- **Acetyl (2C)** from acetyl-CoA + **oxaloacetate (4C) → citric acid (6C)** → gradual oxidation (6C → 5C → 4C…) → **oxaloacetate regenerated** (s. 34)
-- **Net per turn: 3 NADH, 1 GTP, 1 FADH₂, 2 CO₂** (8 steps) (p. 33)
+### Citric acid cycle
 
+It runs in the **mitochondrial matrix**.
 
-### Electron-transport chain & oxidative phosphorylation
-- **Most chemical energy is released here** (s. 35)
-- NADH and FADH₂ pass electrons to the ETC in the **inner mitochondrial membrane**; electrons fall to lower energy states; the released energy **pumps H⁺ from the matrix to the intermembrane space** → **H⁺ gradient** → fuels ATP synthesis (s. 35)
-- Principle: carriers A → B → C pass a high-energy electron to lower energy; carrier B takes up H⁺ on one side and releases it on the other → H⁺ gradient (s. 36)
-- **Components** (s. 37–39):
-- ↳ **NADH dehydrogenase complex (Complex I)**: accepts electrons from NADH; passes them via **flavin mononucleotide (FMN)** and **8 iron–sulfur clusters** to **ubiquinone** (lipid-soluble carrier, Q); reduced **ubiquinol** passes them to cytochrome c reductase
-- ↳ (diagram) **Succinate dehydrogenase** (from the citric acid cycle) also feeds electrons to ubiquinone (p. 36)
-- ↳ **Cytochrome c reductase (cytochrome b-c1 complex)**: a **dimer**, each monomer with **3 cytochrome hemes + 1 Fe–S cluster**; takes electrons from ubiquinol and gives them to **cytochrome c** (small soluble protein in the **crista space**, carries **one electron at a time**)
-- ↳ **Cytochrome c oxidase complex**: **2 cytochrome hemes + 3 copper atoms**; takes electrons one at a time from cytochrome c and passes them to **O₂**
-- **4 electrons + 4 protons convert 1 O₂ into 2 H₂O** (s. 39)
-- Final step: electrons go to **O₂** that has diffused into the mitochondrion, combining with **H⁺ → H₂O** (s. 40)
-- **Complete oxidation of 1 glucose → ~30 ATP**; **glycolysis alone → 2 ATP** (s. 41)
-- Overview: pyruvate + NADH from glycolysis → acetyl-CoA → citric acid cycle (CO₂) → NADH → oxidative phosphorylation (O₂ → H₂O; ADP + Pi → ATP) (p. 39)
-- **Other foods** (proteins → amino acids; carbohydrates → sugars; fats → glycerol + fatty acids) enter the **same pathways** (glycolysis, acetyl-CoA, citric acid cycle) (s. 42)
+Main products: **CO₂**, **NADH and FADH₂**. (s. 33)
 
+{{q:t7-c4-03}}
+
+It needs O₂ only **indirectly**, to get NAD⁺ back.
+
+**Only oxidative phosphorylation uses O₂ directly.** (s. 33)
+
+{{q:t7-c4-04}}
+
+**Acetyl (2C) + oxaloacetate (4C) → citric acid (6C)**. (s. 34)
+
+{{q:t7-c4-05}}
+
+Citric acid is oxidised 6C → 5C → 4C, and **oxaloacetate is regenerated**. (s. 34)
+
+{{q:t7-c4-06}}
+
+**Per turn: 3 NADH, 1 GTP, 1 FADH₂, 2 CO₂** (8 steps) (p. 33)
+
+{{q:t7-c4-07}}
+
+### Electron-transport chain
+
+**Most chemical energy is released here.**
+
+NADH and FADH₂ pass electrons to the chain in the **inner membrane**. (s. 35)
+
+{{q:t7-c4-08}}
+
+The energy **pumps H⁺ from the matrix to the intermembrane space**.
+
+The gradient powers ATP synthesis. (s. 35)
+
+{{q:t7-c4-09}}
+
+**Complex I (NADH dehydrogenase)** takes electrons from NADH, passing them via **FMN** and **8 iron–sulfur clusters**. (s. 37)
+
+{{q:t7-c4-10}}
+
+It passes them to **ubiquinone** (a lipid-soluble carrier, Q), which becomes **ubiquinol**.
+
+**Succinate dehydrogenase** also feeds ubiquinone. (s. 37)
+
+{{q:t7-c4-11}}
+
+**Cytochrome b-c1 complex**: a **dimer**, each half with **3 hemes + 1 Fe–S cluster**.
+
+It passes electrons to **cytochrome c**. (s. 38)
+
+{{q:t7-c4-12}}
+
+**Cytochrome c**: a small soluble protein in the **crista space**, carrying **one electron at a time**. (s. 38)
+
+{{q:t7-c4-13}}
+
+**Cytochrome c oxidase**: **2 hemes + 3 copper atoms**.
+
+It passes electrons to **O₂**. (s. 39)
+
+{{q:t7-c4-14}}
+
+**4 electrons + 4 protons turn 1 O₂ into 2 H₂O.** (s. 39–40)
+
+{{q:t7-c4-15}}
+
+**1 glucose fully oxidised → about 30 ATP**.
+
+**Glycolysis alone → 2 ATP**. (s. 41)
+
+{{q:t7-c4-16}}
+
+Proteins → amino acids, carbohydrates → sugars, fats → glycerol + fatty acids.
+
+They all enter the **same pathways**. (s. 42)
+
+{{q:t7-c4-17}}
+
+FMN stands for **flavin mononucleotide**. (s. 37)
+
+{{q:t7-c4-18}}
+
+The cytochrome b-c1 complex is also called **cytochrome c reductase**. (s. 37)
+
+{{q:t7-c4-19}}
+
+The inner boundary membrane **inserts new membrane**. (s. 32)
+
+{{q:t7-c4-20}}
+
+Respiratory complexes are **assembled** there too. (s. 32)
+
+{{q:t7-c4-21}}
 
 {{q:t7-q05}}
 {{q:t7-q06}}

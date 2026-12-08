@@ -152,6 +152,966 @@
         "N-glycosylation of proteins"
       ],
       "e": "Smooth ER: lipids, detoxification, Ca²⁺. (Slides: p. 7)"
+    },
+    {
+      "id": "t5-c1-01",
+      "q": "Which of these is NOT in the membrane organelle list?",
+      "answer": "Ribosome",
+      "wrong": [
+        "Lysosome",
+        "Peroxisome",
+        "Endosome"
+      ],
+      "e": "Membrane-enclosed organelles: ER, Golgi, endosomes, lysosomes, peroxisomes, mitochondria, chloroplasts. Their number and shape depend on the cell's needs. (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-02",
+      "q": "What was the ancestor of eukaryotes like?",
+      "answer": "Anaerobic, no internal membranes",
+      "wrong": [
+        "Aerobic, with a nucleus",
+        "Photosynthetic, with plastids",
+        "Multicellular"
+      ],
+      "e": "Evolution of compartments. The ancestor was an anaerobic archaeon without internal membranes. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-03",
+      "q": "How did the nuclear envelope arise?",
+      "answer": "Plasma membrane folded inward",
+      "wrong": [
+        "A virus built a shell",
+        "A bacterium became the nucleus",
+        "Ribosomes fused together"
+      ],
+      "e": "Its plasma membrane invaginated (folded inward) to protect DNA. A double-membrane nuclear envelope formed. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-04",
+      "q": "What supplied energy for more membranes?",
+      "answer": "The mitochondrion",
+      "wrong": [
+        "The nucleus",
+        "The lysosome",
+        "The Golgi"
+      ],
+      "e": "Taking up an aerobic bacterium (the mitochondrion) supplied energy for more membranes. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-05",
+      "q": "What happened to the swallowed bacteria?",
+      "answer": "They were not digested",
+      "wrong": [
+        "They were digested at once",
+        "They left again",
+        "They became viruses"
+      ],
+      "e": "Endosymbiont hypothesis: a young eukaryote swallowed bacteria without digesting them. They became partners. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-06",
+      "q": "Where did part of their genome go?",
+      "answer": "To the nucleus",
+      "wrong": [
+        "Into the cytosol",
+        "Into the Golgi",
+        "Out of the cell"
+      ],
+      "e": "Parts of their genomes moved to the nucleus (\"trapped\"). (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-07",
+      "q": "How are new mitochondria made?",
+      "answer": "By division",
+      "wrong": [
+        "From scratch",
+        "By the Golgi",
+        "From the ER"
+      ],
+      "e": "Evidence 1: these organelles are not made de novo, only by division. They have their own ribosomes and DNA. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-08",
+      "q": "Which membrane resembles a bacterial one?",
+      "answer": "The inner",
+      "wrong": [
+        "The outer",
+        "Both",
+        "Neither"
+      ],
+      "e": "Evidence 2: two membranes. The inner one is like a bacterial plasma membrane, the outer differs. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-09",
+      "q": "Which alga lives inside Paramecium?",
+      "answer": "Chlorella",
+      "wrong": [
+        "Hydra",
+        "Zoochlorella",
+        "Chlamydomonas"
+      ],
+      "e": "Evidence 3: present-day endosymbioses: Paramecium + Chlorella; Hydra + Zoochlorella. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-10",
+      "q": "Which modification happens in rough ER?",
+      "answer": "N-glycosylation",
+      "wrong": [
+        "Starch synthesis",
+        "RNA splicing",
+        "Photorespiration"
+      ],
+      "e": "Endoplasmic reticulum. Rough ER: ribosomes on it → protein synthesis, protein sorting, N-glycosylation. (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-11",
+      "q": "What does smooth ER make?",
+      "answer": "Almost all lipids",
+      "wrong": [
+        "Almost all proteins",
+        "All RNA",
+        "All the ATP"
+      ],
+      "e": "Smooth ER: no ribosomes. It makes almost all lipids (phospholipids, cholesterol) and does detoxification. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t5-c1-12",
+      "q": "Which ion does smooth ER regulate?",
+      "answer": "Ca²⁺",
+      "wrong": [
+        "Na⁺",
+        "K⁺",
+        "Cl⁻"
+      ],
+      "e": "Smooth ER also regulates cytosolic Ca²⁺. In muscle: release → contraction, uptake → relaxation. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-01",
+      "q": "What decides where a protein goes?",
+      "answer": "A sorting signal",
+      "wrong": [
+        "Its size only",
+        "The cell wall",
+        "The mRNA length"
+      ],
+      "e": "Protein synthesis starts on cytosol ribosomes. A sorting signal in the amino-acid sequence sets the destination. (p. 8).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-02",
+      "q": "Which proteins are imported while being made?",
+      "answer": "ER proteins",
+      "wrong": [
+        "Nuclear proteins",
+        "Peroxisome proteins",
+        "Mitochondrial proteins"
+      ],
+      "e": "Co-translational import: ER proteins are made by ER-bound ribosomes. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-03",
+      "q": "When are nuclear proteins imported?",
+      "answer": "After synthesis is finished",
+      "wrong": [
+        "While being made on the ER",
+        "Before translation",
+        "During transcription"
+      ],
+      "e": "Post-translational import: proteins for the nucleus, mitochondria, chloroplasts and peroxisomes are finished first. (p. 16).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-04",
+      "q": "Gated transport goes through what?",
+      "answer": "Nuclear pores",
+      "wrong": [
+        "Vesicles",
+        "The cell wall",
+        "Ion channels"
+      ],
+      "e": "Gated transport: cytosol ↔ nucleus through nuclear pores. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-05",
+      "q": "What carries a protein across a membrane?",
+      "answer": "A protein translocator",
+      "wrong": [
+        "A transport vesicle",
+        "A free ribosome",
+        "A microtubule"
+      ],
+      "e": "Transmembrane transport: via protein translocators, from cytosol into ER or mitochondria. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-06",
+      "q": "ER to Golgi is which transport type?",
+      "answer": "Vesicular",
+      "wrong": [
+        "Gated",
+        "Transmembrane",
+        "Passive diffusion"
+      ],
+      "e": "Vesicular transport: e.g. ER → Golgi in vesicles. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-07",
+      "q": "Where is the nuclear lamina?",
+      "answer": "At the inner membrane",
+      "wrong": [
+        "At the outer membrane",
+        "In the cytosol",
+        "In the Golgi"
+      ],
+      "e": "Nucleus ↔ cytosol. Inner nuclear membrane: proteins binding chromosomes and the nuclear lamina. Outer: continuous with the ER, with ribosomes. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-08",
+      "q": "What is exported from the nucleus?",
+      "answer": "Almost all RNAs",
+      "wrong": [
+        "Histones",
+        "DNA polymerases",
+        "Transcription regulators"
+      ],
+      "e": "Imported: histones, DNA and RNA polymerases, regulators. Exported: almost all RNAs. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-09",
+      "q": "What are pore proteins called?",
+      "answer": "Nucleoporins",
+      "wrong": [
+        "Lamins",
+        "Histones",
+        "Translocons"
+      ],
+      "e": "Nuclear pore complexes (NPCs): about 30 different proteins = nucleoporins. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-10",
+      "q": "What does a nuclear localisation signal cause?",
+      "answer": "Import into the nucleus",
+      "wrong": [
+        "Export from the nucleus",
+        "Breakdown",
+        "Secretion"
+      ],
+      "e": "Small molecules diffuse through; large ones are actively transported. A nuclear localisation signal → import; a nuclear export signal → export. (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-11",
+      "q": "Where do most mitochondrial proteins come from?",
+      "answer": "The cytosol",
+      "wrong": [
+        "Their own ribosomes",
+        "The Golgi",
+        "Lysosomes"
+      ],
+      "e": "Into mitochondria & chloroplasts. They make only a few of their proteins and import most from the cytosol. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-12",
+      "q": "How do proteins cross into mitochondria?",
+      "answer": "Unfolded",
+      "wrong": [
+        "Fully folded",
+        "In vesicles",
+        "As amino acids"
+      ],
+      "e": "Proteins cross both membranes unfolded and need a signal sequence. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-13",
+      "q": "Which uses GTP for import?",
+      "answer": "Chloroplast",
+      "wrong": [
+        "Mitochondrion",
+        "Nucleus only",
+        "ER"
+      ],
+      "e": "Energy: mitochondria: ATP hydrolysis + membrane potential. chloroplasts: GTP + ATP hydrolysis (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-14",
+      "q": "Which proteins enter the ER?",
+      "answer": "Those with an ER signal",
+      "wrong": [
+        "Any protein at all",
+        "Only folded proteins",
+        "Only small proteins"
+      ],
+      "e": "Into the ER. The ER makes almost all cell lipids; much protein synthesis happens on rough ER. Only proteins with an ER signal sequence enter. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-15",
+      "q": "What recognises the ER signal sequence?",
+      "answer": "SRP",
+      "wrong": [
+        "Signal peptidase",
+        "Translocator",
+        "Nucleoporin"
+      ],
+      "e": "The signal-recognition particle (SRP) recognises the signal and binds chain + ribosome. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-16",
+      "q": "Where does SRP dock?",
+      "answer": "On the SRP receptor",
+      "wrong": [
+        "On a nuclear pore",
+        "On a lysosome",
+        "On the Golgi"
+      ],
+      "e": "SRP docks on an SRP receptor on the ER. The chain passes through a protein translocator channel. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-17",
+      "q": "What cuts off the signal sequence?",
+      "answer": "Signal peptidase",
+      "wrong": [
+        "SRP",
+        "Catalase",
+        "RNA polymerase"
+      ],
+      "e": "Signal peptidase cuts off the signal; the mature protein is freed into the ER lumen. The translocator stays closed until a ribosome binds. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-01",
+      "q": "What is exocytosis?",
+      "answer": "Delivery out of the cell",
+      "wrong": [
+        "Uptake into the cell",
+        "Digestion in lysosomes",
+        "Protein folding"
+      ],
+      "e": "Exocytosis: delivery to the plasma membrane or outside, in secretory vesicles. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-02",
+      "q": "What does endocytosis do?",
+      "answer": "Takes material in",
+      "wrong": [
+        "Sends material out",
+        "Makes lipids",
+        "Copies DNA"
+      ],
+      "e": "Endocytosis: outside material is taken in, then recycled or degraded. It brings nutrients (vitamins, cholesterol, iron). (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-03",
+      "q": "What does pinocytosis take up?",
+      "answer": "Liquids",
+      "wrong": [
+        "Large particles",
+        "Old organelles",
+        "Only ions"
+      ],
+      "e": "Pinocytosis = uptake of liquids. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-04",
+      "q": "What do vesicles do?",
+      "answer": "Bud off and fuse",
+      "wrong": [
+        "Divide by mitosis",
+        "Stay in one place",
+        "Make ribosomes"
+      ],
+      "e": "Vesicles bud from one membrane and fuse with another. Content and destination are selective. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-05",
+      "q": "What was the 2013 Nobel Prize for?",
+      "answer": "Vesicle traffic",
+      "wrong": [
+        "Telomeres",
+        "DNA structure",
+        "ATP synthase"
+      ],
+      "e": "2013 Nobel Prize for vesicle traffic: Schekman, Rothman, Südhof. (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-06",
+      "q": "Which pathway ends in lysosomes?",
+      "answer": "Endocytic",
+      "wrong": [
+        "Secretory",
+        "Retrieval",
+        "Gated"
+      ],
+      "e": "Secretory: ER → Golgi → cell surface. Endocytic: membrane → endosomes → lysosomes (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-07",
+      "q": "What does the retrieval pathway do?",
+      "answer": "Returns things to their place",
+      "wrong": [
+        "Sends things out of the cell",
+        "Digests worn-out organelles",
+        "Makes new membrane lipids"
+      ],
+      "e": "Retrieval pathway: returns lipids and proteins to their right place. Molecular markers (sorting signals) set destinations. (p. 22).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-08",
+      "q": "What do coat proteins do?",
+      "answer": "Pick cargo and bend membrane",
+      "wrong": [
+        "Break down cargo in vesicles",
+        "Copy the cargo molecules",
+        "Keep membranes flat"
+      ],
+      "e": "Coat proteins select cargo and bend membranes into vesicles. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-09",
+      "q": "Which coat goes from ER to Golgi?",
+      "answer": "COP II",
+      "wrong": [
+        "COP I",
+        "SRP",
+        "NPC"
+      ],
+      "e": "COP II: ER → Golgi export of new proteins. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-10",
+      "q": "What does COP I do?",
+      "answer": "Returns from Golgi to ER",
+      "wrong": [
+        "Exports from ER to Golgi",
+        "Takes in from outside",
+        "Moves RNA to the cytosol"
+      ],
+      "e": "COP I: retrograde, Golgi → ER recycling, also within the Golgi. (p. 23).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-11",
+      "q": "What do ER vesicle clusters travel along?",
+      "answer": "Microtubules",
+      "wrong": [
+        "Actin filaments",
+        "Lamins",
+        "The cell wall"
+      ],
+      "e": "Vesicle clusters travel along microtubules from ER to Golgi. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t5-c3-12",
+      "q": "Where are proteins sorted on leaving?",
+      "answer": "Trans-Golgi network",
+      "wrong": [
+        "The cis Golgi face",
+        "The rough ER lumen",
+        "The peroxisome matrix"
+      ],
+      "e": "The trans-Golgi network sorts proteins into secretory vesicles or vesicles for lysosomes. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-01",
+      "q": "Which face is the entry?",
+      "answer": "Cis",
+      "wrong": [
+        "Trans",
+        "Medial",
+        "Basal"
+      ],
+      "e": "Golgi apparatus. A stack of disc-like cisternae: cis face (entry), medial, trans face (exit).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-02",
+      "q": "Where are sugars added?",
+      "answer": "Medial cisternae",
+      "wrong": [
+        "Cis face only",
+        "In the nucleus",
+        "In lysosomes"
+      ],
+      "e": "Proteins arrive at cis, get sugars added in medial cisternae, are sorted and leave at trans.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-03",
+      "q": "What is the Golgi the main site for?",
+      "answer": "Carbohydrate synthesis",
+      "wrong": [
+        "Protein synthesis",
+        "DNA replication",
+        "ATP synthesis"
+      ],
+      "e": "The Golgi is the main site of carbohydrate synthesis: pectins and hemicellulose (plants), glycosaminoglycans (animals).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-04",
+      "q": "How many types of hydrolytic enzymes?",
+      "answer": "About 40",
+      "wrong": [
+        "About 4",
+        "About 400",
+        "Only 1"
+      ],
+      "e": "Lysosomes. About 40 types of hydrolytic enzymes (proteases, nucleases, lipases and more).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-05",
+      "q": "What is the pH inside a lysosome?",
+      "answer": "4.5–5",
+      "wrong": [
+        "7.2",
+        "8",
+        "1–2"
+      ],
+      "e": "Inside: acidic pH 4.5–5, kept by an H⁺ pump.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-06",
+      "q": "What do lysosomes do?",
+      "answer": "Digest material",
+      "wrong": [
+        "Make proteins",
+        "Store DNA",
+        "Make lipids"
+      ],
+      "e": "They digest macromolecules, debris and microbes, and so provide nutrients.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-07",
+      "q": "What is autophagy for?",
+      "answer": "Worn-out organelles",
+      "wrong": [
+        "Liquids from outside",
+        "Invading microbes",
+        "Vitamins and iron"
+      ],
+      "e": "Material arrives by endocytosis, phagocytosis (large particles, microbes), pinocytosis, or autophagy. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-08",
+      "q": "Which is true of peroxisomes?",
+      "answer": "They have no DNA",
+      "wrong": [
+        "They have two membranes",
+        "They have own ribosomes",
+        "They have cristae"
+      ],
+      "e": "Peroxisomes. Small, single membrane, no DNA (their proteins are coded in the nucleus).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-09",
+      "q": "Which enzyme is in peroxisomes?",
+      "answer": "Catalase",
+      "wrong": [
+        "ATP synthase",
+        "Signal peptidase",
+        "RuBisCO"
+      ],
+      "e": "Oxidative enzymes: catalase and urate oxidase. Major users of O₂.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-10",
+      "q": "What does catalase use to oxidise toxins?",
+      "answer": "H₂O₂",
+      "wrong": [
+        "ATP",
+        "CO₂",
+        "NADPH"
+      ],
+      "e": "They make H₂O₂; catalase uses it to oxidise alcohol, formaldehyde, formic acid. Detox in liver and kidney.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-11",
+      "q": "How much ethanol do peroxisomes oxidise?",
+      "answer": "About 25 %",
+      "wrong": [
+        "About 90 %",
+        "About 5 %",
+        "All of it"
+      ],
+      "e": "About 25 % of ethanol is oxidised to acetaldehyde this way.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-12",
+      "q": "What do peroxisomes do in germinating seeds?",
+      "answer": "Turn lipids into sugars",
+      "wrong": [
+        "Turn sugars into lipids",
+        "Capture sunlight",
+        "Make cellulose"
+      ],
+      "e": "In plants: photorespiration in leaves and turning lipids into sugars in germinating seeds.",
+      "m": true
+    },
+    {
+      "id": "t5-c5-01",
+      "q": "What do systems tend toward?",
+      "answer": "Greater entropy",
+      "wrong": [
+        "Greater order",
+        "Less entropy",
+        "Zero change"
+      ],
+      "e": "Energy. 2nd law of thermodynamics: systems drift toward more entropy (disorder). To make order, organisms need lots of ATP. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-02",
+      "q": "How do mitochondria make ATP?",
+      "answer": "Oxidative phosphorylation",
+      "wrong": [
+        "Light-driven photosynthesis",
+        "Fermentation of the sugars",
+        "Autophagy of old organelles"
+      ],
+      "e": "Mitochondria: burn nutrients → ATP by oxidative phosphorylation. Chloroplasts: sunlight → ATP by photosynthesis. Both have a prokaryotic origin. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-03",
+      "q": "What drives ATP synthesis here?",
+      "answer": "An H⁺ gradient",
+      "wrong": [
+        "A Na⁺ gradient",
+        "Heat",
+        "A sugar gradient"
+      ],
+      "e": "Chemiosmotic coupling = ATP synthesis driven by an H⁺ gradient. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-04",
+      "q": "What is electron energy used for first?",
+      "answer": "Pumping H⁺",
+      "wrong": [
+        "Making DNA",
+        "Pumping glucose",
+        "Producing heat only"
+      ],
+      "e": "Stage 1: high-energy electrons pass through membrane complexes; the energy pumps H⁺. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-05",
+      "q": "What turns ADP into ATP?",
+      "answer": "ATP synthase",
+      "wrong": [
+        "Catalase",
+        "NADH",
+        "Photosystem II"
+      ],
+      "e": "Stage 2: H⁺ flows back through ATP synthase (a turbine): ADP + Pi → ATP. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-06",
+      "q": "What is the final electron acceptor in mitochondria?",
+      "answer": "O₂",
+      "wrong": [
+        "NADP⁺",
+        "CO₂",
+        "NADH"
+      ],
+      "e": "In mitochondria: citric acid cycle → NADH → electrons run down the chain → join O₂ → water. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-07",
+      "q": "Where do chloroplast electrons come from?",
+      "answer": "Water",
+      "wrong": [
+        "Oxygen",
+        "Glucose",
+        "NADH"
+      ],
+      "e": "In chloroplasts: electrons come from water in photosystem II. Photosystem I re-energises them → NADP⁺ → NADPH. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-08",
+      "q": "What positions mitochondria?",
+      "answer": "Microtubules",
+      "wrong": [
+        "The Golgi",
+        "Lamins",
+        "The cell wall"
+      ],
+      "e": "Mitochondrion structure. Up to 20 % of cytoplasm volume, hundreds per active cell. Microtubules place them where energy is needed. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-09",
+      "q": "How much more efficient are mitochondria?",
+      "answer": "About 15×",
+      "wrong": [
+        "About 2×",
+        "About 100×",
+        "The same"
+      ],
+      "e": "With mitochondria, ATP yield is about 15× better than from glucose → pyruvate only. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-10",
+      "q": "Where is ATP synthase?",
+      "answer": "In the inner membrane",
+      "wrong": [
+        "In the outer membrane",
+        "In the matrix fluid",
+        "In the cytosol"
+      ],
+      "e": "The outer membrane is quite permeable. The inner one folds into cristae with the electron chain and ATP synthase. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-11",
+      "q": "How large is the total human cristae area?",
+      "answer": "A football field",
+      "wrong": [
+        "A postage stamp",
+        "A tabletop",
+        "A city"
+      ],
+      "e": "Intermembrane space: 20–30 nm, with crista junctions. Total human cristae area ≈ a football field. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-12",
+      "q": "What is found in the matrix?",
+      "answer": "The citric acid cycle",
+      "wrong": [
+        "The two photosystems",
+        "Chlorophyll pigments",
+        "Nuclear pore complexes"
+      ],
+      "e": "Matrix: mtDNA in nucleoids, ribosomes, the citric acid cycle. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-13",
+      "q": "What is the matrix pH?",
+      "answer": "About 8",
+      "wrong": [
+        "About 5",
+        "About 2",
+        "About 11"
+      ],
+      "e": "H⁺ pumping gives a pH gradient: the matrix is about pH 8, the space outside it lower. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-14",
+      "q": "What is the charge of the matrix side?",
+      "answer": "Negative",
+      "wrong": [
+        "Positive",
+        "Neutral",
+        "It alternates"
+      ],
+      "e": "It also gives a voltage: matrix negative, crista space positive. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t5-c5-15",
+      "q": "What pulls H⁺ back into the matrix?",
+      "answer": "Proton-motive force",
+      "wrong": [
+        "Osmosis of water",
+        "Muscle contraction",
+        "Gravity"
+      ],
+      "e": "pH gradient + voltage = proton-motive force, pulling H⁺ back through ATP synthase. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-01",
+      "q": "What is the space inside the inner membrane?",
+      "answer": "Stroma",
+      "wrong": [
+        "Matrix",
+        "Lumen",
+        "Cytosol"
+      ],
+      "e": "Outer membrane: highly permeable. Inner: much less. The inner one surrounds the stroma. (p. 45).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-02",
+      "q": "Where does chloroplast ATP appear?",
+      "answer": "In the stroma",
+      "wrong": [
+        "In the cytosol",
+        "Between the outer membranes",
+        "In the nucleus"
+      ],
+      "e": "The stroma holds enzymes, own DNA, ribosomes and RNAs. ATP is made here. (p. 45).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-03",
+      "q": "Where is the chloroplast electron chain?",
+      "answer": "Thylakoid membrane",
+      "wrong": [
+        "Inner membrane",
+        "Outer membrane",
+        "Stroma"
+      ],
+      "e": "The inner membrane is not folded and has no electron chain. Those sit in the thylakoid membrane, a third membrane system. (p. 46).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-04",
+      "q": "What do light reactions make?",
+      "answer": "NADPH and ATP",
+      "wrong": [
+        "CO₂ and water",
+        "Starch only",
+        "NADH and O₂"
+      ],
+      "e": "Light reactions (PS I + PS II) make NADPH + ATP. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-05",
+      "q": "What do dark reactions fix?",
+      "answer": "CO₂",
+      "wrong": [
+        "O₂",
+        "N₂",
+        "H⁺"
+      ],
+      "e": "Dark reactions (carbon fixation): CO₂ → carbohydrates. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-06",
+      "q": "How are products stored?",
+      "answer": "As starch",
+      "wrong": [
+        "As DNA",
+        "As ethanol",
+        "As cellulose only"
+      ],
+      "e": "Products are stored as starch or used by mitochondria for ATP. (p. 48).",
+      "m": true
+    },
+    {
+      "id": "t5-c6-07",
+      "q": "Where does H⁺ collect in a chloroplast?",
+      "answer": "Inside the thylakoid",
+      "wrong": [
+        "In the stroma",
+        "In the outer membrane",
+        "In the cytosol"
+      ],
+      "e": "The H⁺ gradient builds: chloroplast: inside the thylakoid (large pH difference). mitochondrion: crista space (small difference) (p. 49).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-18",
+      "q": "Which of these is an exported RNA?",
+      "answer": "miRNA",
+      "wrong": [
+        "Histone",
+        "Primer DNA",
+        "Lamin"
+      ],
+      "e": "Exported RNAs also include miRNA and snRNA. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-19",
+      "q": "What happens to an N-terminal signal sequence?",
+      "answer": "It is cut off",
+      "wrong": [
+        "It is kept",
+        "It is doubled",
+        "It becomes DNA"
+      ],
+      "e": "A signal sequence at the N-terminus is cut off afterwards. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t5-c2-20",
+      "q": "What happens to an internal signal sequence?",
+      "answer": "It is retained",
+      "wrong": [
+        "It is cut off",
+        "It is exported",
+        "It is spliced"
+      ],
+      "e": "An internal signal sequence is retained (kept). (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t5-c4-13",
+      "q": "Where are glycosaminoglycans found?",
+      "answer": "Extracellular matrix",
+      "wrong": [
+        "Plant cell wall",
+        "Nuclear envelope",
+        "Thylakoid space"
+      ],
+      "e": "Glycosaminoglycans are part of the animal extracellular matrix.",
+      "m": true
+    },
+    {
+      "id": "t5-c4-14",
+      "q": "Why might early cells have needed peroxisomes?",
+      "answer": "O₂ was toxic to them",
+      "wrong": [
+        "They lacked water",
+        "They needed light",
+        "They had no DNA"
+      ],
+      "e": "Peroxisomes may once have lowered O₂, which was toxic to primitive anaerobic cells.",
+      "m": true
     }
   ],
   "vocab": [

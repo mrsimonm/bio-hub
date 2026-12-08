@@ -64,6 +64,7 @@ Before the student answers, the app also holds back any explanation that shares 
 - Exactly **1 correct + 3 wrong**. (You can also write `"o": [correct, wrong, wrong, wrong]`; the first is correct and the app shuffles.)
 - `id` should be **stable and unique across the whole course** (prefix it with the lecture id). Review and progress are saved by id.
 - `h` hint, `e` explanation shown after answering, `fol` = key-topic question, `x` = extra/not tested (left out of timed tests).
+- `"m": true` = a card question for Learn (a rule: lessons are tiny cards). Write one fact in a few short lines, then `{{q:id}}` right after it, and repeat. The app shows one card at a time, hides the text while you answer, and asks each question again two cards later. Card questions are left out of the tests.
 
 ### Cards (optional)
 

@@ -229,6 +229,9 @@ button.hudchip.on{background:var(--acc);color:var(--acc-ink);border-color:var(--
 .bite{animation:biteIn .35s ease both}
 @keyframes biteIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .bite[hidden],.bitebar[hidden],.steptail[hidden]{display:none}
+.bite.reading>.chk,.bite.asking>:not(.chk){display:none}
+.cardbar{display:inline-block;width:160px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.cardbar i{display:block;height:100%;background:var(--acc)}
+.step.micro .bite{font-size:1.1rem;line-height:1.65}.step.micro .bite li{margin-bottom:8px}.chk [data-retry]{margin-top:8px}
 .bitebar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0 6px;padding:12px 14px;border-radius:14px;background:var(--acc-soft);border:1.5px solid var(--acc)}
 .bitebar .bn{font-size:.85rem;color:var(--mute);margin-right:auto}
 .bitebar .btn{font-size:1.02rem;padding:12px 20px}

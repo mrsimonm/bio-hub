@@ -174,6 +174,2034 @@
         "Abscisic acid"
       ],
       "e": "Indole-3-acetic acid. (Slides: p. 59)"
+    },
+    {
+      "id": "t9-c1-01",
+      "q": "What does plant physiology study?",
+      "answer": "Life processes of plants",
+      "wrong": [
+        "Names and ranks of plants",
+        "Fossil plants only",
+        "Animal behaviour"
+      ],
+      "e": "Plant physiology = a part of botany about the general patterns governing the life processes of plants. (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-02",
+      "q": "Which is one of the 5 key areas?",
+      "answer": "Plant morphology",
+      "wrong": [
+        "Zoology",
+        "Virology",
+        "Mineralogy"
+      ],
+      "e": "5 key areas: phytochemistry, cellular interactions, molecular & cell biology, plant morphology, environmental interactions. (p. 2).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-03",
+      "q": "Which process does it study?",
+      "answer": "Transpiration",
+      "wrong": [
+        "Lactation",
+        "Digestion in guts",
+        "Blood circulation"
+      ],
+      "e": "It studies respiration, photosynthesis, plant nutrition, storage and biosynthesis, plus hormones, movements, germination and transpiration. (p. 3).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-04",
+      "q": "What do plants make that no other organisms do?",
+      "answer": "Secondary metabolites",
+      "wrong": [
+        "Nucleic acids",
+        "Proteins",
+        "Lipid membranes"
+      ],
+      "e": "Phytochemistry: plants use the usual elements (C, O, H, N, P, K, S) and also make secondary metabolites found in no other organisms. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-05",
+      "q": "Why do plants need chemical defence?",
+      "answer": "They cannot move",
+      "wrong": [
+        "They have no cell walls",
+        "They have no pigments",
+        "They cannot grow"
+      ],
+      "e": "These serve chemical defence (plants can't move), drought survival, dormancy, and attracting pollinators. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-06",
+      "q": "What sets flowering and sex determination?",
+      "answer": "Molecular and genetic mechanisms",
+      "wrong": [
+        "Soil colour and soil weight alone",
+        "The size and number of the leaves",
+        "The direction of the daily wind"
+      ],
+      "e": "Reproduction, flowering, sex determination and stress resistance are set by molecular and genetic mechanisms. (p. 5).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-07",
+      "q": "Which is a physical signal?",
+      "answer": "Light",
+      "wrong": [
+        "Sugar",
+        "Phytohormone",
+        "Pathogen"
+      ],
+      "e": "Cell signalling. Plants are sessile (fixed in place). Signals are physical (light, pressure, temperature) or chemical (hormones, sugars, ions, pathogens). (p. 6).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-08",
+      "q": "What connects neighbouring plant cells?",
+      "answer": "Plasmodesmata",
+      "wrong": [
+        "Desmosomes",
+        "Centrioles",
+        "Stomata"
+      ],
+      "e": "The cell wall blocks communication, so plasmodesmata connect neighbouring cytosols. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-09",
+      "q": "What size passes freely?",
+      "answer": "Below 1,000 Da",
+      "wrong": [
+        "Below 10 Da",
+        "Above 10,000 Da",
+        "Any size"
+      ],
+      "e": "Plasmodesmata freely pass molecules < 1,000 Da, and can be regulated up to 10,000 Da (depends on Ca²⁺). (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-10",
+      "q": "Transport through plasmodesmata is called what?",
+      "answer": "Symplastic",
+      "wrong": [
+        "Apoplastic",
+        "Osmotic",
+        "Vesicular"
+      ],
+      "e": "This route is the symplastic transport system. It matters in development and defence against viruses. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-11",
+      "q": "Where does apoplastic transport go?",
+      "answer": "Through the cell walls",
+      "wrong": [
+        "Through the cytosol",
+        "Through the nucleus",
+        "Through vesicles"
+      ],
+      "e": "Apoplastic transport goes between cell-wall microfibrils (~4 nm), carrying water and minerals. (p. 7).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-01",
+      "q": "Where does plant polarity come from?",
+      "answer": "Directed division and growth",
+      "wrong": [
+        "Random swelling of walls",
+        "Pulling by muscle cells",
+        "The flow of animal blood"
+      ],
+      "e": "Polarity comes from directed division and growth. Division can be symmetric or asymmetric. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-02",
+      "q": "What is differentiation?",
+      "answer": "Functional specialisation",
+      "wrong": [
+        "Increase in weight",
+        "Development of shape",
+        "Loss of water"
+      ],
+      "e": "Growth: increase in size, volume or weight. Differentiation: functional specialisation (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-03",
+      "q": "What is morphogenesis?",
+      "answer": "Development of shape",
+      "wrong": [
+        "Increase in volume",
+        "Cell specialisation",
+        "Cell death"
+      ],
+      "e": "Morphogenesis: development of shape. Ontogeny (development): growth + differentiation in time and space (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-04",
+      "q": "What is totipotency?",
+      "answer": "Regrowing a whole plant",
+      "wrong": [
+        "Making many hormones",
+        "Living without water",
+        "Photosynthesis at night"
+      ],
+      "e": "Totipotency: a plant cell can regenerate a whole plant under suitable conditions. (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-05",
+      "q": "What is dedifferentiation?",
+      "answer": "Regaining many options",
+      "wrong": [
+        "Becoming more specialised",
+        "Dying off",
+        "Doubling the genome"
+      ],
+      "e": "Dedifferentiation: regaining the ability to follow several developmental programmes (rare for specialised cells). (p. 10).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-06",
+      "q": "What moves nutrients inside a cell?",
+      "answer": "Cytoplasmic streaming",
+      "wrong": [
+        "Transpiration pull",
+        "Phloem sap loading",
+        "Ion pumps in walls"
+      ],
+      "e": "Tissues. Cytoplasmic streaming moves nutrients inside a cell (e.g. Elodea). (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-07",
+      "q": "Which tissue divides?",
+      "answer": "Meristematic",
+      "wrong": [
+        "Parenchyma",
+        "Collenchyma",
+        "Sclerenchyma"
+      ],
+      "e": "Tissues are meristematic (dividing) or permanent (parenchyma, collenchyma, sclerenchyma). (p. 11).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-08",
+      "q": "What is parenchyma like?",
+      "answer": "Living with thin walls",
+      "wrong": [
+        "Dead with thick walls",
+        "Walls thick at corners",
+        "Hollow tubes"
+      ],
+      "e": "Parenchyma: living, thin walls, large vacuole. Basic filling and storage. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-09",
+      "q": "Which parenchyma holds air spaces?",
+      "answer": "Aerenchyma",
+      "wrong": [
+        "Chlorenchyma",
+        "Sclerenchyma",
+        "Mesenchyme"
+      ],
+      "e": "Special parenchyma: chlorenchyma: photosynthesis. aerenchyma: air spaces, floating (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-10",
+      "q": "What does collenchyma give?",
+      "answer": "Flexible support",
+      "wrong": [
+        "Rigid dead strength",
+        "Water transport",
+        "Cell division"
+      ],
+      "e": "Collenchyma: living, walls thickened at the corners; gives flexibility and support. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-11",
+      "q": "Which tissue is dead at maturity?",
+      "answer": "Sclerenchyma",
+      "wrong": [
+        "Collenchyma",
+        "Parenchyma",
+        "Meristem"
+      ],
+      "e": "Sclerenchyma: dead at maturity, thick lignified walls; gives rigidity. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-01",
+      "q": "What connects roots and leaves?",
+      "answer": "Vascular tissue",
+      "wrong": [
+        "Epidermis",
+        "Meristem",
+        "Pith only"
+      ],
+      "e": "Roots anchor and take up minerals, leaves capture light. Vascular tissue connects them. (p. 13).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-02",
+      "q": "What is the leaf blade called?",
+      "answer": "Lamina",
+      "wrong": [
+        "Petiole",
+        "Midrib",
+        "Sepal"
+      ],
+      "e": "Leaf: base, petiole (stalk), lamina (blade), midrib, veins (xylem + phloem). (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-03",
+      "q": "What makes up the stamen?",
+      "answer": "Filament and anther",
+      "wrong": [
+        "Stigma and style",
+        "Petals and sepals",
+        "Style and ovary"
+      ],
+      "e": "Angiosperms = flowering plants. Stamen (male) = filament + anther. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-04",
+      "q": "Which is part of the pistil?",
+      "answer": "Stigma",
+      "wrong": [
+        "Anther",
+        "Filament",
+        "Sepal"
+      ],
+      "e": "Pistil (female) = stigma + style + ovary. Petals form the corolla, sepals the calyx. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-05",
+      "q": "Which organ anchors the plant?",
+      "answer": "Root",
+      "wrong": [
+        "Stem",
+        "Leaf",
+        "Flower"
+      ],
+      "e": "Root: anchors, absorbs water and minerals, stores food. Stem: water up, food down. (p. 14).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-06",
+      "q": "Which plants have taproots?",
+      "answer": "Dicots and gymnosperms",
+      "wrong": [
+        "Monocots and grasses",
+        "Mosses",
+        "Algae"
+      ],
+      "e": "Taproot: one large primary root, deep, can store food. Found in dicots and gymnosperms. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-07",
+      "q": "What do fibrous roots lack?",
+      "answer": "A main root",
+      "wrong": [
+        "Root hairs",
+        "Water uptake",
+        "A hold on soil"
+      ],
+      "e": "Fibrous roots: no main root, shallow, hold surface soil. Found in monocots, most grasses. (p. 15).",
+      "m": true
+    },
+    {
+      "id": "t9-c3-08",
+      "q": "How does root density change with depth?",
+      "answer": "It decreases quickly",
+      "wrong": [
+        "It increases quickly",
+        "It stays the same",
+        "It doubles each metre"
+      ],
+      "e": "Root hairs take up O₂, micronutrients and water. Root density decreases rapidly with depth. (p. 15–16).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-01",
+      "q": "What is chlorosis?",
+      "answer": "Yellowing of leaves",
+      "wrong": [
+        "Rotting of roots",
+        "Early flowering",
+        "Thickening of stems"
+      ],
+      "e": "Too few nutrients → stunted growth, tissue death, chlorosis (yellowing). (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-02",
+      "q": "What limits growth by Liebig's law?",
+      "answer": "The scarcest nutrient",
+      "wrong": [
+        "The commonest nutrient",
+        "Total nutrient weight",
+        "Leaf number"
+      ],
+      "e": "Liebig's law of the minimum: growth is limited by the scarcest essential nutrient. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-03",
+      "q": "How many essential elements are there?",
+      "answer": "17",
+      "wrong": [
+        "9",
+        "8",
+        "25"
+      ],
+      "e": "17 essential elements. Macronutrients: N, P, K, Ca, S, Mg + C, O, H. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-04",
+      "q": "Where does a plant get its carbon?",
+      "answer": "From the air",
+      "wrong": [
+        "From soil minerals",
+        "From fungi only",
+        "From light"
+      ],
+      "e": "C and O come from air, H from water: non-mineral macronutrients. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-05",
+      "q": "Which is a micronutrient?",
+      "answer": "Fe",
+      "wrong": [
+        "N",
+        "K",
+        "Ca"
+      ],
+      "e": "Micronutrients: Fe, B, Cl, Mn, Zn, Cu, Mo, Ni, often enzyme cofactors. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-06",
+      "q": "Which element is needed for ATP?",
+      "answer": "P",
+      "wrong": [
+        "K",
+        "Cl",
+        "B"
+      ],
+      "e": "N (taken up as NO₃⁻, NH₄⁺): nucleic acids, proteins. P (H₂PO₄⁻): nucleic acids, ATP (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-07",
+      "q": "Which ion looks after water balance?",
+      "answer": "K⁺",
+      "wrong": [
+        "Ca²⁺",
+        "Mg²⁺",
+        "Fe³⁺"
+      ],
+      "e": "K⁺: water balance. Ca²⁺: membrane stability. S (SO₄²⁻): part of proteins (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-08",
+      "q": "Which element is essential for chlorophyll?",
+      "answer": "Mg",
+      "wrong": [
+        "Na",
+        "B",
+        "Cl"
+      ],
+      "e": "Mg is essential for chlorophyll. (p. 19).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-09",
+      "q": "Which element cross-links pectin?",
+      "answer": "B",
+      "wrong": [
+        "Fe",
+        "Cl",
+        "Cu"
+      ],
+      "e": "Cl: photosystem II, stomata. Fe: chlorophyll formation, N fixation. B: links pectin (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-10",
+      "q": "Which element helps make lignin?",
+      "answer": "Cu",
+      "wrong": [
+        "Mn",
+        "Zn",
+        "Mg"
+      ],
+      "e": "Mn: photosystem II. Zn: enzyme and chlorophyll synthesis. Cu: enzymes making lignin (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-11",
+      "q": "How do plants adapt to poor soil?",
+      "answer": "By changing root structure",
+      "wrong": [
+        "By closing flowers",
+        "By dropping chlorophyll",
+        "By making more seeds"
+      ],
+      "e": "The common adaptation to poor soil is changing root structure. K⁺ is the most important cation nutrient (~100 mM in cells). (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-01",
+      "q": "What share of species has arbuscular mycorrhiza?",
+      "answer": "About 71 %",
+      "wrong": [
+        "About 8 %",
+        "About 10 %",
+        "About 40 %"
+      ],
+      "e": "Most vascular plants live in symbiosis with fungi. Arbuscular type ~71 %, orchid ~10 %, none ~8 %. (p. 21).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-02",
+      "q": "Which roots get colonised?",
+      "answer": "Young roots",
+      "wrong": [
+        "Old woody roots",
+        "Dead roots",
+        "Any root equally"
+      ],
+      "e": "These partnerships are about 475 million years old. Fungal threads colonise only young roots. (p. 22–23).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-03",
+      "q": "What is the Hartig net?",
+      "answer": "Hyphae between cortex cells",
+      "wrong": [
+        "Hyphae inside root cells",
+        "A net of root hairs",
+        "Veins of a leaf"
+      ],
+      "e": "Ectomycorrhizae (ECM). A fungal sheath (mantle) surrounds the root. Hyphae grow between cortex cells: the Hartig net. (p. 24).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-04",
+      "q": "How much of root mass can the fungus be?",
+      "answer": "40 %",
+      "wrong": [
+        "4 %",
+        "90 %",
+        "71 %"
+      ],
+      "e": "The fungus can be 40 % of root mass. Roots get thick and branched. Threads in the soil replace root hairs. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-05",
+      "q": "Which plants mainly have ECM?",
+      "answer": "Temperate trees",
+      "wrong": [
+        "Orchids",
+        "Tropical herbs",
+        "Mosses"
+      ],
+      "e": "ECM: ~2,000 plant species, > 5,000 fungal species, since the Cretaceous. Mainly temperate trees. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-06",
+      "q": "What does the fungus get?",
+      "answer": "Carbon from the plant",
+      "wrong": [
+        "Nitrogen from the plant",
+        "Water from the leaves",
+        "Light from the plant"
+      ],
+      "e": "The tree gives sucrose; up to 10 % of its photosynthate goes to the root zone. The fungus gets 4–20 % of fixed carbon. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-07",
+      "q": "Which nutrient does ECM especially boost?",
+      "answer": "Phosphate",
+      "wrong": [
+        "Carbon",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "e": "Tree benefits: more phosphate, tolerance to drought, heat, pH, heavy metals, protection from pathogens. (p. 27).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-08",
+      "q": "Which fungi form AM?",
+      "answer": "Glomeromycota",
+      "wrong": [
+        "Basidiomycetes",
+        "Yeasts",
+        "Boletes"
+      ],
+      "e": "Arbuscular mycorrhizae (AM). AM = endomycorrhizae, the most common (~72 %). ~300,000 plant species, only ~230 fungal species (Glomeromycota). (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-09",
+      "q": "For whom is AM obligate?",
+      "answer": "The fungus",
+      "wrong": [
+        "The plant",
+        "Both",
+        "Neither"
+      ],
+      "e": "AM is very old (460 million years). Low specificity, but obligate for the fungus. (p. 28).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-10",
+      "q": "What are arbuscules?",
+      "answer": "Tree-like branches in cells",
+      "wrong": [
+        "Thick sheaths around roots",
+        "Nets lying between the cells",
+        "Nodules holding bacteria"
+      ],
+      "e": "Hyphae go into root cells, forming arbuscules (tiny trees, last ~2 weeks) and vesicles. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-11",
+      "q": "What signals AM fungi?",
+      "answer": "Strigolactones",
+      "wrong": [
+        "Auxins only",
+        "Ethylene",
+        "Insulin"
+      ],
+      "e": "AM is common in herbs and the tropics. Roots signal with strigolactones (found 2019). (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-12",
+      "q": "What do orchid fungi supply to seeds?",
+      "answer": "Carbohydrates",
+      "wrong": [
+        "Pollen",
+        "Chlorophyll",
+        "Oxygen"
+      ],
+      "e": "Other types. Orchid: tiny seeds without reserves; the fungus supplies carbohydrates. Fungi mostly Basidiomycetes. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-13",
+      "q": "Which orchid is not green and feeds from fungus?",
+      "answer": "Neottia nidus-avis",
+      "wrong": [
+        "Monotropa uniflora",
+        "Viscum album",
+        "Striga lutea"
+      ],
+      "e": "Neottia nidus-avis is a non-green orchid. It is fully mycotrophic and gets trehalose from its fungus. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-14",
+      "q": "Which soils suit ericoid mycorrhiza?",
+      "answer": "Acidic and nutrient-poor",
+      "wrong": [
+        "Rich and very alkaline",
+        "Dry salty desert sand",
+        "Soil deep under water"
+      ],
+      "e": "Ericoid: family Ericaceae (heather, blueberries), fungus Hymenoscyphus ericae. Suits acidic, nutrient-poor soils. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-15",
+      "q": "Which plant has arbutoid mycorrhiza?",
+      "answer": "Arbutus",
+      "wrong": [
+        "Elodea",
+        "Maize",
+        "Mistletoe"
+      ],
+      "e": "Arbutoid: Arctostaphylos, Arbutus, Pyrolaceae; large coils inside cells. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-16",
+      "q": "Where does Monotropa get carbon?",
+      "answer": "From nearby conifers",
+      "wrong": [
+        "From its own leaves",
+        "From dead insects",
+        "From the air"
+      ],
+      "e": "Monotropoid: plants without chlorophyll (Monotropa); hyphae never penetrate cell walls; carbon comes from nearby conifers. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-01",
+      "q": "What do Rhizobium bacteria fix?",
+      "answer": "N₂",
+      "wrong": [
+        "CO₂",
+        "O₂",
+        "H₂"
+      ],
+      "e": "Root nodules: mostly Fabaceae. Rhizobium, Bradyrhizobium fix atmospheric N₂. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-02",
+      "q": "How do the bacteria get in?",
+      "answer": "Through root hairs",
+      "wrong": [
+        "Through stomata",
+        "Through flowers",
+        "Through bark"
+      ],
+      "e": "Bacteria enter through root hairs (infection thread); cortex cells divide into a nodule. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-03",
+      "q": "What does the plant give the bacteria?",
+      "answer": "Carbohydrates",
+      "wrong": [
+        "Amino acids",
+        "Nitrogen gas",
+        "Oxygen"
+      ],
+      "e": "The plant gives carbohydrates and gets amino acids, amides, ureides. (p. 33).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-04",
+      "q": "What are haustoria?",
+      "answer": "Roots tapping a host",
+      "wrong": [
+        "Fungal sheaths",
+        "Nitrogen nodules",
+        "Air tissues"
+      ],
+      "e": "Parasitic plants: roots become haustoria reaching the host's vascular bundles. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-05",
+      "q": "Which is a semi-parasite?",
+      "answer": "Mistletoe",
+      "wrong": [
+        "Dodder",
+        "Clover",
+        "Orchid"
+      ],
+      "e": "Semi-parasite: mistletoe (Viscum album). Parasite: dodder (Cuscuta) (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-06",
+      "q": "Where does primary xylem come from?",
+      "answer": "Procambium",
+      "wrong": [
+        "Vascular cambium",
+        "Epidermis",
+        "Pith"
+      ],
+      "e": "Vascular system. Xylem: tracheids and vessels. Primary from procambium, secondary from vascular cambium. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-07",
+      "q": "Which cells belong to phloem?",
+      "answer": "Sieve tubes",
+      "wrong": [
+        "Tracheids",
+        "Vessels",
+        "Guard cells"
+      ],
+      "e": "Phloem: sieve tubes, companion cells, bast fibres. Secondary phloem comes from vascular cambium. (p. 35).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-08",
+      "q": "Which is a job of the vascular system?",
+      "answer": "Long-distance communication",
+      "wrong": [
+        "Making pollen grains",
+        "Capturing the sunlight",
+        "Fixing nitrogen gas"
+      ],
+      "e": "The vascular system delivers resources, gives mechanical support, and carries long-distance signals. (p. 36).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-09",
+      "q": "What does phloem carry?",
+      "answer": "Sugars and amino acids",
+      "wrong": [
+        "Water and minerals",
+        "Only oxygen",
+        "Only hormones"
+      ],
+      "e": "Phloem carries sugars and amino acids (translocation), in both directions, in living cells. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-10",
+      "q": "Which way does xylem carry?",
+      "answer": "Only upward",
+      "wrong": [
+        "Both ways",
+        "Only downward",
+        "Sideways only"
+      ],
+      "e": "Xylem carries water and minerals upward only, in dead, lignified cells. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-11",
+      "q": "What is found in phloem cross walls?",
+      "answer": "Sieve plates",
+      "wrong": [
+        "Lignin rings",
+        "Casparian dots",
+        "Stomata"
+      ],
+      "e": "In the bundle, phloem is on the outer side, xylem in the centre. Phloem has sieve plates. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-12",
+      "q": "Where is vascular tissue in roots?",
+      "answer": "In the centre",
+      "wrong": [
+        "Near the edge",
+        "Only at the tip",
+        "In the epidermis"
+      ],
+      "e": "In roots vascular tissue is in the centre; in stems near the edge. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-13",
+      "q": "Which xylem element is a single cell?",
+      "answer": "Tracheid",
+      "wrong": [
+        "Vessel",
+        "Sieve tube",
+        "Companion cell"
+      ],
+      "e": "Vessels: long, multicellular, no end walls. Tracheids: single, shorter, dead, hollow. (p. 40).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-01",
+      "q": "Where do most leaf functions happen?",
+      "answer": "Mesophyll",
+      "wrong": [
+        "Epidermis",
+        "Petiole",
+        "Midrib"
+      ],
+      "e": "Lamina is the main food-making part; most work happens in the mesophyll. RuBisCO is > 50 % of leaf protein. (p. 38).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-02",
+      "q": "How do root hairs absorb water?",
+      "answer": "Osmosis",
+      "wrong": [
+        "Active chewing",
+        "Endocytosis",
+        "Transpiration"
+      ],
+      "e": "Root hairs take water in by osmosis. Xylem moves it up: the transpiration stream (one-way). (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-03",
+      "q": "What draws water up the plant?",
+      "answer": "Transpiration pull",
+      "wrong": [
+        "Root muscle",
+        "Gravity",
+        "Phloem pressure"
+      ],
+      "e": "Transpiration = evaporation from leaves. It creates a pull that draws water up, and cools the plant. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-04",
+      "q": "How many guard cells surround a stoma?",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "4",
+        "6"
+      ],
+      "e": "Stoma = pore between 2 guard cells. Open: CO₂ in, water out. Water is lost faster than CO₂ enters. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-05",
+      "q": "What opens a stoma?",
+      "answer": "Turgid guard cells",
+      "wrong": [
+        "Limp guard cells",
+        "Loss of sugar",
+        "Darkness"
+      ],
+      "e": "By day sugar builds up, guard cells take in water by osmosis, become turgid, and the stoma opens. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-06",
+      "q": "When roots can't take up water, stomata do what?",
+      "answer": "Close",
+      "wrong": [
+        "Open wider",
+        "Fall off",
+        "Stay the same"
+      ],
+      "e": "At night sugar is used up, guard cells lose water, the stoma closes. Damaged roots also make the plant close stomata. (p. 44).",
+      "m": true
+    },
+    {
+      "id": "t9-c8-01",
+      "q": "What is translocation?",
+      "answer": "Moving sugars in sieve tubes",
+      "wrong": [
+        "Evaporating water",
+        "Making sugar from light",
+        "Splitting guard cells"
+      ],
+      "e": "In leaves, glucose → sucrose. Translocation moves sucrose and amino acids through living sieve tubes, using ATP.",
+      "m": true
+    },
+    {
+      "id": "t9-c8-02",
+      "q": "What makes water enter the sieve tube?",
+      "answer": "Sucrose loading",
+      "wrong": [
+        "Loss of sugar",
+        "Stomata closing",
+        "Root pressure only"
+      ],
+      "e": "Loading sucrose raises osmotic pressure, water enters, and sap flows to lower pressure (e.g. toward buds). It costs more in tall plants.",
+      "m": true
+    },
+    {
+      "id": "t9-c8-03",
+      "q": "What is mechanotransduction?",
+      "answer": "Sensing mechanical signals",
+      "wrong": [
+        "Moving sugar in the sap",
+        "Making colour pigments",
+        "Splitting water by light"
+      ],
+      "e": "Mechanobiology: how forces shape development. The challenge is mechanotransduction (sensing mechanical signals). (p. 46).",
+      "m": true
+    },
+    {
+      "id": "t9-c8-04",
+      "q": "What does environmental physiology cover?",
+      "answer": "Responses to surroundings",
+      "wrong": [
+        "Plant family trees",
+        "Gene sequencing only",
+        "Flower names"
+      ],
+      "e": "Environmental physiology: responses to water loss, air chemistry and crowding. (p. 47).",
+      "m": true
+    },
+    {
+      "id": "t9-c8-05",
+      "q": "What is the first product in C3 plants?",
+      "answer": "A 3C compound",
+      "wrong": [
+        "A 4C compound",
+        "Malate",
+        "Sucrose"
+      ],
+      "e": "C3: Calvin cycle only, first product 3C PGA; RuBisCO's side reaction with O₂ lowers yield. (p. 48).",
+      "m": true
+    },
+    {
+      "id": "t9-c8-06",
+      "q": "When did C4 plants evolve?",
+      "answer": "When CO₂ fell (Miocene)",
+      "wrong": [
+        "When O₂ vanished",
+        "With the first mosses",
+        "In the last century"
+      ],
+      "e": "C4 evolved when CO₂ fell in the Miocene. Kranz anatomy; PEP fixes CO₂ (Hatch–Slack cycle). (p. 49).",
+      "m": true
+    },
+    {
+      "id": "t9-c8-07",
+      "q": "Which plants are CAM?",
+      "answer": "Succulents",
+      "wrong": [
+        "Maize",
+        "Grasses of cool climates",
+        "Mosses"
+      ],
+      "e": "C4 examples: sugar cane (Saccharum officinarum), maize (Zea mays), sugar beet listed. (p. 49). CAM: succulents, separation in time. (p. 50).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-01",
+      "q": "Why does a pigment have a colour?",
+      "answer": "It reflects some wavelengths",
+      "wrong": [
+        "It makes its own light",
+        "It absorbs all light",
+        "It reflects nothing"
+      ],
+      "e": "Pigments. Pigment groups: porphyrins (chlorophyll), carotenoids, anthocyanins. They absorb some wavelengths and reflect others. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-02",
+      "q": "Who has phycocyanin?",
+      "answer": "Cyanobacteria",
+      "wrong": [
+        "Mosses",
+        "Conifers",
+        "Fungi"
+      ],
+      "e": "Cyanobacteria also have phycoerythrin, phycocyanin, allophycocyanin. (p. 51).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-03",
+      "q": "Which light does chlorophyll reflect?",
+      "answer": "Green",
+      "wrong": [
+        "Red",
+        "Blue",
+        "Violet"
+      ],
+      "e": "Chlorophyll: primary pigment, absorbs red and blue, reflects green. (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-04",
+      "q": "What do kelps have instead of b?",
+      "answer": "c",
+      "wrong": [
+        "d",
+        "a",
+        "e"
+      ],
+      "e": "Plants, green algae: chlorophyll a and b. Kelps, diatoms: c instead of b. Red algae: chlorophyll a (p. 52).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-05",
+      "q": "Which pigment colours tomatoes?",
+      "answer": "Lycopene",
+      "wrong": [
+        "Chlorophyll",
+        "Anthocyanin",
+        "Betalain"
+      ],
+      "e": "Carotenoids: red/orange/yellow accessory pigments (carotene, lutein, lycopene). Good for eyesight. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-06",
+      "q": "Which pigment is water-soluble in blueberries?",
+      "answer": "Anthocyanin",
+      "wrong": [
+        "Carotene",
+        "Chlorophyll",
+        "Lutein"
+      ],
+      "e": "Anthocyanins: water-soluble, red/blue/violet (blueberries, cherries); protect against radiation, drought and cold. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-07",
+      "q": "What never occurs together with betalains?",
+      "answer": "Anthocyanins",
+      "wrong": [
+        "Chlorophyll",
+        "Carotenoids",
+        "Lipids"
+      ],
+      "e": "Betalains: only in Caryophyllales (cacti, beetroot), made from tyrosine. Never together with anthocyanins. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-08",
+      "q": "Compared with animal hormones, plant ones are?",
+      "answer": "Less specific",
+      "wrong": [
+        "More specific",
+        "Much more concentrated",
+        "Only for growth"
+      ],
+      "e": "Phytohormones. Signals in extremely low amounts, less specific than animal hormones. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-09",
+      "q": "Where are plant hormones made?",
+      "answer": "Any cell can make them",
+      "wrong": [
+        "In special glands",
+        "Only in roots",
+        "Only in flowers"
+      ],
+      "e": "Plants have no hormone glands: every cell can make hormones. Plants also have light-sensitive phytochrome. (p. 56).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-10",
+      "q": "How can a plant lower a hormone level?",
+      "answer": "By breaking it down",
+      "wrong": [
+        "By adding glands",
+        "By pumping blood",
+        "By moulting"
+      ],
+      "e": "Levels are set by timing, location, storage, inactivation, breakdown and transport. (p. 57).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-11",
+      "q": "Which is one of the six main classes?",
+      "answer": "Auxins",
+      "wrong": [
+        "Jasmonates",
+        "Salicylic acid",
+        "Polyamines"
+      ],
+      "e": "Six main classes: auxins, cytokinins, gibberellins, abscisic acid, ethylene, brassinosteroids. (p. 58).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-12",
+      "q": "Which hormone starts roots?",
+      "answer": "Auxin",
+      "wrong": [
+        "Ethylene",
+        "Abscisic acid",
+        "Salicylic acid"
+      ],
+      "e": "Auxins (IAA): development and tropisms, cell enlargement, root initiation. (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-13",
+      "q": "Where was auxin first isolated from?",
+      "answer": "Human urine",
+      "wrong": [
+        "Willow bark",
+        "A fungus",
+        "Jasmine oil"
+      ],
+      "e": "Kögl 1933 isolated auxin from human urine (indole-3-acetic acid); confirmed in plants 1946. Synthetic NAA aids rooting. (p. 59).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-14",
+      "q": "Which hormone delays ageing?",
+      "answer": "Cytokinin",
+      "wrong": [
+        "Abscisic acid",
+        "Ethylene",
+        "Jasmonate"
+      ],
+      "e": "Cytokinins (e.g. zeatin): cell division, shoots, delay senescence. First from yeast. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-15",
+      "q": "Which ratio drives growth phases?",
+      "answer": "Auxin to cytokinin",
+      "wrong": [
+        "Ethylene to oxygen",
+        "ABA to ethylene",
+        "Sugar to water"
+      ],
+      "e": "The auxin : cytokinin ratio drives major growth phases. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-16",
+      "q": "What do gibberellins strongly promote?",
+      "answer": "Cell elongation",
+      "wrong": [
+        "Leaf fall",
+        "Dormancy",
+        "Stomata closing"
+      ],
+      "e": "Gibberellins: first from the fungus Gibberella fujikuroi; promote cell elongation, end dormancy. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-17",
+      "q": "Which hormone induces dormancy?",
+      "answer": "Abscisic acid",
+      "wrong": [
+        "Gibberellin",
+        "Auxin",
+        "Cytokinin"
+      ],
+      "e": "ABA: growth inhibitor; induces dormancy, leaf fall, ageing. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-18",
+      "q": "What does ABA do in drought?",
+      "answer": "Closes the stomata",
+      "wrong": [
+        "Opens the stomata",
+        "Starts flowering",
+        "Grows new leaves"
+      ],
+      "e": "Water stress: ABA moves from roots to leaves, changes ions in guard cells, and stomata close. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-19",
+      "q": "Which hormone is a gas?",
+      "answer": "Ethylene",
+      "wrong": [
+        "Auxin",
+        "Gibberellin",
+        "Brassinosteroid"
+      ],
+      "e": "Ethylene: a gas; makes stems swell instead of lengthen, and drives fruit ripening. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-20",
+      "q": "Which plant hormones are steroids?",
+      "answer": "Brassinosteroids",
+      "wrong": [
+        "Cytokinins",
+        "Auxins",
+        "Jasmonates"
+      ],
+      "e": "Brassinosteroids: the only steroid hormones in plants (cell elongation, gravitropism). Brassinolide: from rapeseed pollen, 1979. (p. 63).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-21",
+      "q": "What do jasmonates defend against?",
+      "answer": "Herbivores",
+      "wrong": [
+        "Strong light",
+        "Frost",
+        "Salt only"
+      ],
+      "e": "Jasmonates: lipid-based, first from jasmine oil; defence against herbivores and necrotrophic pathogens. (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-22",
+      "q": "Which medicine comes from salicylic acid?",
+      "answer": "Aspirin",
+      "wrong": [
+        "Penicillin",
+        "Insulin",
+        "Quinine"
+      ],
+      "e": "Salicylic acid: from willow bark; defence against biotrophic pathogens; precursor of aspirin. (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-23",
+      "q": "How do plants warn neighbours?",
+      "answer": "With volatile signals",
+      "wrong": [
+        "With electric wires",
+        "With pollen",
+        "With root sugar"
+      ],
+      "e": "Methyl-SA / methyl-JA are volatile and warn neighbouring plants. (p. 64).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-24",
+      "q": "What do strigolactones inhibit?",
+      "answer": "Shoot branching",
+      "wrong": [
+        "AM fungi",
+        "Seed germination of Striga",
+        "Root growth only"
+      ],
+      "e": "Strigolactones: made by roots; promote AM fungi, inhibit shoot branching; trigger root parasites (Striga lutea). (p. 65).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-01",
+      "q": "Cones opening when dry is which movement?",
+      "answer": "Hygroscopic",
+      "wrong": [
+        "Phototropism",
+        "Taxis",
+        "Photonasty"
+      ],
+      "e": "Plant movements. Physical movements (also in dead parts): hygroscopic, e.g. cones opening when dry. (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-02",
+      "q": "What moves in taxis?",
+      "answer": "The whole organism",
+      "wrong": [
+        "Only a leaf",
+        "Only the root",
+        "Only pollen tubes"
+      ],
+      "e": "Taxis: the whole organism moves with flagella toward or away from a factor (unicellular algae). (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-03",
+      "q": "What are tropisms?",
+      "answer": "Directed growth movements",
+      "wrong": [
+        "Movements of whole cells",
+        "Movements of dead parts",
+        "Passive drifting"
+      ],
+      "e": "Tropisms: growth movements caused by a one-sided stimulus; positive or negative. (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-04",
+      "q": "What does not matter in nastic movements?",
+      "answer": "Stimulus direction",
+      "wrong": [
+        "Having a stimulus",
+        "Water in cells",
+        "Being alive"
+      ],
+      "e": "Nastic movements: not dependent on stimulus direction; growth or turgor based. (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-05",
+      "q": "Seeds blown by wind is what movement?",
+      "answer": "Passive",
+      "wrong": [
+        "Nastic",
+        "Tropism",
+        "Taxis"
+      ],
+      "e": "Passive movement: spores, pollen, seeds carried by wind, water, animals. (p. 66).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-06",
+      "q": "What is the first step of a tropism?",
+      "answer": "Perception",
+      "wrong": [
+        "Growth",
+        "Transduction",
+        "Dormancy"
+      ],
+      "e": "Tropism steps: perception → signal transduction → directional growth. It is slow. (p. 67).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-07",
+      "q": "How do roots respond to gravity?",
+      "answer": "Positively",
+      "wrong": [
+        "Negatively",
+        "Not at all",
+        "By closing"
+      ],
+      "e": "Phototropism: light. Gravitropism: roots positive, shoots negative. Heliotropism: following the sun (p. 67).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-08",
+      "q": "Growth toward moisture is called?",
+      "answer": "Hygrotropism",
+      "wrong": [
+        "Chemotropism",
+        "Thermotropism",
+        "Heliotropism"
+      ],
+      "e": "Hygrotropism: moisture. Chemotropism: chemicals. Thermotropism: temperature (p. 67).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-09",
+      "q": "Which movement follows night?",
+      "answer": "Nyctinasty",
+      "wrong": [
+        "Photonasty",
+        "Epinasty",
+        "Seismonasty"
+      ],
+      "e": "Epinasty: bends down; hyponasty: up. Photonasty: flowers open in light. Nyctinasty: night movements (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-10",
+      "q": "Which is a response to touch?",
+      "answer": "Thigmonasty",
+      "wrong": [
+        "Nyctinasty",
+        "Photonasty",
+        "Hyponasty"
+      ],
+      "e": "Seismonasty: shock. Thigmonasty: touch (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-11",
+      "q": "What does photoperiodism respond to?",
+      "answer": "Length of the night",
+      "wrong": [
+        "Soil temperature",
+        "Amount of rain",
+        "Wind strength"
+      ],
+      "e": "Photoperiodism & rhythms. Photoperiodism = response to the length of the night; sensed by phytochrome or cryptochrome to time flowering. (p. 69). There are short-day, long-day and day-neutral plants.",
+      "m": true
+    },
+    {
+      "id": "t9-c10-12",
+      "q": "Which form is active?",
+      "answer": "Pfr",
+      "wrong": [
+        "Pr",
+        "Both",
+        "Neither"
+      ],
+      "e": "Phytochrome: red light turns Pr → Pfr (active); far-red or dark turns it back. (p. 69).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-13",
+      "q": "Which light do cryptochromes absorb?",
+      "answer": "Blue and UV-A",
+      "wrong": [
+        "Red and far-red",
+        "Green",
+        "Infrared"
+      ],
+      "e": "Cryptochromes absorb blue light and UV-A and set the circadian clock. (p. 69).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-14",
+      "q": "How long is a circadian cycle?",
+      "answer": "About 24 hours",
+      "wrong": [
+        "About 12 hours",
+        "About a week",
+        "About a year"
+      ],
+      "e": "Circadian rhythms: internal cycles of about 24 h, also in prokaryotes. They govern leaves, stomata, scent. (p. 70).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-15",
+      "q": "Which genes run the cyanobacterial clock?",
+      "answer": "kaiABC",
+      "wrong": [
+        "PEP",
+        "Pfr",
+        "Cdk"
+      ],
+      "e": "Cyanobacteria (Synechococcus) separate photosynthesis and N₂ fixation in time, using the genes kaiABC. (p. 70).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-16",
+      "q": "Which dominates in dark-grown seedlings?",
+      "answer": "PhyA",
+      "wrong": [
+        "Cryptochrome",
+        "Chlorophyll",
+        "Betalain"
+      ],
+      "e": "PhyA dominates in dark-grown seedlings and breaks down in light. (p. 70).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-01",
+      "q": "Which is the classic small-genome model plant?",
+      "answer": "Arabidopsis thaliana",
+      "wrong": [
+        "Zea mays",
+        "Picea abies",
+        "Populus trichocarpa"
+      ],
+      "e": "Arabidopsis thaliana: small genome, easy to grow, self-fertile. (p. 71).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-02",
+      "q": "Which model has the smallest plant genome?",
+      "answer": "Selaginella",
+      "wrong": [
+        "Arabidopsis",
+        "Medicago",
+        "Brachypodium"
+      ],
+      "e": "Selaginella moellendorffii: the smallest plant genome in this list (lycophyte). (p. 71).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-03",
+      "q": "Which model plant fixes nitrogen?",
+      "answer": "Medicago",
+      "wrong": [
+        "Brachypodium",
+        "Physcomitrella",
+        "Selaginella"
+      ],
+      "e": "Brachypodium: grass, monocot. Medicago truncatula: nitrogen fixer. Physcomitrella: moss (p. 71).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-04",
+      "q": "Which model is a single-celled alga?",
+      "answer": "Chlamydomonas",
+      "wrong": [
+        "Populus",
+        "Picea",
+        "Medicago"
+      ],
+      "e": "Picea abies: conifer. Populus trichocarpa: tree, paper. Chlamydomonas: single-celled alga, used to study flagella (p. 71).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-05",
+      "q": "What is one use of plant physiology?",
+      "answer": "Better crop yield and quality",
+      "wrong": [
+        "Curing viral disease in animals",
+        "Dating the age of old rocks",
+        "Naming newly found species"
+      ],
+      "e": "Use: raising productivity, nutritional value and quality of crops. (p. 72).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-06",
+      "q": "Which hormone helps tissue reunion after grafting?",
+      "answer": "Auxin",
+      "wrong": [
+        "Abscisic acid",
+        "Brassinolide",
+        "Salicylic acid"
+      ],
+      "e": "Tissue reunion after grafting involves gibberellin, ethylene, jasmonic acid and auxin. (p. 73–75).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-12",
+      "q": "Which is a plant's chemical defence?",
+      "answer": "Foul tastes",
+      "wrong": [
+        "Running away",
+        "Sharp claws",
+        "Thick fur"
+      ],
+      "e": "Chemical defence means toxins, foul tastes and smells. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-13",
+      "q": "Which does the defence work against?",
+      "answer": "Competitors",
+      "wrong": [
+        "Pollinators",
+        "Seed dispersers",
+        "Mycorrhizae"
+      ],
+      "e": "The defence works against herbivores, pathogens and competitors. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t9-c1-14",
+      "q": "Who else do plant chemicals attract?",
+      "answer": "Seed dispersers",
+      "wrong": [
+        "Herbivores",
+        "Pathogens",
+        "Competitors"
+      ],
+      "e": "Plant chemicals also attract seed dispersers. (p. 4).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-12",
+      "q": "What guides the cellulose microfibrils?",
+      "answer": "The cytoskeleton",
+      "wrong": [
+        "The nucleolus",
+        "The stomata",
+        "The phloem"
+      ],
+      "e": "Cellulose microfibrils are laid down perpendicular, guided by the cytoskeleton. (p. 9).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-13",
+      "q": "Where is collenchyma?",
+      "answer": "Under the epidermis",
+      "wrong": [
+        "At the root tip",
+        "Inside the xylem",
+        "In the seed"
+      ],
+      "e": "Collenchyma sits under the epidermis of leaves and young stems. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c2-14",
+      "q": "What do sclerenchyma walls have?",
+      "answer": "Pits",
+      "wrong": [
+        "Hairs",
+        "Chloroplasts",
+        "Sieve plates"
+      ],
+      "e": "Sclerenchyma walls have pits. (p. 12).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-12",
+      "q": "Without an essential element a plant cannot do what?",
+      "answer": "Finish its life cycle",
+      "wrong": [
+        "Absorb any light",
+        "Keep any walls",
+        "Hold any water"
+      ],
+      "e": "Without an essential element a plant cannot complete its life cycle. (p. 18).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-13",
+      "q": "What does nutrient shortage lower?",
+      "answer": "Yield and quality",
+      "wrong": [
+        "Day length",
+        "Soil depth",
+        "Air pressure"
+      ],
+      "e": "Nutrient shortage lowers yield, quality and biodiversity. (p. 17).",
+      "m": true
+    },
+    {
+      "id": "t9-c4-14",
+      "q": "Which affects nutrient uptake?",
+      "answer": "Soil compaction",
+      "wrong": [
+        "Flower colour",
+        "Leaf name",
+        "Seed number"
+      ],
+      "e": "Uptake depends on soil chemistry, water, pH and compaction. (p. 20).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-17",
+      "q": "What are the soil threads of ECM called?",
+      "answer": "Extramatrical hyphae",
+      "wrong": [
+        "Arbuscular branches",
+        "Haustorial pegs",
+        "Rhizoid filaments"
+      ],
+      "e": "In ECM, the fungal threads in the soil are extramatrical hyphae. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-18",
+      "q": "What does plant sucrose become in the fungus?",
+      "answer": "Trehalose and mannitol",
+      "wrong": [
+        "Starch and cellulose",
+        "Lignin and pectin",
+        "Protein and fat"
+      ],
+      "e": "In ECM, plant sucrose becomes fungal trehalose and mannitol. (p. 26).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-19",
+      "q": "Which tree can have ECM?",
+      "answer": "Eucalyptus",
+      "wrong": [
+        "Banana",
+        "Orchid",
+        "Cactus"
+      ],
+      "e": "ECM trees include deciduous trees and eucalyptus; important in forestry. (p. 25).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-20",
+      "q": "Can one plant have both types?",
+      "answer": "Yes",
+      "wrong": [
+        "No",
+        "Only orchids",
+        "Only mosses"
+      ],
+      "e": "Ecto- and endomycorrhiza are not mutually exclusive. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-21",
+      "q": "What do arbuscules resemble?",
+      "answer": "Haustoria",
+      "wrong": [
+        "Stomata",
+        "Nodules",
+        "Tracheids"
+      ],
+      "e": "Arbuscules are like haustoria. (p. 29).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-22",
+      "q": "What do orchids make against their fungus?",
+      "answer": "Antifungals",
+      "wrong": [
+        "Antibodies",
+        "Auxin only",
+        "Pigments"
+      ],
+      "e": "Orchids digest fungal coils and make antifungals. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-23",
+      "q": "Which is an orchid fungus?",
+      "answer": "Rhizoctonia",
+      "wrong": [
+        "Rhizobium",
+        "Gibberella",
+        "Cuscuta"
+      ],
+      "e": "An example of an orchid fungus is Rhizoctonia. (p. 30).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-24",
+      "q": "Where is ericoid mycorrhiza found?",
+      "answer": "Bogs and heaths",
+      "wrong": [
+        "Hot deserts",
+        "Coral reefs",
+        "Deep lakes"
+      ],
+      "e": "Ericoid mycorrhiza is found in bogs, heaths and boreal forest. (p. 31).",
+      "m": true
+    },
+    {
+      "id": "t9-c5-25",
+      "q": "Via what does Monotropa get carbon?",
+      "answer": "Boletes",
+      "wrong": [
+        "Rhizobium",
+        "Yeast",
+        "Mosses"
+      ],
+      "e": "Monotropa hypopitys and M. uniflora get carbon via boletes. (p. 32).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-14",
+      "q": "On which tree does mistletoe grow here?",
+      "answer": "Pine",
+      "wrong": [
+        "Oak",
+        "Birch",
+        "Palm"
+      ],
+      "e": "Mistletoe grows on pine (Pinus sylvestris). (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-15",
+      "q": "Which family is dodder in?",
+      "answer": "Convolvulaceae",
+      "wrong": [
+        "Fabaceae",
+        "Ericaceae",
+        "Rosaceae"
+      ],
+      "e": "Dodder belongs to Convolvulaceae. (p. 34).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-16",
+      "q": "Which is a kind of xylem?",
+      "answer": "Protoxylem",
+      "wrong": [
+        "Procambium",
+        "Protophloem",
+        "Pericycle"
+      ],
+      "e": "Young xylem is split into protoxylem and metaxylem. (p. 37).",
+      "m": true
+    },
+    {
+      "id": "t9-c6-17",
+      "q": "Which layer belongs to the root?",
+      "answer": "Endodermis",
+      "wrong": [
+        "Anther",
+        "Petiole",
+        "Midrib"
+      ],
+      "e": "Root layers include endodermis and pericycle. (p. 41).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-07",
+      "q": "Which factor affects transpiration?",
+      "answer": "Humidity",
+      "wrong": [
+        "Soil colour",
+        "Seed size",
+        "Flower name"
+      ],
+      "e": "Transpiration depends on temperature, wind, humidity, stomata number and leaf surface. (p. 42).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-08",
+      "q": "Which gradient is steeper?",
+      "answer": "Water vapour",
+      "wrong": [
+        "Carbon dioxide",
+        "Both equal",
+        "Neither exists"
+      ],
+      "e": "The water-vapour gradient is steeper than the CO₂ gradient. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t9-c7-09",
+      "q": "Compared with CO₂, a water molecule is?",
+      "answer": "Smaller",
+      "wrong": [
+        "Larger",
+        "The same size",
+        "Charged"
+      ],
+      "e": "Water is also a smaller molecule, so it escapes faster. (p. 43).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-25",
+      "q": "Which pigment colours carrots?",
+      "answer": "Carotene",
+      "wrong": [
+        "Anthocyanin",
+        "Betalain",
+        "Chlorophyll"
+      ],
+      "e": "Carotene colours carrots. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-26",
+      "q": "What do carotenoids act as?",
+      "answer": "Antioxidants",
+      "wrong": [
+        "Hormones",
+        "Enzymes",
+        "Toxins"
+      ],
+      "e": "Carotenoids act as antioxidants. (p. 53).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-27",
+      "q": "What do anthocyanins help move?",
+      "answer": "Monosaccharides",
+      "wrong": [
+        "Water vapour",
+        "Amino acids",
+        "Hormones"
+      ],
+      "e": "Anthocyanins also help move monosaccharides. (p. 54).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-28",
+      "q": "Which pigment may be fungicidal?",
+      "answer": "Betalain",
+      "wrong": [
+        "Chlorophyll",
+        "Lutein",
+        "Carotene"
+      ],
+      "e": "Betalains may be fungicidal and are used to colour food. (p. 55).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-29",
+      "q": "Whose transport do cytokinins mediate?",
+      "answer": "Auxin",
+      "wrong": [
+        "Ethylene",
+        "ABA",
+        "Sucrose"
+      ],
+      "e": "Cytokinins mediate auxin transport. (p. 60).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-30",
+      "q": "Which falls as gibberellins rise?",
+      "answer": "ABA",
+      "wrong": [
+        "Auxin",
+        "Cytokinin",
+        "Ethylene"
+      ],
+      "e": "Gibberellins rise as ABA falls. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-31",
+      "q": "What does ABA drive in seeds?",
+      "answer": "Drying",
+      "wrong": [
+        "Splitting",
+        "Photosynthesis",
+        "Flowering"
+      ],
+      "e": "ABA drives seed drying and storage proteins. (p. 61).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-32",
+      "q": "When is ethylene made especially?",
+      "answer": "In darkness",
+      "wrong": [
+        "In bright light",
+        "In frost only",
+        "Under water only"
+      ],
+      "e": "Ethylene is made especially in darkness. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-33",
+      "q": "What does ethylene inhibit?",
+      "answer": "Leaf expansion",
+      "wrong": [
+        "Fruit ripening",
+        "Stem swelling",
+        "Gas release"
+      ],
+      "e": "Ethylene inhibits leaf expansion. (p. 62).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-34",
+      "q": "What do brassinosteroids drive?",
+      "answer": "Xylem differentiation",
+      "wrong": [
+        "Leaf abscission",
+        "Root elongation",
+        "Flower pigmentation"
+      ],
+      "e": "Brassinosteroids drive xylem differentiation. (p. 63).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-35",
+      "q": "What do brassinosteroids inhibit?",
+      "answer": "Leaf fall",
+      "wrong": [
+        "Cell division",
+        "Xylem formation",
+        "Cell elongation"
+      ],
+      "e": "Brassinosteroids inhibit leaf abscission (leaf fall) and root growth. (p. 63).",
+      "m": true
+    },
+    {
+      "id": "t9-c9-36",
+      "q": "In which shortage do strigolactones act?",
+      "answer": "Phosphate",
+      "wrong": [
+        "Water",
+        "Light",
+        "Sugar"
+      ],
+      "e": "Strigolactones also act in phosphate starvation and salt tolerance. (p. 65).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-17",
+      "q": "What is another name for thigmonasty?",
+      "answer": "Haptonasty",
+      "wrong": [
+        "Hydronasty",
+        "Chemonasty",
+        "Thermonasty"
+      ],
+      "e": "Touch movements are also called haptonasty. (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t9-c10-18",
+      "q": "Which nasty answers temperature?",
+      "answer": "Thermonasty",
+      "wrong": [
+        "Chemonasty",
+        "Photonasty",
+        "Nyctinasty"
+      ],
+      "e": "More nastic types: chemonasty (chemicals) and thermonasty (temperature). (p. 68).",
+      "m": true
+    },
+    {
+      "id": "t9-c11-07",
+      "q": "Which diseases does Chlamydomonas help study?",
+      "answer": "Ciliary diseases",
+      "wrong": [
+        "Heart diseases",
+        "Bone diseases",
+        "Skin diseases"
+      ],
+      "e": "Chlamydomonas reinhardtii flagella help study human ciliary diseases. (p. 71).",
+      "m": true
     }
   ],
   "vocab": [
