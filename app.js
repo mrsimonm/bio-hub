@@ -1077,7 +1077,7 @@ function renderTestView(id){
 function renderHome(){
   CUR=null;document.body.setAttribute("data-topic","home");
   var next=GEO.topics.filter(function(t){return t.next})[0];
-  var tq=0,tv=0;GEO.topics.forEach(function(t){tq+=t.Q.length;tv+=t.VOC.length});
+  var tq=0,tv=0;GEO.topics.forEach(function(t){tq+=t.Q.length+(t.M||[]).length;tv+=t.VOC.length});
   var h='<div class="hero"><h1>'+esc(GEO.course.title)+'</h1><p class="lede">'+esc(GEO.course.intro)+' '+tq+' questions and '+tv+' terms so far.</p></div>';
   if(window.GEOPath)(GEO.course.paths||[]).forEach(function(p){h+=GEOPath.cta(p)});
   var L=lvOf(S.xp),dx=dayXP(),lastT=null,lm=/^(t\d+)(?:-([a-z]+))?$/.exec(S.last||"");if(lm&&GEO.byId[lm[1]])lastT=GEO.byId[lm[1]];

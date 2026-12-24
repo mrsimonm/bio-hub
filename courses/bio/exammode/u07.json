@@ -1,0 +1,62 @@
+{
+  "id": "u07",
+  "title": "Energy from food",
+  "big": "Cells break food apart in small steps and store its energy in a small molecule called ATP.",
+  "words": {
+    "profit": "What is left over after you take away the costs.",
+    "spend": "To use something up as payment.",
+    "spends": "To use something up as payment.",
+    "spent": "To use something up as payment.",
+    "gain": "To get something you did not have before.",
+    "gaining": "To get something you did not have before."
+  },
+  "art": {
+    "mitoNamed": "<svg viewBox='0 0 340 220'> <ellipse cx='170' cy='112' rx='148' ry='92' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='3'/> <path d='M58 112 C58 72 80 54 104 52 L104 104 Q111 118 118 104 L118 48 L158 46 L158 104 Q165 118 172 104 L172 46 L214 50 L214 104 Q221 118 228 104 L228 54 C262 60 282 82 282 112 C282 146 256 166 206 172 L206 142 Q199 130 192 142 L192 175 L148 175 L148 142 Q141 130 134 142 L134 172 C84 166 58 146 58 112 Z' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='4' stroke-linejoin='round'/><text x='250' y='116' font-size='12' font-weight='600' text-anchor='middle' fill='var(--ink)'>matrix</text><text x='8' y='14' font-size='12' font-weight='600' text-anchor='start' fill='var(--ink)'>cytosol (outside)</text><text x='332' y='14' font-size='12' font-weight='600' text-anchor='end' fill='var(--ink)'>inner membrane</text><path d='M262 18 L223 108' stroke='var(--mute)' stroke-width='1.5' fill='none'/><text x='8' y='216' font-size='12' font-weight='600' text-anchor='start' fill='var(--ink)'>space between membranes</text><path d='M44 204 L40 122' stroke='var(--mute)' stroke-width='1.5' fill='none'/></svg>",
+    "mito": "<svg viewBox='0 0 340 220'> <ellipse cx='170' cy='112' rx='148' ry='92' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='3'/> <path d='M58 112 C58 72 80 54 104 52 L104 104 Q111 118 118 104 L118 48 L158 46 L158 104 Q165 118 172 104 L172 46 L214 50 L214 104 Q221 118 228 104 L228 54 C262 60 282 82 282 112 C282 146 256 166 206 172 L206 142 Q199 130 192 142 L192 175 L148 175 L148 142 Q141 130 134 142 L134 172 C84 166 58 146 58 112 Z' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='4' stroke-linejoin='round'/></svg>"
+  },
+  "lessons": [
+    { "id": "l1", "title": "Breaking and building", "src": "L7 slides 2-19", "items": [
+      {"t": "learn", "h": "Two sides of metabolism", "b": "<b>Metabolism</b> is all the chemistry in a cell. It has two sides.", "pts": [["Catabolism", "breaks big molecules into small ones and captures energy."], ["Anabolism", "builds big molecules and uses energy."]]},
+      {"t": "sort", "q": "Which side of metabolism is it?", "bins": ["Catabolism", "Anabolism"], "items": [["Sugar is broken into smaller molecules", 0], ["Small molecules are joined into a protein", 1], ["Energy is captured", 0], ["Energy is spent on building", 1], ["Food is taken apart", 0]], "why": "Catabolism takes apart and gains energy. Anabolism builds and spends it."},
+      {"t": "learn", "h": "Losing and gaining electrons", "b": "Electrons are tiny charged particles. <b>Oxidation</b> means losing electrons. <b>Reduction</b> means gaining them. Example: Fe²⁺ loses one electron and becomes Fe³⁺. What one molecule loses, another must gain, so both always happen together."},
+      {"t": "fill", "q": "Fe²⁺ turned into Fe³⁺, so it has {lost} an electron. This is {oxidation}. Another molecule must {gain} that electron. That is {reduction}.", "extra": ["copy"], "why": "The two always come as a pair."},
+      {"t": "learn", "h": "Three energy carriers", "b": "Cells keep energy in small carrier molecules.", "pts": [["ATP", "is split to pay for work in the cell."], ["NADH", "carries electrons in catabolism."], ["NADPH", "carries electrons in anabolism. It has one extra phosphate group."]]},
+      {"t": "match", "q": "Match each carrier with its job.", "pairs": [["ATP", "Is split to pay for work"], ["NADH", "Carries electrons when food is broken down"], ["NADPH", "Carries electrons when big molecules are built"]], "why": "NADH belongs to catabolism, NADPH to anabolism."}
+    ] },
+    { "id": "l2", "title": "Splitting sugar", "src": "L7 slides 20-29", "items": [
+      {"t": "learn", "h": "Step one: glycolysis", "b": "<b>Glycolysis</b> splits one glucose, a sugar with 6 carbon atoms, into <b>2 pyruvate</b> with 3 carbons each. It happens in the <b>cytosol</b>, the fluid of the cell. It needs <b>no oxygen</b>."},
+      {"t": "lie", "q": "Which one is false about glycolysis?", "true": ["It splits one glucose into 2 pyruvate", "It works without oxygen"], "lie": "It happens inside the mitochondrion", "why": "Glycolysis happens in the cytosol, outside the mitochondrion."},
+      {"t": "learn", "h": "The profit", "b": "Glycolysis first <b>spends 2 ATP</b>. Later it <b>makes 4 ATP</b>. So the profit is <b>2 ATP</b> per glucose. It also makes <b>2 NADH</b>."},
+      {"t": "fill", "q": "Glycolysis makes {4} ATP, but it spends {2} ATP at the start. It also fills the electron carrier {NADH}.", "extra": ["30", "NADPH"], "why": "4 made minus 2 spent leaves a profit of 2 ATP."},
+      {"t": "learn", "h": "With or without oxygen", "b": "What happens to pyruvate next?", "pts": [["Fermentation", "No oxygen. Pyruvate stays in the cytosol and becomes waste."], ["Respiration", "Needs oxygen. Pyruvate goes into the mitochondrion and is broken down fully."]]},
+      {"t": "sort", "q": "Fermentation or respiration?", "bins": ["Fermentation", "Respiration"], "items": [["Happens without oxygen", 0], ["Needs oxygen", 1], ["Pyruvate stays in the cytosol", 0], ["Pyruvate enters the mitochondrion", 1], ["Breaks the sugar down fully", 1]]},
+      {"t": "learn", "h": "Why ferment at all?", "b": "Glycolysis needs empty carriers called <b>NAD⁺</b>. Fermentation empties NADH back into NAD⁺, so glycolysis can go on. <b>Muscle</b> short of oxygen makes <b>lactate</b>. <b>Yeast</b> makes <b>ethanol</b> (alcohol) and CO₂."},
+      {"t": "fill", "q": "Yeast makes {ethanol}. Muscle short of oxygen makes {lactate}. Both do it to get back empty carriers, called {NAD⁺}.", "extra": ["glucose", "oxygen"]}
+    ] },
+    { "id": "l3", "title": "Into the mitochondrion", "src": "L7 slides 29-34", "items": [
+      {"t": "learn", "h": "Respiration in 4 steps", "b": "1. <b>Glycolysis</b><br>2. <b>Citric acid cycle</b><br>3. <b>Electron transport chain</b><br>4. <b>Oxidative phosphorylation</b>, which means making ATP with the help of oxygen.<br>Step 1 is in the cytosol. The rest is in the mitochondrion."},
+      {"t": "order", "q": "Put the 4 steps of respiration in order.", "items": ["Glycolysis", "Citric acid cycle", "Electron transport chain", "Oxidative phosphorylation"]},
+      {"t": "learn", "h": "Rooms of the mitochondrion", "pts": [["Matrix", "the fluid inside. The citric acid cycle runs here."], ["Inner membrane", "full of folds. The electron transport chain sits in it."], ["Space between the membranes", "the thin gap around it."]], "art": "mitoNamed"},
+      {"t": "label", "q": "Tap the right place.", "art": "mito", "spots": [["Matrix", 73.5, 51], ["Inner membrane", 48.5, 50.5], ["Space between the membranes", 11.8, 51], ["Cytosol", 6, 8]]},
+      {"t": "learn", "h": "The citric acid cycle", "b": "Pyruvate loses one CO₂ and becomes <b>acetyl-CoA</b> with 2 carbons. This joins a 4-carbon molecule and makes <b>citric acid</b> with 6 carbons. The cycle then releases <b>CO₂</b> and fills the carriers <b>NADH</b> and <b>FADH₂</b>."},
+      {"t": "order", "q": "Follow the carbon from the sugar into the cycle.", "items": ["Glucose", "Pyruvate", "Acetyl-CoA", "Citric acid"], "why": "At the end the carbon leaves as CO₂."}
+    ] },
+    { "id": "l4", "title": "The big ATP machine", "src": "L7 slides 33-42", "items": [
+      {"t": "learn", "h": "Pumping protons", "b": "NADH gives its electrons to the chain in the inner membrane. Moving electrons release energy. It pumps <b>H⁺</b> (protons) from the matrix into the space between the membranes. H⁺ flows back through <b>ATP synthase</b>, and that makes ATP."},
+      {"t": "order", "q": "How does NADH turn into ATP?", "items": ["NADH gives electrons to the chain", "The moving electrons release energy", "H⁺ is pumped out of the matrix", "H⁺ flows back through ATP synthase", "ATP is made"]},
+      {"t": "learn", "h": "Why we need oxygen", "b": "At the end of the chain, <b>oxygen</b> takes the used electrons. It joins with H⁺ and becomes <b>water</b>. This is the only step that uses oxygen directly."},
+      {"t": "pick", "q": "What takes the electrons at the very end of the chain?", "a": "Oxygen", "w": ["Glucose", "Carbon dioxide", "Pyruvate"], "why": "Oxygen takes them and becomes water."},
+      {"t": "learn", "h": "The final score", "b": "Glycolysis alone gives <b>2 ATP</b> per glucose. Full breakdown with oxygen gives about <b>30 ATP</b>. Fats and proteins can enter the same path."},
+      {"t": "lie", "q": "Which one is false?", "true": ["Full breakdown of one glucose gives about 30 ATP", "Fats and proteins can also give energy"], "lie": "Fermentation gives more ATP than respiration", "why": "Without oxygen the cell gets only the 2 ATP from glycolysis. With oxygen it gets about 30."}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "What do we call the side of metabolism that breaks big molecules down?", "a": "Catabolism", "alt": ["katabolism"], "why": "It breaks down and captures energy."},
+      {"t": "label", "q": "Where does it happen? Tap the place.", "art": "mito", "spots": [["Citric acid cycle", 73.5, 51], ["Electron transport chain", 48.5, 50.5], ["Glycolysis", 6, 8]], "why": "Glycolysis is in the cytosol, the cycle in the matrix, the chain in the inner membrane."},
+      {"t": "type", "q": "How many ATP does the cell gain from glycolysis alone, per glucose?", "a": "2", "alt": ["two", "2 ATP"], "why": "4 made, 2 spent."},
+      {"t": "match", "q": "What does each one turn into?", "pairs": [["Pyruvate in yeast", "Ethanol"], ["Pyruvate in muscle short of oxygen", "Lactate"], ["Oxygen at the end of the chain", "Water"], ["Pyruvate in the mitochondrion", "Acetyl-CoA"]]},
+      {"t": "type", "q": "A molecule loses electrons. What is this process called?", "a": "Oxidation", "alt": ["oxidization", "oxidisation"], "why": "Gaining electrons is reduction."},
+      {"t": "lie", "q": "Which one is false?", "true": ["NADPH is used for building molecules", "The electron chain pumps H⁺ out of the matrix"], "lie": "The citric acid cycle happens in the cytosol", "why": "The citric acid cycle runs in the matrix of the mitochondrion."},
+      {"t": "type", "q": "Without oxygen, pyruvate becomes lactate or ethanol. What is this called?", "a": "Fermentation", "alt": ["fermenting"], "why": "It gives back NAD⁺, so glycolysis can go on."}
+    ] }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "u11",
+  "title": "Naming and sorting life",
+  "big": "Every species gets one official name and one place in the family tree of life.",
+  "words": {
+    "sloping": "Leaning to one side.",
+    "specimen": "One single animal or plant kept for study.",
+    "kingdom": "A very large group of living things.",
+    "phylum": "A level used when sorting living things.",
+    "euphorbs": "A family of plants, some of which look like cacti."
+  },
+  "lessons": [
+    { "id": "l1", "title": "Four jobs, seven levels", "src": "L11 slides 2-7", "items": [
+      {"t": "learn", "h": "What taxonomy does", "b": "<b>Taxonomy</b> is the science of classifying living and extinct organisms. Its four jobs:<br><b>Description</b>: list the features.<br><b>Identification</b>: find out which species it is.<br><b>Nomenclature</b>: give the name.<br><b>Classification</b>: put it into a group."},
+      {"t": "match", "q": "Match each job with what you do.", "pairs": [["Description", "List the features"], ["Identification", "Find out which species it is"], ["Nomenclature", "Give the name"], ["Classification", "Put it into a group"]]},
+      {"t": "learn", "h": "Seven levels", "b": "<b>Carl Linnaeus</b>, a Swedish biologist, sorted life into 7 levels. From largest group to smallest: <b>kingdom, phylum, class, order, family, genus, species</b>."},
+      {"t": "order", "q": "Order the levels from the largest group to the smallest.", "items": ["Kingdom", "Phylum", "Class", "Order", "Family", "Genus", "Species"]},
+      {"t": "learn", "h": "Example: the wolf", "b": "Kingdom <b>Animalia</b> (animals), class <b>Mammalia</b> (mammals), order <b>Carnivora</b>, family <b>Canidae</b>, genus <b>Canis</b>, species <b>Canis lupus</b>. The dog is a subspecies of it, one level below species."},
+      {"t": "match", "q": "Match the level with the wolf's group.", "pairs": [["Kingdom", "Animalia"], ["Class", "Mammalia"], ["Order", "Carnivora"], ["Family", "Canidae"], ["Genus", "Canis"]]}
+    ] },
+    { "id": "l2", "title": "Family trees", "src": "L11 slides 10-21, 51", "items": [
+      {"t": "learn", "h": "Three ways to group", "pts": [["Intuitive", "by one obvious thing. Bats with birds, because both fly."], ["Phenetic", "by overall similarity."], ["Cladistic", "by shared new features that show a <b>common ancestor</b>. Preferred today."]]},
+      {"t": "sort", "q": "Which way of grouping is it?", "bins": ["Intuitive", "Phenetic", "Cladistic"], "items": [["Bats go with birds, both fly", 0], ["Overall similarity counts", 1], ["Common ancestors count", 2], ["Lizard with crocodile, they look alike", 1], ["Preferred today", 2]], "why": "Cladistics groups the crocodile with the bird, its closer relative."},
+      {"t": "learn", "h": "Why do they look alike?", "pts": [["Homology", "similar because of a common ancestor. Arm bones of human, cat, dolphin and bat."], ["Homoplasy", "similar without a common ancestor. Spines of cacti and euphorbs, two plant groups that are not close relatives."]]},
+      {"t": "fill", "q": "The arm bones of a human and a bat are a {homology}. The spines of cacti and euphorbs are a {homoplasy}. The difference is a common {ancestor}.", "extra": ["habitat", "colour"]},
+      {"t": "learn", "h": "New features", "pts": [["Apomorphy", "any newly evolved feature."], ["Synapomorphy", "a new feature <b>shared</b> by several groups, like fur in mouse, chimpanzee and human."], ["Autapomorphy", "a new feature that marks <b>one</b> group, like feathers."]]},
+      {"t": "match", "q": "Match the word with its meaning.", "pairs": [["Apomorphy", "Any newly evolved feature"], ["Synapomorphy", "New feature shared by several groups"], ["Autapomorphy", "New feature of one group only"]]}
+    ] },
+    { "id": "l3", "title": "How to write a name", "src": "L11 slides 23-27", "items": [
+      {"t": "learn", "h": "Two words", "b": "Every species has a name of two words, as in Homo sapiens. The first word is the <b>genus</b> and starts with a <b>capital</b> letter. The second always starts with a <b>small</b> letter. Both are written in <b>italics</b> (sloping letters)."},
+      {"t": "lie", "q": "Which one is false about species names?", "true": ["The genus starts with a capital letter", "Both words are written in sloping letters (italics)"], "lie": "The second word starts with a capital letter", "why": "The second word always starts with a small letter: Homo sapiens."},
+      {"t": "learn", "h": "Who named it?", "pts": [["Plants", "short author, no year: Artemisia vulgaris L."], ["Animals", "author and year: Homo sapiens Linnaeus, 1758."], ["Brackets", "the species was moved to another genus: Pan troglodytes (Blumenbach, 1775)."]]},
+      {"t": "pick", "q": "What do the brackets in Pan troglodytes (Blumenbach, 1775) tell you?", "a": "It was moved to another genus", "w": ["It no longer lives on Earth", "Its author is not certain", "It was first named as a plant"], "why": "It was first named in the genus Simia."},
+      {"t": "learn", "h": "Start years and rule books", "pts": [["Plants and fungi", "names count from <b>1753</b>. Rule book: <b>ICN</b>."], ["Animals", "names count from <b>1758</b>. Rule book: <b>ICZN</b>."], ["Bacteria", "rule book: <b>ICNP</b>."]]},
+      {"t": "sort", "q": "Which group does it belong to?", "bins": ["Plants and fungi", "Animals", "Bacteria"], "items": [["1753", 0], ["ICZN", 1], ["ICNP", 2], ["ICN", 0], ["1758", 1]], "why": "The Z in ICZN stands for zoological, the P in ICNP for prokaryotes."}
+    ] },
+    { "id": "l4", "title": "Which name wins?", "src": "L11 slides 29-37", "items": [
+      {"t": "learn", "h": "The oldest name wins", "b": "Sometimes one species gets named twice. Then the <b>oldest</b> name is used. This rule is called <b>priority</b>."},
+      {"t": "fill", "q": "When a species has two names, the {oldest} one is used. This rule is called {priority}.", "extra": ["shortest", "majority"]},
+      {"t": "learn", "h": "Two mix-ups", "pts": [["Synonyms", "<b>different names</b> for the same species."], ["Homonyms", "the <b>same name</b> for different species. The younger one must get a new name."]]},
+      {"t": "sort", "q": "Synonyms or homonyms?", "bins": ["Synonyms", "Homonyms"], "items": [["One beetle was named twice", 0], ["Two beetles share one name", 1], ["Different names, same species", 0], ["Same name, different species", 1]], "why": "But a plant and an animal may share a name. Iris is a plant and also an insect."},
+      {"t": "learn", "h": "What a name is tied to", "b": "Each name is tied to one real example, its <b>type</b>.", "pts": [["Species", "a <b>holotype</b>, one specimen kept in a museum."], ["Genus", "a <b>type species</b>."], ["Family", "a <b>type genus</b>."]]},
+      {"t": "match", "q": "What is each name tied to?", "pairs": [["Name of a species", "Holotype"], ["Name of a genus", "Type species"], ["Name of a family", "Type genus"]]},
+      {"t": "learn", "h": "When does a name count?", "b": "A name must be <b>available</b>: published by the rules after 1753 or 1758, with two-word names, and only in the Latin alphabet."},
+      {"t": "lie", "q": "Which one is false about an available name?", "true": ["It is written in the Latin alphabet", "It was published by the rules"], "lie": "It may come from before 1753", "why": "Names count only from 1753 for plants and 1758 for animals."}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "order", "q": "Order the levels from the largest group to the smallest.", "items": ["Class", "Order", "Family", "Genus", "Species"]},
+      {"t": "type", "q": "What is the science of classifying living things called?", "a": "Taxonomy"},
+      {"t": "match", "q": "Match them.", "pairs": [["ICZN", "Names of animals"], ["ICN", "Names of plants"], ["1758", "Start year for animal names"], ["1753", "Start year for plant names"]]},
+      {"t": "type", "q": "Two species have the same name. What are such names called?", "a": "Homonyms", "alt": ["homonym"], "why": "Different names for one species are synonyms."},
+      {"t": "sort", "q": "Homology or homoplasy?", "bins": ["Homology", "Homoplasy"], "items": [["Arm bones of cat and dolphin", 0], ["Spines of cacti and euphorbs", 1], ["Similar because of a common ancestor", 0], ["Similar without a common ancestor", 1]]},
+      {"t": "type", "q": "What is the rule that the oldest name wins called?", "a": "Priority", "alt": ["principle of priority"]},
+      {"t": "lie", "q": "Which one is false?", "true": ["The holotype is a specimen kept in a museum", "Cladistics looks for common ancestors"], "lie": "Phenetic grouping looks for ancestors", "why": "Phenetic grouping only counts overall similarity."},
+      {"t": "type", "q": "What is a new feature shared by several groups called?", "a": "Synapomorphy", "alt": ["synapomorphies"], "why": "Syn means together."}
+    ] }
+  ]
+}

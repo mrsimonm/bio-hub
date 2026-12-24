@@ -1,0 +1,68 @@
+{
+  "id": "u12",
+  "title": "How life evolves",
+  "big": "Inherited differences, selection and chance slowly change populations and create new species.",
+  "words": {
+    "finches": "Small birds.",
+    "moths": "Insects similar to butterflies, mostly active at night.",
+    "allele": "One version of a gene.",
+    "alleles": "One version of a gene.",
+    "peacock": "A large bird. The male has a long colourful tail.",
+    "ancestor": "A living thing from which later ones come.",
+    "ancestors": "A living thing from which later ones come.",
+    "offspring": "The young of a living thing."
+  },
+  "art": {
+    "curves": "<svg viewBox='0 0 360 170'><rect x='6' y='6' width='110' height='130' rx='8' fill='var(--card)' stroke='var(--line)' stroke-width='2'/><path d='M19 122 C42 122 44 60 61 60 C78 60 80 122 103 122' fill='none' stroke='var(--mute)' stroke-width='2' stroke-dasharray='4 4'/><path d='M12 122 H110' stroke='var(--ink)' stroke-width='2'/><path d='M39 122 C51 122 52 26 61 26 C70 26 71 122 83 122' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><rect x='125' y='6' width='110' height='130' rx='8' fill='var(--card)' stroke='var(--line)' stroke-width='2'/><path d='M138 122 C161 122 163 60 180 60 C197 60 199 122 222 122' fill='none' stroke='var(--mute)' stroke-width='2' stroke-dasharray='4 4'/><path d='M131 122 H229' stroke='var(--ink)' stroke-width='2'/><path d='M172 122 C188 122 190 48 202 48 C214 48 216 122 232 122' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><rect x='244' y='6' width='110' height='130' rx='8' fill='var(--card)' stroke='var(--line)' stroke-width='2'/><path d='M257 122 C280 122 282 60 299 60 C316 60 318 122 341 122' fill='none' stroke='var(--mute)' stroke-width='2' stroke-dasharray='4 4'/><path d='M250 122 H348' stroke='var(--ink)' stroke-width='2'/><path d='M250 122 C262 122 263 48 272 48 C281 48 282 122 294 122 M304 122 C316 122 317 48 326 48 C335 48 336 122 348 122' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><path d='M12 156 H28' stroke='var(--mute)' stroke-width='2' stroke-dasharray='4 4'/><text x='34' y='160' font-size='12' fill='var(--ink)'>before</text><path d='M92 156 H108' stroke='var(--acc)' stroke-width='3'/><text x='114' y='160' font-size='12' fill='var(--ink)'>after many generations</text></svg>",
+    "pace": "<svg viewBox='0 0 340 180'> <rect x='6' y='6' width='158' height='140' rx='8' fill='var(--card)' stroke='var(--line)' stroke-width='2'/><rect x='176' y='6' width='158' height='140' rx='8' fill='var(--card)' stroke='var(--line)' stroke-width='2'/> <path d='M22 18 V130 H152 M192 18 V130 H322' fill='none' stroke='var(--ink)' stroke-width='2'/> <path d='M26 124 L146 30' stroke='var(--acc)' stroke-width='4' fill='none'/> <path d='M196 122 H232 L236 92 H272 L276 60 H304 L308 32 H320' stroke='var(--trap)' stroke-width='4' fill='none' stroke-linejoin='round'/> <text x='85' y='166' font-size='12' text-anchor='middle' fill='var(--ink)'>time</text><text x='255' y='166' font-size='12' text-anchor='middle' fill='var(--ink)'>time</text> <text x='30' y='26' font-size='12' fill='var(--mute)'>change</text><text x='200' y='26' font-size='12' fill='var(--mute)'>change</text></svg>"
+  },
+  "lessons": [
+    { "id": "l1", "title": "Three thinkers", "src": "L12 slides 3-7", "items": [
+      {"t": "learn", "h": "Lamarck, Darwin, Mendel", "pts": [["Lamarck", "thought features gained during life are inherited. This is wrong."], ["Darwin", "sailed on HMS Beagle and explained evolution by <b>natural selection</b>."], ["Mendel", "crossed peas in Brno and found the laws of inheritance."]]},
+      {"t": "sort", "q": "Whose idea or work?", "bins": ["Lamarck", "Darwin", "Mendel"], "items": [["Natural selection", 1], ["A stretched neck is passed on to the young", 0], ["Peas in Brno", 2], ["Voyage on HMS Beagle", 1], ["Laws of inheritance", 2], ["Features gained in life are inherited", 0]]},
+      {"t": "learn", "h": "Dates worth knowing", "b": "1831: Darwin leaves on HMS Beagle.<br><b>1859</b>: his book On the Origin of Species.<br><b>1865 to 1866</b>: Mendel proposes his laws.<br><b>1900</b>: Mendel's laws are found again."},
+      {"t": "order", "q": "Put the events in order.", "items": ["Darwin leaves on HMS Beagle", "On the Origin of Species comes out", "Mendel proposes his laws", "Mendel's laws are found again"], "why": "1831, 1859, 1865, 1900."},
+      {"t": "learn", "h": "Putting it together", "b": "In the 1920s to 1940s the <b>modern synthesis</b> joined Darwin's natural selection with Mendel's genetics. Dobzhansky, one of its authors, said that nothing in biology makes sense without <b>evolution</b>."},
+      {"t": "fill", "q": "The {modern synthesis} joined Darwin's natural {selection} with Mendel's {genetics}.", "extra": ["chemistry", "voyage"]}
+    ] },
+    { "id": "l2", "title": "Natural selection", "src": "L12 slides 12-21", "items": [
+      {"t": "learn", "h": "Three conditions", "b": "Natural selection needs three things:<br>1. Individuals <b>differ</b>.<br>2. The difference is <b>inherited</b>.<br>3. Because of it, some have <b>more offspring</b> (young) than others."},
+      {"t": "lie", "q": "Which one is false about natural selection?", "true": ["Some individuals must have more offspring", "The difference must be inherited"], "lie": "The environment creates useful features", "why": "Selection only works with differences that are already there. New ones come from random mutation."},
+      {"t": "learn", "h": "Step by step", "b": "A random <b>mutation</b> (a change in DNA) makes some individuals different. If it helps them, they have more offspring. After many generations the feature is common. An inherited feature that helps to survive and have young is an <b>adaptation</b>."},
+      {"t": "order", "q": "How does a helpful feature spread?", "items": ["A random mutation happens", "Some individuals are different", "They have more offspring", "The feature becomes common"]},
+      {"t": "learn", "h": "Three directions of selection", "pts": [["Stabilising", "the <b>middle</b> wins. Human birth weight."], ["Directional", "<b>one side</b> wins. Dark moths in polluted air."], ["Disruptive", "<b>both extremes</b> win. Small and large beaks in African finches."]]},
+      {"t": "label", "q": "Which curve shows which selection?", "art": "curves", "spots": [["Stabilising", 17, 50], ["Directional", 56.2, 50], ["Disruptive", 83.1, 50]], "why": "Middle, one side, or both extremes."},
+      {"t": "sort", "q": "Which kind of selection?", "bins": ["Stabilising", "Directional", "Disruptive"], "items": [["Middle birth weight does best", 0], ["Dark moths become more common", 1], ["Small and large beaks do best", 2], ["The middle wins", 0], ["One side wins", 1]]},
+      {"t": "learn", "h": "Winning a partner", "b": "<b>Sexual selection</b> is about reproduction, not the environment. Females choose, or males fight. The peacock's tail is female choice. The lecture says the giraffe's neck is long because <b>males fight</b> with it."},
+      {"t": "pick", "q": "What explains the giraffe's long neck in the lecture?", "a": "Fights between males", "w": ["Leaves on tall trees", "Stretching during life", "Dark, polluted air"], "why": "This is sexual selection, not an adaptation to tall trees."}
+    ] },
+    { "id": "l3", "title": "Chance and newcomers", "src": "L12 slides 9-10, 22-28", "items": [
+      {"t": "learn", "h": "Three more forces", "b": "An <b>allele</b> is one version of a gene. Besides selection, alleles change by:", "pts": [["Mutation", "a change in the DNA."], ["Gene flow", "individuals move in or out."], ["Genetic drift", "pure chance. Strongest in <b>small</b> populations."]]},
+      {"t": "match", "q": "Match the force with its cause.", "pairs": [["Mutation", "The DNA changes"], ["Gene flow", "Individuals move in or out"], ["Genetic drift", "Pure chance"], ["Natural selection", "The better suited have more young"]]},
+      {"t": "learn", "h": "Two kinds of drift", "pts": [["Bottleneck", "a disaster suddenly makes a population small."], ["Founder effect", "a few individuals leave and start a new population."]]},
+      {"t": "sort", "q": "Bottleneck or founder effect?", "bins": ["Bottleneck", "Founder effect"], "items": [["A fire kills most of the animals", 0], ["A few birds settle on a new island", 1], ["A population quickly gets very small", 0], ["A small group starts a new population", 1]], "why": "In both cases alleles are lost by chance."},
+      {"t": "learn", "h": "Small and big evolution", "pts": [["Microevolution", "small changes within one species."], ["Macroevolution", "large changes over a long time, such as new species."]]},
+      {"t": "sort", "q": "Micro or macro?", "bins": ["Microevolution", "Macroevolution"], "items": [["Dark moths become more common", 0], ["One species splits into two", 1], ["An allele spreads in a population", 0], ["New species form over a long time", 1]]}
+    ] },
+    { "id": "l4", "title": "New and lost species", "src": "L12 slides 30-37", "items": [
+      {"t": "learn", "h": "How new species form", "b": "<b>Speciation</b> means one species splits into two or more.", "pts": [["Allopatric speciation", "groups are separated by <b>geography</b>."], ["Adaptive radiation", "one ancestor <b>quickly</b> gives many species, like the Galápagos finches."]]},
+      {"t": "fill", "q": "Groups separated by geography go through {allopatric} speciation. One ancestor of the Galápagos finches quickly gave many species. This is {adaptive radiation}.", "extra": ["disruptive", "gene flow"]},
+      {"t": "learn", "h": "Slow or sudden?", "pts": [["Gradualism", "species change slowly and evenly."], ["Punctuated equilibrium", "long quiet times with <b>sudden</b> jumps between them."]]},
+      {"t": "label", "q": "Which picture shows which model?", "art": "pace", "spots": [["Gradualism", 25.3, 43], ["Punctuated equilibrium", 74.7, 51]], "why": "One even line, or sudden steps."},
+      {"t": "learn", "h": "The story of life", "b": "Life began about <b>3.6 to 3.8 billion years ago</b>. Later plants moved onto land, then insects and amphibians. After that came the age of reptiles and the age of mammals. Modern humans came last."},
+      {"t": "order", "q": "Put the story of life in order.", "items": ["Life begins", "Plants move onto land", "Insects and amphibians move onto land", "Age of reptiles", "Age of mammals", "Modern humans"]},
+      {"t": "learn", "h": "Mass extinctions", "b": "A <b>mass extinction</b> means more than <b>75 %</b> of organisms die out in a short time. There were <b>five</b>. The last one ended the dinosaurs."},
+      {"t": "lie", "q": "Which one is false about mass extinctions?", "true": ["There were five of them", "The organisms die out in a short time"], "lie": "Each removed about 10 % of organisms", "why": "A mass extinction removes more than 75 % of organisms."}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "Who thought that features gained during life are inherited?", "a": "Lamarck", "alt": ["Jean-Baptiste Lamarck", "Lamark"]},
+      {"t": "match", "q": "Match them.", "pairs": [["1859", "On the Origin of Species"], ["1900", "Mendel's laws found again"], ["More than 75 %", "Lost in a mass extinction"], ["3.6 to 3.8 billion years ago", "Life begins"]]},
+      {"t": "type", "q": "What is the change of alleles by pure chance called?", "a": "Genetic drift", "alt": ["drift"], "why": "It is strongest in small populations."},
+      {"t": "sort", "q": "Which kind of selection?", "bins": ["Stabilising", "Directional", "Disruptive"], "items": [["Human birth weight", 0], ["Dark moths in polluted air", 1], ["Beaks of African finches", 2], ["Both extremes win", 2]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["The peacock's tail comes from sexual selection", "The founder effect starts with a few individuals"], "lie": "Evolution by selection works without inheritance", "why": "The feature must be inherited, or it is not passed on."},
+      {"t": "type", "q": "What is the splitting of one species into two or more called?", "a": "Speciation"},
+      {"t": "fill", "q": "Slow, even change is {gradualism}. A disaster that makes a population small causes a {bottleneck}.", "extra": ["gene flow"]},
+      {"t": "type", "q": "What is an inherited feature that helps to survive and have young called?", "a": "Adaptation", "alt": ["an adaptation"]}
+    ] }
+  ]
+}

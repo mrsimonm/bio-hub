@@ -1,0 +1,59 @@
+{
+ "id": "u06",
+ "title": "Viruses",
+ "big": "A virus is not a cell. It is a small packet of genes in a protein shell that needs a living cell to multiply.",
+ "words": {
+  "discovery": "Something found or understood for the first time.",
+  "multiply": "To make more of the same kind.",
+  "vaccinates": "Gives a vaccine to someone."
+ },
+ "art": {
+  "virus": "<svg viewBox='0 0 320 220' xmlns='http://www.w3.org/2000/svg'><path d='M232.0 110.0 L246.0 110.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='250.0' cy='110.0' r='5' fill='var(--trap)'/><path d='M222.4 146.0 L234.5 153.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='237.9' cy='155.0' r='5' fill='var(--trap)'/><path d='M196.0 172.4 L203.0 184.5' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='205.0' cy='187.9' r='5' fill='var(--trap)'/><path d='M160.0 182.0 L160.0 196.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='160.0' cy='200.0' r='5' fill='var(--trap)'/><path d='M124.0 172.4 L117.0 184.5' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='115.0' cy='187.9' r='5' fill='var(--trap)'/><path d='M97.6 146.0 L85.5 153.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='82.1' cy='155.0' r='5' fill='var(--trap)'/><path d='M88.0 110.0 L74.0 110.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='70.0' cy='110.0' r='5' fill='var(--trap)'/><path d='M97.6 74.0 L85.5 67.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='82.1' cy='65.0' r='5' fill='var(--trap)'/><path d='M124.0 47.6 L117.0 35.5' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='115.0' cy='32.1' r='5' fill='var(--trap)'/><path d='M160.0 38.0 L160.0 24.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='160.0' cy='20.0' r='5' fill='var(--trap)'/><path d='M196.0 47.6 L203.0 35.5' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='205.0' cy='32.1' r='5' fill='var(--trap)'/><path d='M222.4 74.0 L234.5 67.0' fill='none' stroke='var(--trap)' stroke-width='4' stroke-linecap='round'/><circle cx='237.9' cy='65.0' r='5' fill='var(--trap)'/><circle cx='160' cy='110' r='72' fill='var(--card)' stroke='var(--ink)' stroke-width='5'/><polygon points='204.0,110.0 182.0,148.1 138.0,148.1 116.0,110.0 138.0,71.9 182.0,71.9' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='6' stroke-linejoin='round'/><path d='M124 110 q6 -18 12 0 t12 0 t12 0 t12 0 t12 0 t12 0' fill='none' stroke='var(--ok)' stroke-width='4' stroke-linecap='round'/></svg>",
+  "shapes": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg'><polygon points='55,32 92,53 92,97 55,118 18,97 18,53' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><polygon points='55,50 78,92 32,92' fill='none' stroke='var(--acc)' stroke-width='2'/><path d='M55 32 L55 50 M18 53 L55 50 L92 53 M18 97 L32 92 M92 97 L78 92 M18 53 L32 92 M92 53 L78 92 M55 118 L32 92 M55 118 L78 92' fill='none' stroke='var(--acc)' stroke-width='2' stroke-linecap='round'/><rect x='146' y='12' width='26' height='126' rx='6' fill='var(--ok-soft)' stroke='var(--ok)' stroke-width='3'/><path d='M147 28 L171 22' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 40 L171 34' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 52 L171 46' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 64 L171 58' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 76 L171 70' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 88 L171 82' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 100 L171 94' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 112 L171 106' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><path d='M147 124 L171 118' fill='none' stroke='var(--ok)' stroke-width='2' stroke-linecap='round'/><polygon points='262,14 286,28 286,54 262,68 238,54 238,28' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='3'/><rect x='256' y='68' width='12' height='42' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='3'/><path d='M246 112 L278 112 M250 112 L236 94 L226 134 M274 112 L288 94 L298 134' fill='none' stroke='var(--trap)' stroke-width='3' stroke-linecap='round'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"What is a virus?","src":"L3 slides 14-21, 33, 41, 43, 49", "items": [
+   {"t":"learn","h":"Not a cell","b":"A virus is a <b>non-cellular, obligate intracellular parasite</b>. In simple words: it is not a cell, and it must live inside a cell of a host to multiply. No gene is shared by all viruses."},
+   {"t":"lie","q":"Which statement about viruses is false?","true":["A virus is not a cell","A virus needs a living cell to multiply"],"lie":"All viruses share one common gene","why":"No gene is found in all viruses."},
+   {"t":"learn","h":"Very small","b":"A coronavirus is about <b>120 nm</b>. The bacterium E. coli is 3 µm, 25 times bigger. A eukaryotic cell is about 30 µm. Viruses are too small for a light microscope. They were first seen in an <b>electron microscope</b> in 1931."},
+   {"t":"order","q":"From the smallest to the biggest.","items":["Coronavirus","Bacterium E. coli","Eukaryotic cell"],"why":"120 nm, 3 µm, 30 µm."},
+   {"t":"learn","h":"How a virus is built","b":"Some viruses also have an <b>envelope</b>, a lipid membrane with surface proteins.","pts":[["Genome","the genes, made of DNA or RNA"],["Capsid","a protein shell made of capsomers"],["Nucleocapsid","capsid and genome together"]]},
+   {"t":"label","q":"Find the parts of this virus.","art":"virus","spots":[["Envelope",65.9,73.1],["Capsid",50,32.7],["Genome",50,50],["Surface protein",21.3,74.1]],"why":"From outside to inside: surface proteins, envelope, capsid, genome."},
+   {"t":"fill","q":"The protein shell is the {capsid}. Its small parts are {capsomers}. Shell and genome together are the {nucleocapsid}.","extra":["envelope","ribosomes"]}
+  ]},
+  {"id":"l2","title":"Shapes and classes","src":"L3 slides 44, 50-54", "items": [
+   {"t":"learn","h":"Three shapes","pts":[["Icosahedral","like a ball with flat faces"],["Filamentous","like a long rod or thread"],["Head-tail","a head on a tail with legs, as in <b>bacteriophages</b> (viruses that infect bacteria)"]]},
+   {"t":"label","q":"Which virus shape is which?","art":"shapes","spots":[["Icosahedral",17.2,50],["Filamentous",49.7,50],["Head-tail",81.9,50]]},
+   {"t":"learn","h":"Classes by genome","b":"The <b>Baltimore classification</b> has 7 classes. They depend on the genome and on how the virus makes mRNA. ds means double strand, ss single strand.","pts":[["Class I: dsDNA","herpes virus"],["Class IV: +ssRNA","poliovirus"],["Class V: −ssRNA","influenza, Ebola"]]},
+   {"t":"match","q":"Match the genome and the virus.","pairs":[["dsDNA","Herpes virus"],["+ssRNA","Poliovirus"],["−ssRNA","Influenza virus"]]},
+   {"t":"learn","h":"The two that write backwards","b":"Two classes use <b>reverse transcription</b>: they make DNA from RNA.","pts":[["Class VI","RNA genome. Retroviruses such as HIV"],["Class VII","DNA genome. Hepatitis B virus"]]},
+   {"t":"sort","q":"Which Baltimore class is it?","bins":["Class V","Class VI","Class VII"],"items":[["Ebola virus",0],["HIV",1],["Hepatitis B virus",2],["Influenza virus",0],["Retroviruses",1]]}
+  ]},
+  {"id":"l3","title":"How a virus multiplies","src":"L3 slides 57-62", "items": [
+   {"t":"learn","h":"Getting in","b":"The first three of six steps:","pts":[["Attachment","the virus binds a receptor on the cell"],["Penetration","it gets into the cell"],["Uncoating","the capsid opens and frees the genome"]]},
+   {"t":"match","q":"Virus entry: match the step and the event.","pairs":[["Attachment","Binds a receptor"],["Penetration","Gets into the cell"],["Uncoating","Genome leaves the capsid"]]},
+   {"t":"learn","h":"Getting out","b":"The last three steps:","pts":[["Replication","the cell makes viral genomes and proteins"],["Assembly","the parts are put together"],["Release","new viruses leave the cell"]]},
+   {"t":"order","q":"How a virus multiplies: put the six steps in order.","items":["Attachment","Penetration","Uncoating","Replication","Assembly","Release"]},
+   {"t":"learn","h":"Three ways to leave","pts":[["Budding","the virus pushes out through a membrane"],["Exocytosis","vesicles carry it out"],["Lysis","the cell bursts"]]},
+   {"t":"match","q":"How do new viruses leave the cell? Match.","pairs":[["Budding","Pushes out through a membrane"],["Exocytosis","Carried out in vesicles"],["Lysis","The cell bursts"]]},
+   {"t":"learn","h":"Where is the genome copied?","b":"Usually, <b>RNA viruses</b> are copied in the <b>cytoplasm</b> and <b>DNA viruses</b> in the <b>nucleus</b>. There are many exceptions."},
+   {"t":"fill","q":"Usually, RNA viruses are copied in the {cytoplasm}. DNA viruses are copied in the {nucleus}.","extra":["Golgi apparatus","lysosome"]}
+  ]},
+  {"id":"l4","title":"Who found viruses?","src":"L3 slides 30-33", "items": [
+   {"t":"learn","h":"The first vaccines","pts":[["Edward Jenner, 1796","first vaccination, with cowpox against smallpox"],["Louis Pasteur, 1885","artificial vaccine, against rabies"]]},
+   {"t":"sort","q":"Jenner or Pasteur?","bins":["Jenner","Pasteur"],"items":[["1796",0],["Rabies",1],["Smallpox",0],["1885",1]]},
+   {"t":"learn","h":"A sick tobacco plant","b":"Viruses were found through tobacco mosaic disease.","pts":[["Ivanovsky, 1892","the cause passes through filters that stop bacteria"],["Beijerinck, 1898","called it a virus"],["Loeffler, 1898","foot-and-mouth disease of animals is also caused by a virus"]]},
+   {"t":"match","q":"Match the scientist and the discovery.","pairs":[["Ivanovsky","It passes through bacterial filters"],["Beijerinck","Used the name virus"],["Loeffler","Foot-and-mouth disease"]]},
+   {"t":"order","q":"History of virus research, oldest first.","items":["Jenner vaccinates against smallpox","Pasteur vaccinates against rabies","Ivanovsky filters the cause of the tobacco disease","Beijerinck uses the name virus","Viruses are seen in an electron microscope"],"why":"1796, 1885, 1892, 1898, 1931."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"label","q":"Find the four parts of the virus.","art":"virus","spots":[["Envelope",65.9,73.1],["Capsid",50,32.7],["Genome",50,50],["Surface protein",21.3,74.1]]},
+   {"t":"type","q":"What is the protein shell of a virus called?","a":"capsid","hint":"Starts with C."},
+   {"t":"order","q":"How a virus multiplies: put the six steps in order.","items":["Attachment","Penetration","Uncoating","Replication","Assembly","Release"]},
+   {"t":"type","q":"What do we call a virus that infects bacteria?","a":"bacteriophage","alt":["phage","phages","bacteriophages"],"hint":"Starts with B."},
+   {"t":"sort","q":"Which Baltimore class is it?","bins":["Class IV: +ssRNA","Class V: −ssRNA","Class VI: reverse transcription"],"items":[["Poliovirus",0],["Ebola virus",1],["HIV",2],["Influenza virus",1]]},
+   {"t":"lie","q":"Which statement about viruses is false?","true":["Lysis means that the cell bursts","Some viruses have a lipid envelope"],"lie":"A virus is a very small bacterium","why":"A virus is not a cell at all. Bacteria are cells."},
+   {"t":"type","q":"Who gave the first vaccination, in 1796?","a":"Jenner","alt":["Edward Jenner"],"hint":"He used cowpox."}
+  ]}
+ ]
+}

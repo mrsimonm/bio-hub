@@ -126,7 +126,7 @@ Example matrix: lancelet is the **outgroup**; vertebral column → jaws → four
 
 {{q:t11-c2-16}}
 
-**Reversal**: e.g. **reduced eyes and lost pigment** in unrelated cave beetles. (p. 20)
+**Reversal**: e.g. **reduced eyes and lost pigment** in unrelated beetles. (p. 20)
 
 {{q:t11-c2-17}}
 
@@ -256,15 +256,15 @@ Example: the holotype of *Pteroloma harmandi* (1903) is in Paris. (p. 33)
 
 {{q:t11-c4-07}}
 
-**One letter is enough**: Laridae (birds) and Larridae (wasps) are **not** homonyms. (p. 35)
+**One letter is enough**: Laridae (birds) and Larridae (wasps) are **not** homonyms. (p. 34)
 
 {{q:t11-c4-08}}
 
-Example: *Helophorus sibiricus* (1860) is senior. A *sibiricus* from 1977, moved into *Helophorus* in 2012, became junior and was renamed ***H. paleosibiricus***. (p. 36)
+Example: *Helophorus sibiricus* (1860) is senior. A *sibiricus* from 1977, moved into *Helophorus* in 2012, became junior and was renamed ***H. paleosibiricus***. (p. 35)
 
 {{q:t11-c4-09}}
 
-**Homonyms are allowed across codes**: ***Iris*** (plant and mantid), ***Bacillus*** (bacterium, 1872, and stick insect, 1827). (p. 37)
+**Homonyms are allowed across codes**: ***Iris*** (plant and mantid), ***Bacillus*** (bacterium, 1872, and stick insect, 1827). (p. 36–37)
 
 {{q:t11-c4-10}}
 
@@ -352,7 +352,7 @@ Read couplet 1 → choose the matching alternative → go to the indicated coupl
 | | Homology | Homoplasy |
 |---|---|---|
 | Cause | common ancestry | convergence or reversal |
-| Example | forelimb bones of human, cat, dolphin, bat | spines of cacti vs euphorbs; eye loss in cave beetles |
+| Example | forelimb bones of human, cat, dolphin, bat | spines of cacti vs euphorbs; eye reduction in unrelated beetles |
 *Slides: p. 18–20*
 
 | | Synonym | Homonym |

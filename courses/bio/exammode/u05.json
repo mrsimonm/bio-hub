@@ -1,0 +1,58 @@
+{
+ "id": "u05",
+ "title": "How cells divide",
+ "big": "A cell copies its DNA once, then shares it out. Mitosis makes two equal cells. Meiosis makes four cells with half the chromosomes.",
+ "words": {
+  "plate": "A flat, thin piece.",
+  "tight": "Pulled close, with no space left."
+ },
+ "art": {
+  "stages": "<svg viewBox='0 0 320 240' xmlns='http://www.w3.org/2000/svg'><ellipse cx='80' cy='60' rx='70' ry='50' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M20 60 L74 32 M140 60 L86 32' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M74 23 L86 41 M86 23 L74 41' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M20 60 L74 60 M140 60 L86 60' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M74 51 L86 69 M86 51 L74 69' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M20 60 L74 88 M140 60 L86 88' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M74 79 L86 97 M86 79 L74 97' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><circle cx='18' cy='60' r='4' fill='var(--trap)' stroke='var(--trap)' stroke-width='1'/><circle cx='142' cy='60' r='4' fill='var(--trap)' stroke='var(--trap)' stroke-width='1'/><path d='M240 24 Q214 4 186 22 Q166 40 170 62 Q174 104 212 108 Q230 108 240 96 Q250 108 268 108 Q306 104 310 62 Q314 40 294 22 Q266 4 240 24 Z' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><circle cx='204' cy='60' r='22' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='2'/><path d='M192 54 q6 -8 12 0 t12 0 M192 66 q6 -8 12 0 t12 0' fill='none' stroke='var(--acc)' stroke-width='2' stroke-linecap='round'/><circle cx='276' cy='60' r='22' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='2'/><path d='M264 54 q6 -8 12 0 t12 0 M264 66 q6 -8 12 0 t12 0' fill='none' stroke='var(--acc)' stroke-width='2' stroke-linecap='round'/><ellipse cx='80' cy='180' rx='70' ry='50' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><circle cx='80' cy='180' r='36' fill='var(--acc-soft)' stroke='var(--mute)' stroke-width='2'/><path d='M58 161 L70 179 M70 161 L58 179' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M86 155 L98 173 M98 155 L86 173' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M76 185 L88 203 M88 185 L76 203' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><ellipse cx='240' cy='180' rx='70' ry='50' fill='var(--card)' stroke='var(--ink)' stroke-width='2'/><path d='M180 180 L204 156 M300 180 L276 156' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M214 148 L204 156 L214 164 M266 148 L276 156 L266 164' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M180 180 L204 180 M300 180 L276 180' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M214 172 L204 180 L214 188 M266 172 L276 180 L266 188' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><path d='M180 180 L204 204 M300 180 L276 204' fill='none' stroke='var(--mute)' stroke-width='1.5' stroke-linecap='round'/><path d='M214 196 L204 204 L214 212 M266 196 L276 204 L266 212' fill='none' stroke='var(--acc)' stroke-width='4' stroke-linecap='round'/><circle cx='178' cy='180' r='4' fill='var(--trap)' stroke='var(--trap)' stroke-width='1'/><circle cx='302' cy='180' r='4' fill='var(--trap)' stroke='var(--trap)' stroke-width='1'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"The cell cycle","src":"L6 slides 3-16", "items": [
+   {"t":"learn","h":"Four phases","b":"A cell grows, copies its DNA and divides. In bad conditions it leaves G1 and rests in <b>G0</b>.","pts":[["G1 and G2","gaps before and after S, for growing and checking"],["S","synthesis: the DNA is copied"],["M","mitosis, the split in two"]]},
+   {"t":"order","q":"Put the cell cycle in order. Start with the first gap.","items":["G1: first gap","S: DNA is copied","G2: second gap","M: the cell divides"],"why":"G1, S, G2, M."},
+   {"t":"learn","h":"Three checkpoints","b":"The cycle stops here if something is wrong.","pts":[["G1/S (Start)","Are there growth signals? Is the DNA damaged?"],["G2/M","Is all the DNA copied and intact?"],["Metaphase to anaphase","Are all chromosomes attached correctly?"]]},
+   {"t":"match","q":"Cell cycle: what does each checkpoint ask?","pairs":[["G1/S (Start)","Are there growth signals?"],["G2/M","Is all the DNA copied?"],["Metaphase to anaphase","Are chromosomes attached correctly?"]]},
+   {"t":"learn","h":"The engine","b":"<b>Cdks</b> are enzymes that push the cycle on by adding phosphate to proteins. They work only with partner proteins, the <b>cyclins</b>.","pts":[["S-cyclins","start DNA copying"],["M-cyclins","start mitosis"]]},
+   {"t":"fill","q":"The enzymes that push the cell cycle on are the {Cdks}. DNA copying is started by {S-cyclins}, mitosis by {M-cyclins}.","extra":["histones","ribosomes"]}
+  ]},
+  {"id":"l2","title":"Mitosis","src":"L6 slides 21-29", "items": [
+   {"t":"learn","h":"Getting ready","b":"Mitosis has five stages. The first three:","pts":[["Prophase","chromosomes condense (get short and thick)"],["Prometaphase","the nuclear envelope breaks down, chromosomes attach to the spindle (pulling fibres)"],["Metaphase","chromosomes line up in the middle"]]},
+   {"t":"match","q":"Match the stage and the event.","pairs":[["Prophase","Chromosomes condense"],["Prometaphase","Nuclear envelope breaks down"],["Metaphase","Chromosomes line up in the middle"]]},
+   {"t":"learn","h":"Pulling apart","b":"A copied chromosome has two equal halves, the <b>sister chromatids</b>.","pts":[["Anaphase","sister chromatids separate and move to opposite poles (ends)"],["Telophase","new nuclear envelopes form, chromosomes loosen"]]},
+   {"t":"order","q":"Put the five stages of mitosis in order.","items":["Prophase","Prometaphase","Metaphase","Anaphase","Telophase"]},
+   {"t":"label","q":"Which picture shows which stage of mitosis?","art":"stages","spots":[["Metaphase",25,25],["Telophase",75,25],["Prophase",25,75],["Anaphase",75,75]],"why":"Metaphase: a line in the middle. Anaphase: halves move apart. Telophase: two nuclei."},
+   {"t":"learn","h":"The final split","b":"The cell body divides last. This is <b>cytokinesis</b>.","pts":[["Animal cell","a ring of actin and myosin pulls tight, like a belt"],["Plant cell","vesicles join in the middle and form a cell plate, the start of a new wall"]]},
+   {"t":"sort","q":"How does it split: animal or plant cell?","bins":["Animal cell","Plant cell"],"items":[["Ring that pulls tight",0],["Cell plate",1],["Actin and myosin",0],["Vesicles join in the middle",1]]}
+  ]},
+  {"id":"l3","title":"The glue and the scissors","src":"L6 slides 17, 20, 23, 26", "items": [
+   {"t":"learn","h":"Glue and handles","pts":[["Cohesin","a protein ring. It holds sister chromatids together"],["Kinetochore","a protein structure on the chromosome. The spindle attaches here"]]},
+   {"t":"fill","q":"Sister chromatids are held together by {cohesin}. The spindle attaches to the {kinetochore}.","extra":["cyclin","ribosome"]},
+   {"t":"learn","h":"Cutting the glue","b":"Anaphase is started by <b>APC/C</b>, not by a cyclin. APC/C marks <b>securin</b> for destruction. This frees <b>separase</b>. Separase cuts cohesin, and the sisters separate."},
+   {"t":"order","q":"How does anaphase start?","items":["APC/C marks securin","Securin is destroyed","Separase is free","Cohesin is cut","Sister chromatids separate"]},
+   {"t":"learn","h":"Two movements in anaphase","pts":[["Anaphase A","the fibres on the kinetochores get shorter"],["Anaphase B","the two poles of the spindle move apart"]]},
+   {"t":"pick","q":"What happens in anaphase B?","a":"The spindle poles move apart","w":["The kinetochore fibres get shorter","The nuclear envelope breaks down"],"why":"Shorter fibres are anaphase A."}
+  ]},
+  {"id":"l4","title":"Meiosis","src":"L6 slides 30-37", "items": [
+   {"t":"learn","h":"Four different cells","b":"<b>Meiosis</b> makes gametes (egg and sperm cells).","pts":[["Mitosis","1 division, 2 identical diploid cells (two sets)"],["Meiosis","2 divisions, 4 different haploid cells (one set)"]]},
+   {"t":"sort","q":"Mitosis or meiosis?","bins":["Mitosis","Meiosis"],"items":[["2 cells",0],["4 cells",1],["Haploid cells",1],["Identical cells",0],["Makes gametes",1],["1 division",0]]},
+   {"t":"learn","h":"What separates when?","b":"<b>Homologous chromosomes</b> are a pair: one from the mother, one from the father.","pts":[["Meiosis I","homologous chromosomes separate"],["Meiosis II","sister chromatids separate, as in mitosis"]]},
+   {"t":"fill","q":"In meiosis I, {homologous chromosomes} separate. In meiosis II, {sister chromatids} separate.","extra":["spindle poles","nuclei"]},
+   {"t":"learn","h":"Swapping pieces","b":"In prophase I, homologous chromosomes swap DNA: <b>crossing-over</b>.","pts":[["Bivalent","the two paired chromosomes"],["Tetrad","their four chromatids"],["Chiasma","the visible point where they cross"]]},
+   {"t":"match","q":"Match the word and its meaning.","pairs":[["Bivalent","Two paired chromosomes"],["Tetrad","Four chromatids"],["Chiasma","Visible crossing point"],["Crossing-over","Swapping of DNA pieces"]]},
+   {"t":"learn","h":"Five steps of prophase I","b":"<b>Leptotene</b>: chromosomes condense. <b>Zygotene</b>: a protein zip (synaptonemal complex) starts. <b>Pachytene</b>: the zip is complete. <b>Diplotene</b>: the zip opens, chiasmata are visible. <b>Diakinesis</b>: chromosomes are as dense as possible."},
+   {"t":"order","q":"Put the steps of prophase I in order.","items":["Leptotene","Zygotene","Pachytene","Diplotene","Diakinesis"],"why":"First letters: L, Z, P, D, D."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"label","q":"Find the four stages of mitosis.","art":"stages","spots":[["Metaphase",25,25],["Telophase",75,25],["Prophase",25,75],["Anaphase",75,75]]},
+   {"t":"type","q":"Which protein ring holds sister chromatids together?","a":"cohesin","hint":"It works like glue."},
+   {"t":"sort","q":"Mitosis or meiosis: where does it happen?","bins":["Mitosis","Meiosis I","Meiosis II"],"items":[["Homologous chromosomes separate",1],["Two diploid cells form",0],["Crossing-over",1],["Four haploid cells are finished",2]]},
+   {"t":"type","q":"Which protein structure on the chromosome does the spindle attach to?","a":"kinetochore","alt":["kinetochores"],"hint":"Starts with K."},
+   {"t":"lie","q":"Which statement about the cell cycle is false?","true":["Cdks need cyclins to work","APC/C starts anaphase","A resting cell is in G0"],"lie":"DNA is copied in the M phase","why":"DNA is copied in the S phase. M is for mitosis."},
+   {"t":"match","q":"Match the checkpoint or stage and the event.","pairs":[["G2/M checkpoint","Is all the DNA copied?"],["Prometaphase","Nuclear envelope breaks down"],["Pachytene","The protein zip is complete"],["Telophase","New nuclear envelopes form"]]},
+   {"t":"type","q":"How do plant cells split? They form a cell ...","a":"plate","alt":["cell plate"],"hint":"It becomes a new wall."}
+  ]}
+ ]
+}

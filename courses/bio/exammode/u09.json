@@ -1,0 +1,68 @@
+{
+  "id": "u09",
+  "title": "How plants work",
+  "big": "Plants move water and sugar through pipes, team up with fungi and bacteria, and steer their life with hormones and light.",
+  "words": {
+    "lump": "A small round swelling.",
+    "lignin": "A hard material in the walls of some plant cells.",
+    "ripe": "Ready to eat.",
+    "supply": "The amount that is there to use.",
+    "guard cell": "Two cells that sit around a tiny pore in the leaf.",
+    "guard cells": "Two cells that sit around a tiny pore in the leaf.",
+    "dormancy": "A long rest in which a bud or seed does not grow.",
+    "ageing": "Getting old.",
+    "swell": "To get bigger and fuller."
+  },
+  "art": {
+    "plant": "<svg viewBox='0 0 320 300'> <rect x='0' y='206' width='320' height='94' fill='var(--soft)'/><path d='M0 206 H320' stroke='var(--mute)' stroke-width='2'/> <path d='M160 206 C158 236 162 260 160 288 M160 222 C130 230 112 246 98 272 M160 222 C190 230 208 246 222 272 M160 244 C142 252 134 264 128 284 M160 244 C178 252 186 264 192 284' fill='none' stroke='var(--ink)' stroke-width='5' stroke-linecap='round'/> <rect x='130' y='60' width='60' height='150' rx='8' fill='var(--card)' stroke='var(--ink)' stroke-width='3'/> <rect x='138' y='64' width='18' height='142' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='2'/> <rect x='164' y='64' width='18' height='142' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='2'/> <path d='M147 198 V74 M141 82 L147 73 L153 82' fill='none' stroke='var(--acc)' stroke-width='3'/> <path d='M173 196 V74 M167 82 L173 73 L179 82 M167 188 L173 197 L179 188' fill='none' stroke='var(--trap)' stroke-width='3'/> <path d='M190 92 C214 46 268 34 306 44 C294 86 240 110 190 100 Z' fill='var(--ok-soft)' stroke='var(--ok)' stroke-width='3'/><path d='M190 96 C226 78 262 62 296 50' fill='none' stroke='var(--ok)' stroke-width='2'/> <path d='M130 92 C106 46 52 34 14 44 C26 86 80 110 130 100 Z' fill='var(--ok-soft)' stroke='var(--ok)' stroke-width='3'/><path d='M130 96 C94 78 58 62 24 50' fill='none' stroke='var(--ok)' stroke-width='2'/> <circle cx='160' cy='38' r='20' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='3'/> </svg>"
+  },
+  "lessons": [
+    { "id": "l1", "title": "Tissues and pipes", "src": "L9 slides 11-12, 37, 42-44", "items": [
+      {"t": "learn", "h": "Three basic tissues", "b": "A tissue is a group of cells that work together.", "pts": [["Parenchyma", "soft filling, thin walls. Stores food and water."], ["Collenchyma", "living cells, walls thick at the corners. Lets stems bend."], ["Sclerenchyma", "dead cells, walls hard with lignin. Makes stems stiff."]]},
+      {"t": "sort", "q": "Which tissue is it?", "bins": ["Parenchyma", "Collenchyma", "Sclerenchyma"], "items": [["Stores food and water", 0], ["Dead cells", 2], ["Walls thick at the corners", 1], ["Thin walls", 0], ["Walls hard with lignin", 2], ["Lets a young stem bend", 1]]},
+      {"t": "learn", "h": "Two kinds of pipes", "pts": [["Xylem", "carries water and minerals from the roots <b>up only</b>. Its cells are dead and hollow."], ["Phloem", "carries sugar from the leaves <b>up and down</b>. Its cells are living."]]},
+      {"t": "label", "q": "The arrows show the flow. Tap the right place.", "art": "plant", "spots": [["Xylem", 46, 45], ["Phloem", 54, 55], ["Where sugar is made", 82, 23], ["Where water comes in", 35, 83]], "why": "Xylem goes up only. Phloem goes both ways."},
+      {"t": "learn", "h": "Losing water", "b": "Leaves have tiny pores, the <b>stomata</b>. When they are open, CO₂ comes in and water vapour goes out. This loss of water is <b>transpiration</b>. It pulls more water up from the roots."},
+      {"t": "fill", "q": "Water leaves the leaf through the {stomata}. This is called {transpiration}. It pulls more water up through the {xylem}.", "extra": ["phloem", "respiration"]},
+      {"t": "learn", "h": "Opening the pore", "b": "Each pore sits between 2 <b>guard cells</b>. In daylight they make sugar. Sugar draws water in, the cells swell, and the pore <b>opens</b>. At night the sugar is used up, water leaves, and the pore <b>closes</b>."},
+      {"t": "order", "q": "How does a pore open in the morning?", "items": ["Light reaches the guard cells", "Guard cells make sugar", "Water flows into the guard cells", "Guard cells swell", "The pore opens"]}
+    ] },
+    { "id": "l2", "title": "Food from the soil", "src": "L9 slides 17-20, 24-33", "items": [
+      {"t": "learn", "h": "Big needs and tiny needs", "b": "Plants need 17 elements.", "pts": [["Macronutrients", "needed in large amounts: nitrogen, phosphorus, potassium, magnesium and others."], ["Micronutrients", "needed in tiny amounts: iron, zinc, copper and others."]]},
+      {"t": "sort", "q": "Needed in large or tiny amounts?", "bins": ["Macronutrient", "Micronutrient"], "items": [["Nitrogen", 0], ["Iron", 1], ["Phosphorus", 0], ["Zinc", 1], ["Potassium", 0], ["Copper", 1]]},
+      {"t": "learn", "h": "The weakest link", "b": "<b>Law of the minimum</b> (Liebig): growth is limited by the nutrient in <b>shortest supply</b>. More of the others does not help. Example: chlorophyll needs <b>magnesium</b>. Without it the plant cannot make enough and leaves turn yellow."},
+      {"t": "pick", "q": "The soil has plenty of nitrogen but almost no magnesium. What limits the growth?", "a": "The magnesium", "w": ["The nitrogen", "Both in the same way", "Neither of the two"], "why": "The nutrient in shortest supply sets the limit."},
+      {"t": "learn", "h": "Fungus partners", "b": "In <b>mycorrhiza</b> a fungus helps the root find water and minerals. The plant pays with sugar.", "pts": [["Ectomycorrhiza", "wraps the root and stays <b>between</b> the cells. Mostly forest trees."], ["Arbuscular", "grows <b>into</b> the cells. The most common type."]]},
+      {"t": "sort", "q": "Which mycorrhiza?", "bins": ["Ectomycorrhiza", "Arbuscular"], "items": [["Wraps the root like a coat", 0], ["Grows into the root cells", 1], ["Stays between the root cells", 0], ["The most common type", 1], ["Typical for forest trees", 0]]},
+      {"t": "learn", "h": "Bacteria that catch nitrogen", "b": "<b>Rhizobium</b> bacteria live in small lumps on the roots, called <b>nodules</b>, mostly in the pea family (<b>Fabaceae</b>). They turn nitrogen gas from the air into compounds the plant can use. The plant gives them sugar."},
+      {"t": "lie", "q": "Which one is false about Rhizobium?", "true": ["It lives in lumps on the roots of the pea family", "The plant feeds it with sugar"], "lie": "It is a fungus that brings phosphorus", "why": "It is a bacterium, and it brings nitrogen from the air."}
+    ] },
+    { "id": "l3", "title": "Plant hormones", "src": "L9 slides 56-64", "items": [
+      {"t": "learn", "h": "Three growth hormones", "b": "Hormones are signals that work in tiny amounts. Plants have no glands for them. Any cell can make them.", "pts": [["Auxin", "starts new roots."], ["Cytokinin", "makes cells divide."], ["Gibberellin", "makes cells longer. First found in a rice fungus."]]},
+      {"t": "match", "q": "Match each hormone with its clue.", "pairs": [["Auxin", "Starts new roots"], ["Cytokinin", "Makes cells divide"], ["Gibberellin", "First found in a rice fungus"]]},
+      {"t": "learn", "h": "The brake and the gas", "pts": [["Abscisic acid (ABA)", "slows growth. It closes the stomata in drought and starts dormancy, a long rest."], ["Ethylene", "a gas. It makes fruit ripe."]]},
+      {"t": "sort", "q": "ABA or ethylene?", "bins": ["ABA", "Ethylene"], "items": [["Closes the stomata in drought", 0], ["Is a gas", 1], ["Starts a long rest in seeds", 0], ["Makes fruit ripe", 1]]},
+      {"t": "learn", "h": "The sixth one and the helpers", "b": "<b>Brassinosteroids</b> are the only steroid hormones in plants. They complete the six main classes. Two others help in defence: <b>salicylic acid</b> (aspirin comes from it) fights disease, <b>jasmonates</b> fight plant eaters."},
+      {"t": "match", "q": "Match them.", "pairs": [["Brassinosteroids", "The only steroid hormones in plants"], ["Salicylic acid", "Aspirin comes from it"], ["Jasmonates", "Defence against plant eaters"]]}
+    ] },
+    { "id": "l4", "title": "Moving and telling time", "src": "L9 slides 66-70", "items": [
+      {"t": "learn", "h": "Three ways to move", "pts": [["Tropism", "slow growth. The <b>direction</b> of the stimulus decides where it goes."], ["Nastic movement", "faster. The direction does <b>not</b> matter."], ["Taxis", "the whole organism swims, as in single-celled algae."]]},
+      {"t": "sort", "q": "Which movement is it?", "bins": ["Tropism", "Nastic movement", "Taxis"], "items": [["A shoot grows toward the light", 0], ["A flower closes for the night", 1], ["A single-celled alga swims to the light", 2], ["A root grows down", 0], ["The direction of the stimulus does not matter", 1]]},
+      {"t": "learn", "h": "Toward or away", "b": "<b>Phototropism</b> is growth guided by light. <b>Gravitropism</b> is growth guided by gravity. <b>Positive</b> means toward the stimulus, <b>negative</b> means away from it. Roots grow toward gravity, stems grow away from it."},
+      {"t": "fill", "q": "Growth guided by light is {phototropism}. Roots grow down, so their gravitropism is {positive}. Stems grow up, so their gravitropism is {negative}.", "extra": ["neutral", "taxis"]},
+      {"t": "learn", "h": "The light switch", "b": "<b>Phytochrome</b> is a light sensor with two forms. <b>Red light</b> (day) turns Pr into <b>Pfr</b>, the active form. <b>Far-red light</b> or darkness turns it back into <b>Pr</b>, the inactive form."},
+      {"t": "match", "q": "Match them.", "pairs": [["Red light", "Turns Pr into Pfr"], ["Far-red light", "Turns Pfr into Pr"], ["Pfr", "The active form"], ["Pr", "The inactive form"]]},
+      {"t": "learn", "h": "When to flower", "b": "Plants measure the <b>length of the night</b> to know when to flower. This is <b>photoperiodism</b>. There are short-day, long-day and day-neutral plants."},
+      {"t": "pick", "q": "What does a plant measure in photoperiodism?", "a": "How long the night is", "w": ["How warm the soil is", "How strong the wind is", "How much rain has fallen"]}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "Which bacteria live in the root nodules of the pea family?", "a": "Rhizobium", "alt": ["rhizobia", "bradyrhizobium"]},
+      {"t": "sort", "q": "Xylem or phloem?", "bins": ["Xylem", "Phloem"], "items": [["Dead, hollow cells", 0], ["Carries sugar", 1], ["Carries water", 0], ["Living cells", 1], ["Flows up only", 0]]},
+      {"t": "type", "q": "What is the loss of water vapour from leaves called?", "a": "Transpiration", "why": "It pulls more water up from the roots."},
+      {"t": "match", "q": "Match them.", "pairs": [["Magnesium", "Needed for chlorophyll"], ["Arbuscular mycorrhiza", "Fungus inside the root cells"], ["Ectomycorrhiza", "Fungus between the root cells"], ["Sclerenchyma", "Dead, stiff support"]]},
+      {"t": "type", "q": "Which hormone is a gas that makes fruit ripe?", "a": "Ethylene", "alt": ["ethene", "ethylen"]},
+      {"t": "lie", "q": "Which one is false?", "true": ["Red light makes the active form of phytochrome", "A tropism depends on the direction of the stimulus"], "lie": "Auxin is made in special glands", "why": "Plants have no hormone glands. Any cell can make hormones."},
+      {"t": "type", "q": "Which hormone closes the stomata in drought? Its short name is enough.", "a": "ABA", "alt": ["abscisic acid"]}
+    ] }
+  ]
+}

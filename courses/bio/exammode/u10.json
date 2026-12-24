@@ -1,0 +1,68 @@
+{
+  "id": "u10",
+  "title": "How animals work",
+  "big": "Cells build tissues, tissues build organs, and animals solve breathing, blood flow and digestion in different ways.",
+  "words": {
+    "worm": "A long, soft animal without legs.",
+    "haemolymph": "The body fluid of animals such as insects.",
+    "atrium": "A heart chamber that receives blood.",
+    "ventricle": "A strong heart chamber that pumps blood out.",
+    "omasum": "One of the 4 parts of a cow's stomach.",
+    "abomasum": "One of the 4 parts of a cow's stomach.",
+    "reticulum": "Here: one of the 4 parts of a cow's stomach.",
+    "rumen": "One of the 4 parts of a cow's stomach.",
+    "coelom": "A space inside the body, around the organs.",
+    "bile": "A digestive juice."
+  },
+  "art": {
+    "embryo": "<svg viewBox='0 0 320 240'> <circle cx='160' cy='120' r='108' fill='var(--acc-soft)' stroke='var(--ink)' stroke-width='3'/> <circle cx='160' cy='120' r='78' fill='var(--trap-soft)' stroke='var(--ink)' stroke-width='3'/> <circle cx='160' cy='120' r='48' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='3'/> <circle cx='160' cy='120' r='18' fill='var(--card)' stroke='var(--ink)' stroke-width='3'/> </svg>"
+  },
+  "lessons": [
+    { "id": "l1", "title": "From one cell to a body", "src": "L10 slides 8-20", "items": [
+      {"t": "learn", "h": "Levels of a body", "b": "Cells of one kind form a <b>tissue</b>. Tissues form an <b>organ</b>, such as the heart. Organs form an <b>organ system</b>, such as digestion. All systems together make the <b>body</b>."},
+      {"t": "order", "q": "Build a body, from smallest to largest.", "items": ["Cell", "Tissue", "Organ", "Organ system", "Body"]},
+      {"t": "learn", "h": "Four tissues", "b": "<b>Epithelial</b> tissue covers and lines.<br><b>Connective</b> tissue includes bone, fat and also <b>blood</b>.<br><b>Muscle</b> tissue moves the body.<br><b>Nervous</b> tissue carries information."},
+      {"t": "match", "q": "Match each tissue with its clue.", "pairs": [["Epithelial", "Covers and lines"], ["Connective", "Bone, fat and blood"], ["Muscle", "Movement"], ["Nervous", "Carries information"]], "why": "Remember that blood is a connective tissue too."},
+      {"t": "learn", "h": "The first days", "b": "A <b>fertilised egg</b> divides into a solid ball of cells, the <b>morula</b>. It becomes a hollow ball, the <b>blastula</b>. Then it folds into layers and is called a <b>gastrula</b>."},
+      {"t": "order", "q": "Put the first stages in order.", "items": ["Fertilised egg", "Morula", "Blastula", "Gastrula"]},
+      {"t": "learn", "h": "Three layers", "b": "The early body has layers: <b>ectoderm</b> outside, <b>mesoderm</b> in the middle, <b>endoderm</b> inside. Hydra and jellyfish have only two: ectoderm and endoderm."},
+      {"t": "label", "q": "A simple cut through an early body. Tap the layers.", "art": "embryo", "spots": [["Ectoderm", 50, 11], ["Mesoderm", 69.7, 50], ["Endoderm", 50, 63.8]], "why": "Hydra and jellyfish have no middle layer."}
+    ] },
+    { "id": "l2", "title": "Body plans", "src": "L10 slides 14-24", "items": [
+      {"t": "learn", "h": "One body or a colony", "pts": [["Unitary", "one clearly defined body, such as a fish or a beetle."], ["Modular", "a colony of repeated parts, such as corals and sponges."]]},
+      {"t": "sort", "q": "Unitary or modular?", "bins": ["Unitary", "Modular"], "items": [["Fish", 0], ["Coral", 1], ["Beetle", 0], ["Sponge", 1]]},
+      {"t": "learn", "h": "Two kinds of symmetry", "pts": [["Radial", "can be cut into equal halves in several directions, like a cake. Example: sea anemone."], ["Bilateral", "only one cut gives equal halves, left and right. Example: crayfish."]]},
+      {"t": "fill", "q": "A sea anemone has {radial} symmetry. A crayfish has {bilateral} symmetry, with a left and a right side.", "extra": ["modular"]},
+      {"t": "learn", "h": "Space inside the body", "b": "The space between gut and body wall is the <b>body cavity</b>.", "pts": [["Flatworm", "has none."], ["Roundworm", "has a false one, a <b>pseudocoel</b>."], ["Earthworm", "has a true one, a <b>coelom</b>."]]},
+      {"t": "match", "q": "Match the worm with its body cavity.", "pairs": [["Flatworm", "No body cavity"], ["Roundworm", "False cavity (pseudocoel)"], ["Earthworm", "True cavity (coelom)"]]}
+    ] },
+    { "id": "l3", "title": "Breathing and blood", "src": "L10 slides 30-56", "items": [
+      {"t": "learn", "h": "Ways to get oxygen", "b": "Dogs, lizards and birds have <b>lungs</b>.", "pts": [["Gills", "fish, crayfish and mussels, in water."], ["Tracheae", "insects. Air tubes that open through holes called <b>spiracles</b>."], ["Skin", "earthworms have no breathing organ at all."]]},
+      {"t": "match", "q": "How does it get oxygen?", "pairs": [["Beetle", "Tracheae"], ["Fish", "Gills"], ["Earthworm", "Through the skin"], ["Dog", "Lungs"]], "why": "A beetle is an insect, so it uses air tubes."},
+      {"t": "learn", "h": "Open or closed", "pts": [["Open system", "the fluid, <b>haemolymph</b>, flows freely around the organs. Insects, crayfish, mussels."], ["Closed system", "<b>blood</b> stays inside vessels. Earthworms, squid and all vertebrates (animals with a backbone)."]]},
+      {"t": "sort", "q": "Open or closed circulation?", "bins": ["Open", "Closed"], "items": [["Insect", 0], ["Human", 1], ["Mussel", 0], ["Earthworm", 1], ["Crayfish", 0], ["Squid", 1]]},
+      {"t": "learn", "h": "Counting heart chambers", "pts": [["Fish", "2 chambers. Blood makes one loop."], ["Frog (amphibian)", "3 chambers. Blood rich and poor in oxygen mixes."], ["Birds and mammals", "4 chambers. No mixing."]]},
+      {"t": "fill", "q": "A fish heart has {2} chambers. A frog heart has {3}. A human heart has {4}, so the blood does not mix.", "extra": ["1", "6"], "why": "Humans are mammals."}
+    ] },
+    { "id": "l4", "title": "Nerves and food", "src": "L10 slides 61-75", "items": [
+      {"t": "learn", "h": "The nerve cell", "b": "A nerve cell is a <b>neuron</b>. <b>Dendrites</b> are short branches that receive the signal. It passes through the <b>cell body</b> and leaves along the long <b>axon</b>."},
+      {"t": "order", "q": "Which way does the signal travel?", "items": ["Dendrites", "Cell body", "Axon"]},
+      {"t": "learn", "h": "Simple and complex", "pts": [["Hydra", "a tiny water animal. Its nerves form a simple <b>nerve net</b>. Its gut has <b>one opening</b> for food and waste."], ["Insect", "has a brain and a nerve cord. Its gut runs from mouth to anus."]]},
+      {"t": "sort", "q": "Hydra or insect?", "bins": ["Hydra", "Insect"], "items": [["Nerve net", 0], ["Brain and nerve cord", 1], ["One opening for food and waste", 0], ["Gut from mouth to anus", 1]]},
+      {"t": "learn", "h": "Three helpers in digestion", "pts": [["Liver", "makes <b>bile</b>, a digestive juice."], ["Gall bladder", "stores the bile."], ["Gizzard", "a strong part of a bird's stomach. It grinds food."]]},
+      {"t": "match", "q": "Match the organ with its job.", "pairs": [["Liver", "Makes bile"], ["Gall bladder", "Stores bile"], ["Gizzard", "Grinds food"]]},
+      {"t": "learn", "h": "The cow's stomach", "b": "It has 4 parts: <b>rumen, reticulum, omasum, abomasum</b>. Tiny organisms living there digest <b>cellulose</b>, the tough material of plant walls."},
+      {"t": "order", "q": "Put the 4 parts of the cow's stomach in order.", "items": ["Rumen", "Reticulum", "Omasum", "Abomasum"]}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "What is a group of similar cells that work together called?", "a": "Tissue", "why": "Tissues then form organs."},
+      {"t": "sort", "q": "How many heart chambers?", "bins": ["2", "3", "4"], "items": [["Fish", 0], ["Bird", 2], ["Frog", 1], ["Mammal", 2]]},
+      {"t": "type", "q": "What are the air tubes of insects called?", "a": "Tracheae", "alt": ["trachea", "tracheas"], "why": "They open through spiracles."},
+      {"t": "lie", "q": "Which one is false?", "true": ["Blood is a connective tissue", "Hydra has only two body layers"], "lie": "The gall bladder makes bile", "why": "The liver makes bile. The gall bladder only stores it."},
+      {"t": "match", "q": "Match them.", "pairs": [["Coral", "Modular organism"], ["Hydra", "Nerve net"], ["Mussel", "Open circulation"], ["Earthworm", "True body cavity"]]},
+      {"t": "type", "q": "Which layer of the early body lies in the middle?", "a": "Mesoderm", "why": "Ectoderm is outside, endoderm is inside."},
+      {"t": "fill", "q": "The stage after the {morula} is a hollow ball called the {blastula}. Then comes the {gastrula}.", "extra": ["axon"]},
+      {"t": "type", "q": "The 4 parts of a cow's stomach: ____, reticulum, omasum, abomasum. Which one is missing?", "a": "Rumen"}
+    ] }
+  ]
+}

@@ -174,25 +174,25 @@ Root density **decreases rapidly with depth**. (p. 15–16)
 
 
 ## Mineral nutrition | 6 min
-Too few nutrients → stunted growth, tissue death, **chlorosis** (yellowing). (p. 17)
+Too few nutrients → stunted growth, tissue death, **chlorosis** (yellowing). (p. 18)
 
 {{q:t9-c4-01}}
 
-**Liebig's law of the minimum**: growth is limited by the **scarcest** essential nutrient. (p. 18)
+**Liebig's law of the minimum**: growth is limited by the **scarcest** essential nutrient. (p. 17)
 
 {{q:t9-c4-02}}
 
 **17 essential elements**.
 
-**Macronutrients**: N, P, K, Ca, S, Mg + C, O, H. (p. 18)
+**Macronutrients**: N, P, K, Ca, S, Mg + C, O, H. (p. 17)
 
 {{q:t9-c4-03}}
 
-C and O come from air, H from water: **non-mineral macronutrients**. (p. 18)
+C and O come from air, H from water: **non-mineral macronutrients**. (p. 17)
 
 {{q:t9-c4-04}}
 
-**Micronutrients**: Fe, B, Cl, Mn, Zn, Cu, Mo, Ni, often **enzyme cofactors**. (p. 18)
+**Micronutrients**: Fe, B, Cl, Mn, Zn, Cu, Mo, Ni, often **enzyme cofactors**. (p. 17)
 
 {{q:t9-c4-05}}
 
@@ -223,17 +223,17 @@ C and O come from air, H from water: **non-mineral macronutrients**. (p. 18)
 
 {{q:t9-c4-10}}
 
-The common adaptation to poor soil is **changing root structure**.
+The common adaptation to poor soil is **changing root structure**. (p. 20)
 
-**K⁺** is the most important cation nutrient (~**100 mM** in cells). (p. 20)
+**K⁺** is the most important cation nutrient (~**100 mM** in cells). (p. 74)
 
 {{q:t9-c4-11}}
 
-Without an essential element a plant **cannot complete its life cycle**. (p. 18)
+Without an essential element a plant **cannot complete its life cycle**. (p. 17)
 
 {{q:t9-c4-12}}
 
-Nutrient shortage lowers **yield, quality and biodiversity**. (p. 17)
+Nutrient shortage lowers **yield, quality and biodiversity**. (p. 18)
 
 {{q:t9-c4-13}}
 
@@ -265,19 +265,19 @@ Hyphae grow **between** cortex cells: the **Hartig net**. (p. 24)
 
 The fungus can be **40 % of root mass**. Roots get thick and branched.
 
-Threads in the soil replace root hairs. (p. 25)
+Threads in the soil replace root hairs. (p. 24)
 
 {{q:t9-c5-04}}
 
 ECM: ~**2,000 plant species**, > **5,000 fungal species**, since the **Cretaceous**.
 
-Mainly **temperate trees**. (p. 25)
+Mainly **temperate trees**. (p. 27)
 
 {{q:t9-c5-05}}
 
 The tree gives sucrose; up to **10 %** of its photosynthate goes to the root zone.
 
-The fungus gets **4–20 %** of fixed carbon. (p. 26)
+The fungus gets **4–20 %** of fixed carbon. (p. 27)
 
 {{q:t9-c5-06}}
 
@@ -299,13 +299,13 @@ Low specificity, but **obligate** for the fungus. (p. 28)
 
 {{q:t9-c5-09}}
 
-Hyphae go **into** root cells, forming **arbuscules** (tiny trees, last ~**2 weeks**) and **vesicles**. (p. 29)
+Hyphae go **into** root cells, forming **arbuscules** (tiny trees, last ~**2 weeks**) and **vesicles**. (p. 28–29)
 
 {{q:t9-c5-10}}
 
 AM is common in herbs and the tropics.
 
-Roots signal with **strigolactones** (found 2019). (p. 29)
+Roots signal with **strigolactones**; genes that allow this symbiosis were discovered in **2019**. (p. 29)
 
 {{q:t9-c5-11}}
 
@@ -335,15 +335,15 @@ Suits **acidic, nutrient-poor soils**. (p. 31)
 
 {{q:t9-c5-16}}
 
-In ECM, the fungal threads in the soil are **extramatrical hyphae**. (p. 25)
+In ECM, the fungal threads in the soil are **extramatrical hyphae**. (p. 24)
 
 {{q:t9-c5-17}}
 
-In ECM, plant sucrose becomes fungal **trehalose and mannitol**. (p. 26)
+In ECM, plant sucrose becomes fungal **trehalose and mannitol**. (p. 27)
 
 {{q:t9-c5-18}}
 
-ECM trees include **deciduous trees and eucalyptus**; important in **forestry**. (p. 25)
+ECM trees include **deciduous trees and eucalyptus**; important in **forestry**. (p. 27)
 
 {{q:t9-c5-19}}
 
@@ -351,7 +351,7 @@ Ecto- and endomycorrhiza are **not mutually exclusive**. (p. 29)
 
 {{q:t9-c5-20}}
 
-Arbuscules are like **haustoria**. (p. 29)
+Arbuscules are like **haustoria**. (p. 28)
 
 {{q:t9-c5-21}}
 
@@ -508,13 +508,13 @@ Water is also a **smaller molecule**, so it escapes faster. (p. 43)
 ## Phloem translocation · Biomechanics, environment, C3/C4/CAM | 3 min
 In leaves, **glucose → sucrose**.
 
-**Translocation** moves sucrose and amino acids through living sieve tubes, **using ATP**.
+**Translocation** moves sucrose and amino acids through living sieve tubes, **using ATP**. (p. 45)
 
 {{q:t9-c8-01}}
 
 Loading sucrose raises osmotic pressure, water enters, and sap flows to lower pressure (e.g. toward buds).
 
-It costs more in tall plants.
+It costs more in tall plants. (p. 45)
 
 {{q:t9-c8-02}}
 
@@ -530,7 +530,7 @@ It costs more in tall plants.
 
 {{q:t9-c8-05}}
 
-**C4** evolved when **CO₂ fell in the Miocene**. **Kranz anatomy**; PEP fixes CO₂ (**Hatch–Slack cycle**). (p. 49)
+**C4** plants are adapted to **changing O₂ and CO₂ levels** and **inhibit photorespiration**. **Kranz anatomy**; PEP fixes CO₂ (**Hatch–Slack cycle**). (p. 49)
 
 {{q:t9-c8-06}}
 
@@ -614,7 +614,7 @@ The **auxin : cytokinin ratio** drives major growth phases. (p. 60)
 
 {{q:t9-c9-15}}
 
-**Gibberellins**: first from the fungus ***Gibberella fujikuroi***; promote **cell elongation**, end dormancy. (p. 61)
+**Gibberellins**: first from the fungus ***Gibberella fujikuroi***; promote **cell elongation**, end dormancy. (p. 60)
 
 {{q:t9-c9-16}}
 
@@ -636,7 +636,7 @@ The **auxin : cytokinin ratio** drives major growth phases. (p. 60)
 
 {{q:t9-c9-20}}
 
-**Jasmonates**: lipid-based, first from **jasmine oil**; defence against **herbivores and necrotrophic pathogens**. (p. 64)
+**Jasmonates**: lipid-based, first from **jasmine oil**; defence against **herbivores and necrotrophic pathogens**. (p. 63)
 
 {{q:t9-c9-21}}
 
@@ -648,7 +648,7 @@ The **auxin : cytokinin ratio** drives major growth phases. (p. 60)
 
 {{q:t9-c9-23}}
 
-**Strigolactones**: made by **roots**; promote **AM fungi**, **inhibit shoot branching**; trigger root parasites (***Striga lutea***). (p. 65)
+**Strigolactones**: made by **roots**; promote **AM fungi**, **inhibit shoot branching**; trigger root parasites (***Striga lutea***). (p. 64)
 
 {{q:t9-c9-24}}
 
@@ -672,7 +672,7 @@ Cytokinins mediate **auxin transport**. (p. 60)
 
 {{q:t9-c9-29}}
 
-Gibberellins rise as **ABA falls**. (p. 61)
+Gibberellins rise as **ABA falls**. (p. 60)
 
 {{q:t9-c9-30}}
 
@@ -696,7 +696,7 @@ Brassinosteroids **inhibit leaf abscission** (leaf fall) and root growth. (p. 63
 
 {{q:t9-c9-35}}
 
-Strigolactones also act in **phosphate starvation** and salt tolerance. (p. 65)
+Strigolactones also act in **phosphate starvation** and salt tolerance. (p. 64)
 
 {{q:t9-c9-36}}
 
@@ -799,7 +799,7 @@ More nastic types: **chemonasty** (chemicals) and **thermonasty** (temperature).
 
 {{q:t9-c11-01}}
 
-***Selaginella moellendorffii***: the **smallest plant genome** in this list (lycophyte). (p. 71)
+***Selaginella moellendorffii***: the **smallest plant genome** according to lecture 9 (lycophyte). (p. 71) Lecture 1 names *Genlisea aurea* instead.
 
 {{q:t9-c11-02}}
 
