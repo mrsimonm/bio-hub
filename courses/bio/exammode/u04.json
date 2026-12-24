@@ -1,0 +1,56 @@
+{
+ "id": "u04",
+ "title": "From DNA to protein",
+ "big": "First the DNA is copied. Then a gene is written as mRNA. Then a ribosome reads the mRNA and builds a protein.",
+ "words": {
+  "twist": "A turned, wound-up shape."
+ },
+ "art": {
+  "fork": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><path d='M10 40 L150 40 Q190 42 214 88 L310 88' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><path d='M10 160 L150 160 Q190 158 214 112 L310 112' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><path d='M236 90 L236 110' fill='none' stroke='var(--mute)' stroke-width='2' stroke-linecap='round'/><path d='M252 90 L252 110' fill='none' stroke='var(--mute)' stroke-width='2' stroke-linecap='round'/><path d='M268 90 L268 110' fill='none' stroke='var(--mute)' stroke-width='2' stroke-linecap='round'/><path d='M284 90 L284 110' fill='none' stroke='var(--mute)' stroke-width='2' stroke-linecap='round'/><path d='M300 90 L300 110' fill='none' stroke='var(--mute)' stroke-width='2' stroke-linecap='round'/><path d='M14 58 L146 58' fill='none' stroke='var(--ok)' stroke-width='5' stroke-linecap='round'/><polygon points='146,52 157,58 146,64' fill='var(--ok)'/><path d='M26 142 L60 142' fill='none' stroke='var(--trap)' stroke-width='5' stroke-linecap='round'/><polygon points='26,136 15,142 26,148' fill='var(--trap)'/><path d='M76 142 L110 142' fill='none' stroke='var(--trap)' stroke-width='5' stroke-linecap='round'/><polygon points='76,136 65,142 76,148' fill='var(--trap)'/><path d='M126 142 L160 142' fill='none' stroke='var(--trap)' stroke-width='5' stroke-linecap='round'/><polygon points='126,136 115,142 126,148' fill='var(--trap)'/><circle cx='204' cy='100' r='27' fill='var(--teach-soft)' stroke='var(--teach)' stroke-width='3'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Copying DNA","src":"L2 slides 3-8", "items": [
+   {"t":"learn","h":"Open the helix","b":"Before a cell divides, it copies its DNA. This is <b>replication</b>. First, three helpers:","pts":[["Topoisomerase","relaxes the twisted DNA"],["Helicase","separates the two strands"],["SSB proteins","keep the strands apart"]]},
+   {"t":"match","q":"Copying DNA: match the helper and its job.","pairs":[["Topoisomerase","Relaxes the twist"],["Helicase","Separates the strands"],["SSB proteins","Keep the strands apart"]]},
+   {"t":"learn","h":"Build the new strand","b":"DNA polymerase cannot start on its own. It needs a short starter.","pts":[["Primase","makes the starter, a short piece of RNA called a primer"],["DNA polymerase","adds new nucleotides to the 3′ end of the primer"]]},
+   {"t":"order","q":"Put replication in order.","items":["Proteins find the starting point (origin)","Helicase separates the strands","Primase makes a primer","DNA polymerase adds nucleotides"]},
+   {"t":"learn","h":"One smooth, one in pieces","b":"DNA polymerase works only from 5′ to 3′ (the two ends of a strand). So the two new strands grow differently.","pts":[["Leading strand","in one go, towards the fork, one primer"],["Lagging strand","in pieces called Okazaki fragments, many primers"]]},
+   {"t":"sort","q":"Leading or lagging strand?","bins":["Leading","Lagging"],"items":[["Okazaki fragments",1],["Made in one go",0],["Many primers",1],["One primer",0],["Grows away from the fork",1],["Grows towards the fork",0]]},
+   {"t":"label","q":"This is a replication fork. Find the three parts.","art":"fork","spots":[["Leading strand",25,29],["Lagging strand",29.4,71],["Helicase",63.7,50]],"why":"The strand in pieces is the lagging one. Helicase sits where the DNA opens."}
+  ]},
+  {"id":"l2","title":"Ends and copies","src":"L2 slides 9-18", "items": [
+   {"t":"learn","h":"The ends get shorter","b":"Each copying makes chromosome ends a little shorter.","pts":[["Telomeres","repeated DNA at the ends. They protect the genes"],["Telomerase","an enzyme that makes telomeres longer again in the germ line (cells that pass DNA to children)"]]},
+   {"t":"fill","q":"Chromosome ends are protected by {telomeres}. In the germ line they are made longer by {telomerase}.","extra":["primase","helicase"]},
+   {"t":"learn","h":"Writing the message","b":"<b>Transcription</b> copies a gene into RNA. RNA polymerase binds a start site, the <b>promoter</b>, and opens the DNA. It builds RNA along one strand. Then the RNA is set free."},
+   {"t":"order","q":"Put transcription in order.","items":["RNA polymerase binds the promoter","The DNA opens","RNA is built along one strand","The new RNA is set free"]},
+   {"t":"learn","h":"The pairing rule","b":"From DNA to mRNA: A becomes <b>U</b>, T becomes <b>A</b>, C becomes <b>G</b>, G becomes <b>C</b>. RNA has no T. Example: DNA CAT gives mRNA GUA."},
+   {"t":"match","q":"DNA letter on one side, mRNA letter on the other.","pairs":[["DNA: A","mRNA: U"],["DNA: T","mRNA: A"],["DNA: C","mRNA: G"],["DNA: G","mRNA: C"]]},
+   {"t":"pick","q":"The DNA strand reads TAC. What is the mRNA?","a":"AUG","w":["ATG","UAC","AUC"],"why":"T gives A, A gives U, C gives G."}
+  ]},
+  {"id":"l3","title":"Cut the message, read the code","src":"L2 slides 19-27", "items": [
+   {"t":"learn","h":"Cut and join","b":"In eukaryotes the first copy, <b>pre-mRNA</b>, must be cut in the nucleus. This is <b>RNA splicing</b>.","pts":[["Exons","coding parts. They stay and are joined"],["Introns","non-coding parts. They are cut out"]]},
+   {"t":"sort","q":"Exon or intron?","bins":["Exon","Intron"],"items":[["Stays in the mRNA",0],["Is cut out",1],["Codes for protein",0],["Does not code for protein",1]],"why":"Introns go out, exons stay."},
+   {"t":"learn","h":"Three letters, one word","b":"Three mRNA letters are a <b>codon</b>. One codon means one amino acid, a building block of protein.","pts":[["Start codon","AUG: begin here"],["Stop codons","UAA, UAG, UGA: end here"]]},
+   {"t":"sort","q":"Start codon or stop codon?","bins":["Start codon","Stop codon"],"items":[["UAA",1],["AUG",0],["UGA",1],["UAG",1]]},
+   {"t":"learn","h":"Three features of the code","pts":[["Degenerate","several codons can mean the same amino acid"],["Universal","almost the same in all organisms"],["Non-overlapping","each letter is read in only one codon"]]},
+   {"t":"match","q":"Features of the genetic code: match the meaning.","pairs":[["Degenerate","Several codons, same amino acid"],["Universal","Nearly the same in all organisms"],["Non-overlapping","Each letter is read once"]]}
+  ]},
+  {"id":"l4","title":"Building the protein","src":"L2 slides 28-33", "items": [
+   {"t":"learn","h":"tRNA fits the codon","b":"Each tRNA carries one amino acid. Its three letters, the <b>anticodon</b>, fit a codon on the mRNA. The ribosome links the amino acids with <b>peptide bonds</b>."},
+   {"t":"fill","q":"The three letters on mRNA are the {codon}. The matching letters on tRNA are the {anticodon}. Amino acids are linked by {peptide} bonds.","extra":["intron","hydrogen"]},
+   {"t":"learn","h":"Translation step by step","b":"1. The small ribosome part binds the mRNA. 2. It moves to the start codon AUG. 3. The large part joins. 4. tRNAs bring amino acids and the chain grows. 5. At a stop codon the chain is set free."},
+   {"t":"order","q":"Put translation in order.","items":["The small ribosome part binds the mRNA","It finds the start codon AUG","The large ribosome part joins","The amino acid chain grows","A stop codon sets the chain free"]},
+   {"t":"learn","h":"Finishing touches","b":"After translation, a protein can be changed. The most common change is <b>phosphorylation</b>: a phosphate group is added. It controls how active enzymes are."},
+   {"t":"lie","q":"Which statement about phosphorylation is false?","true":["It adds a phosphate group","It is the most common change to a finished protein"],"lie":"It cuts the introns out of the RNA","why":"Cutting out introns is RNA splicing."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"sort","q":"Which process does it belong to?","bins":["Replication","Transcription","Translation"],"items":[["Okazaki fragments",0],["Promoter",1],["Anticodon",2],["Primase",0],["RNA polymerase",1],["Peptide bonds",2]]},
+   {"t":"type","q":"Which enzyme separates the two DNA strands?","a":"helicase","alt":["DNA helicase"],"hint":"It sits at the fork."},
+   {"t":"match","q":"DNA becomes mRNA. Match the triplets.","pairs":[["DNA: CAT","mRNA: GUA"],["DNA: TCG","mRNA: AGC"],["DNA: TTA","mRNA: AAU"],["DNA: TAG","mRNA: AUC"]]},
+   {"t":"type","q":"Introns are cut out and exons are joined. What is this called?","a":"splicing","alt":["RNA splicing"],"hint":"Starts with S."},
+   {"t":"order","q":"From gene to finished protein.","items":["DNA","Pre-mRNA","mRNA","Amino acid chain","Protein with a phosphate added"]},
+   {"t":"lie","q":"From DNA to protein: which statement is false?","true":["DNA polymerase needs a primer","Telomeres protect the chromosome ends"],"lie":"The start codon is UAA","why":"The start codon is AUG. UAA is a stop codon."},
+   {"t":"type","q":"What do we call three mRNA letters that mean one amino acid?","a":"codon","alt":["codons"],"hint":"Starts with C."}
+  ]}
+ ]
+}

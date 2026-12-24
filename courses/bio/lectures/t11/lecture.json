@@ -72,9 +72,9 @@
       "wrong": [
         "homo sapiens Linnaeus, 1758 (both parts lowercase)",
         "Homo Sapiens Linnaeus, 1758 (both parts capitalised)",
-        "Homo sapiens L. (no year required in zoology)"
+        "Homo sapiens (Linnaeus, 1758) (author and year in brackets)"
       ],
-      "e": "Genus capitalised, epithet lowercase, italics, author + year. (Slides: p. 23, p. 25)"
+      "e": "Genus capitalised, epithet lowercase, italics, author + year, here without brackets. (Slides: p. 23, p. 25)"
     },
     {
       "id": "t11-q06",
@@ -479,14 +479,14 @@
     },
     {
       "id": "t11-c2-17",
-      "q": "Eye loss in cave beetles is an example of?",
+      "q": "Eye reduction in unrelated beetles is an example of?",
       "answer": "Reversal",
       "wrong": [
         "Homology",
         "Apomorphy of all insects",
         "Polytomy"
       ],
-      "e": "Reversal: e.g. reduced eyes and lost pigment in unrelated cave beetles. (p. 20).",
+      "e": "Reversal: e.g. reduced eyes and lost pigment in unrelated beetles. (p. 20).",
       "m": true
     },
     {
@@ -750,7 +750,7 @@
         "Only in botany",
         "Only after 2013"
       ],
-      "e": "One letter is enough: Laridae (birds) and Larridae (wasps) are not homonyms. (p. 35).",
+      "e": "One letter is enough: Laridae (birds) and Larridae (wasps) are not homonyms. (p. 34).",
       "m": true
     },
     {
@@ -762,7 +762,7 @@
         "To honour a country",
         "To follow botany"
       ],
-      "e": "Example: a moved sibiricus became a junior homonym and was renamed H. paleosibiricus. (p. 36).",
+      "e": "Example: a moved sibiricus became a junior homonym and was renamed H. paleosibiricus. (p. 35).",
       "m": true
     },
     {
@@ -774,7 +774,7 @@
         "Within one code",
         "Only if extinct"
       ],
-      "e": "Homonyms are allowed across codes: Iris (plant and mantid), Bacillus (bacterium and stick insect). (p. 37).",
+      "e": "Homonyms are allowed across codes: Iris (plant and mantid), Bacillus (bacterium and stick insect). (p. 36–37).",
       "m": true
     },
     {
@@ -827,12 +827,12 @@
     },
     {
       "id": "t11-c5-04",
-      "q": "Which genus has Agra cadabra?",
-      "answer": "Beetles",
+      "q": "What kind of animal is Agra cadabra?",
+      "answer": "A beetle",
       "wrong": [
-        "Spiders",
-        "Moths",
-        "Fungi"
+        "A spider",
+        "A moth",
+        "A snail"
       ],
       "e": "Agra beetles (> 600 species; Terry Erwin named about half): Agra cadabra, A. phobia. (p. 44).",
       "m": true
@@ -1148,7 +1148,7 @@
       {
         "n": "Define homoplasy and give examples.",
         "grp": "Taxonomy",
-        "a": "Similarity from convergence (spines of cacti and euphorbs) or reversal (eye loss in cave beetles)."
+        "a": "Similarity from convergence (spines of cacti and euphorbs) or reversal (eye reduction in unrelated beetles)."
       },
       {
         "n": "How does phylogenetic classification place lizard, crocodile and bird?",
@@ -1335,7 +1335,7 @@
         [
           "Example",
           "forelimb bones of human, cat, dolphin, bat",
-          "spines of cacti vs euphorbs; eye loss in cave beetles"
+          "spines of cacti vs euphorbs; eye reduction in unrelated beetles"
         ]
       ]
     ],
@@ -1360,7 +1360,7 @@
       ]
     ]
   ],
-  "foot": "From Biology materials/11 Taxonomy and nomenclature.pdf (50 pages). Slide numbers are shown as (p. N) for PDF pages and (s. N) for PowerPoint slides. If anything here disagrees with the slides, the slides win.",
+  "foot": "From Biology materials/11 Taxonomy and nomenclature.pdf (51 pages). Slide numbers are shown as (p. N) for PDF pages and (s. N) for PowerPoint slides. If anything here disagrees with the slides, the slides win.",
   "names": {
     "tab": "Key facts",
     "h1": "Taxonomy: facts and numbers",
@@ -1447,7 +1447,7 @@
     "Convergence": "Unrelated groups independently evolving a similar feature.",
     "spines of cacti and euphorbs": "Look-alike spines that evolved separately in two unrelated plant groups.",
     "Reversal": "A feature going back to an earlier-looking state, as when it is lost.",
-    "reduced eyes, depigmentation": "Losses seen in unrelated cave beetles, which make them look misleadingly alike.",
+    "reduced eyes, depigmentation": "Losses seen in unrelated beetles, which make them look misleadingly alike.",
     "Phylogenetic vs phenetic": "The two approaches can group the same animals differently.",
     "ancestral relations": "Who is descended from whom in evolutionary history.",
     "crocodile + bird": "These two are the closest relatives, even though lizards look more like crocodiles.",

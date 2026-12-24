@@ -1,0 +1,57 @@
+{
+ "id": "u03",
+ "title": "DNA, the instruction book",
+ "big": "DNA is a long chain of four letters, packed into chromosomes. Know the letters, the packing, and what happens when the number is wrong.",
+ "words": {
+  "deadly": "Causing death."
+ },
+ "art": {
+  "nucnames": "<svg viewBox='0 0 320 160' xmlns='http://www.w3.org/2000/svg'><path d='M78 62 L128 88' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><path d='M172 96 L214 96' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><circle cx='62' cy='54' r='24' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='3'/><path d='M150 62 L180 86 L169 122 L131 122 L120 86 Z' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><rect x='212' y='70' width='76' height='50' rx='8' fill='var(--ok-soft)' stroke='var(--ok)' stroke-width='3'/><text x='62' y='98' text-anchor='middle' font-size='12' font-weight='700' fill='var(--ink)'>phosphate</text><text x='150' y='146' text-anchor='middle' font-size='12' font-weight='700' fill='var(--ink)'>sugar</text><text x='250' y='142' text-anchor='middle' font-size='12' font-weight='700' fill='var(--ink)'>base</text></svg>",
+  "nuc": "<svg viewBox='0 0 320 160' xmlns='http://www.w3.org/2000/svg'><path d='M78 62 L128 88' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><path d='M172 96 L214 96' fill='none' stroke='var(--ink)' stroke-width='4' stroke-linecap='round'/><circle cx='62' cy='54' r='24' fill='var(--trap-soft)' stroke='var(--trap)' stroke-width='3'/><path d='M150 62 L180 86 L169 122 L131 122 L120 86 Z' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3'/><rect x='212' y='70' width='76' height='50' rx='8' fill='var(--ok-soft)' stroke='var(--ok)' stroke-width='3'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"How DNA is built","src":"L1 slides 29-37", "items": [
+   {"t":"learn","h":"One building block","b":"DNA is a chain of <b>nucleotides</b>. Each one has three parts.","pts":[["Base","the letter"],["Sugar","in DNA it is deoxyribose"],["Phosphate","links to the next sugar by a phosphodiester bond"]],"art":"nucnames"},
+   {"t":"label","q":"Find the three parts of a nucleotide.","art":"nuc","spots":[["Phosphate",19.4,33.8],["Sugar",46.9,57.5],["Base",78.1,59.4]]},
+   {"t":"learn","h":"The letters pair up","b":"DNA has two strands. Weak <b>hydrogen bonds</b> between the bases hold them together.","pts":[["A with T","2 hydrogen bonds"],["C with G","3 hydrogen bonds"]]},
+   {"t":"fill","q":"In DNA, A pairs with {T} through {2} hydrogen bonds. C pairs with {G} through {3} hydrogen bonds.","extra":["A","4"]},
+   {"t":"learn","h":"Two families of bases","b":"A purine always pairs with a pyrimidine. U is used only in RNA, a sister molecule of DNA.","pts":[["Purines","adenine (A), guanine (G)"],["Pyrimidines","cytosine (C), thymine (T), uracil (U)"]]},
+   {"t":"sort","q":"Purine or pyrimidine?","bins":["Purine","Pyrimidine"],"items":[["Adenine",0],["Cytosine",1],["Uracil",1],["Guanine",0],["Thymine",1]],"why":"Only A and G are purines."},
+   {"t":"learn","h":"Who found the shape?","b":"Watson and Crick described the double helix in <b>1953</b>. X-ray data from Rosalind Franklin's team guided them. The <b>1962 Nobel Prize</b> went to Watson, Crick and Maurice <b>Wilkins</b>."},
+   {"t":"pick","q":"Who shared the 1962 Nobel Prize with Watson and Crick?","a":"Maurice Wilkins","w":["Rosalind Franklin","Raymond Gosling"],"why":"Franklin's data helped, but she did not get the prize."}
+  ]},
+  {"id":"l2","title":"DNA and RNA","src":"L1 slides 31, 39-41", "items": [
+   {"t":"learn","h":"Spot the difference","b":"RNA is the working copy of DNA.","pts":[["DNA","two strands, sugar deoxyribose, base thymine (T)"],["RNA","mostly one short strand, sugar ribose, base uracil (U) instead of T"]]},
+   {"t":"sort","q":"DNA or RNA?","bins":["DNA","RNA"],"items":[["Double helix",0],["Uracil",1],["Ribose",1],["Thymine",0],["Deoxyribose",0],["Mostly one strand",1]]},
+   {"t":"learn","h":"Three kinds of RNA","b":"They work together to build proteins.","pts":[["mRNA","messenger: carries the plan to the ribosome"],["tRNA","transfer: brings amino acids, the building blocks of proteins"],["rRNA","ribosomal: forms the ribosome together with proteins"]]},
+   {"t":"match","q":"Match the RNA and its job.","pairs":[["mRNA","Carries the plan"],["tRNA","Brings amino acids"],["rRNA","Forms the ribosome"]]},
+   {"t":"learn","h":"The central dogma","b":"It shows how information flows. The way back, from RNA to DNA, is called <b>reverse transcription</b>.","pts":[["Replication","DNA to DNA"],["Transcription","DNA to RNA"],["Translation","RNA to protein"]]},
+   {"t":"match","q":"Match the process and its direction.","pairs":[["Replication","DNA to DNA"],["Transcription","DNA to RNA"],["Translation","RNA to protein"],["Reverse transcription","RNA to DNA"]]}
+  ]},
+  {"id":"l3","title":"Packed into chromosomes","src":"L1 slides 5-8, 14-16", "items": [
+   {"t":"learn","h":"Loose or tight","b":"DNA is wrapped around proteins called <b>histones</b>. DNA with its proteins is <b>chromatin</b>.","pts":[["Euchromatin","loose, active: its genes are read"],["Heterochromatin","very dense, not active"]]},
+   {"t":"sort","q":"Which chromatin is it?","bins":["Euchromatin","Heterochromatin"],"items":[["Loose",0],["Very dense",1],["Active",0],["Not active",1]]},
+   {"t":"learn","h":"Counting chromosomes","pts":[["2n (diploid)","two sets, in body cells"],["n (haploid)","one set, in gametes (egg and sperm cells)"],["Karyotype","the number and look of the chromosomes in a cell"]]},
+   {"t":"fill","q":"Body cells have {2n} chromosomes and gametes have {n}. The number and look of the chromosomes is the {karyotype}.","extra":["4n","chromatin"]},
+   {"t":"learn","h":"Bigger is not smarter","b":"The <b>C-value</b> is the amount of DNA in a haploid nucleus. The <b>C-value paradox</b>: it does not match how complex the organism is. Some single-celled organisms have far more DNA than humans."},
+   {"t":"lie","q":"Which statement about DNA amount is false?","true":["The C-value is the DNA amount in a haploid nucleus","Some single-celled organisms have more DNA than humans"],"lie":"The most complex organism always has the most DNA","why":"DNA amount does not match complexity. That is the C-value paradox."}
+  ]},
+  {"id":"l4","title":"Wrong numbers, extra sets","src":"L1 slides 18-26", "items": [
+   {"t":"learn","h":"One too few, one too many","b":"<b>Aneuploidy</b> is an abnormal number of single chromosomes. Normal is 2n.","pts":[["Too few","nullisomy 2n−2, monosomy 2n−1"],["Too many","trisomy 2n+1, tetrasomy 2n+2"],["Example","Down syndrome is a trisomy"]]},
+   {"t":"order","q":"From the fewest chromosomes to the most.","items":["Nullisomy","Monosomy","Normal 2n","Trisomy","Tetrasomy"],"why":"2n−2, 2n−1, 2n, 2n+1, 2n+2."},
+   {"t":"learn","h":"Animals suffer, plants cope","b":"In animals, losing more than <b>5 %</b> of the genome (all the DNA) or having more than <b>10 %</b> extra is always deadly. In plants, aneuploidy has no big effect."},
+   {"t":"fill","q":"Losing more than {5} % of the genome or having more than {10} % extra is always deadly for {animals}.","extra":["50","plants"]},
+   {"t":"learn","h":"Whole extra sets","b":"<b>Polyploidy</b> means more than two full sets.","pts":[["Autopolyploidy","one species doubles its own sets. Example: Dactylis glomerata"],["Allopolyploidy","two species cross, then the sets double. Example: Galeopsis tetrahit"]]},
+   {"t":"sort","q":"Which kind of polyploidy is it?","bins":["Autopolyploidy","Allopolyploidy"],"items":[["Only one species",0],["Two species cross",1],["Dactylis glomerata",0],["Galeopsis tetrahit",1]],"why":"Auto means self, allo means other."}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"match","q":"Match the name and the number.","pairs":[["Nullisomy","2n−2"],["Monosomy","2n−1"],["Trisomy","2n+1"],["Tetrasomy","2n+2"]]},
+   {"t":"type","q":"Which base does RNA use instead of thymine?","a":"uracil","alt":["U"],"hint":"Its letter is not in DNA."},
+   {"t":"sort","q":"Purine or pyrimidine?","bins":["Purine","Pyrimidine"],"items":[["Guanine",0],["Thymine",1],["Adenine",0],["Cytosine",1]]},
+   {"t":"type","q":"DNA is wrapped around proteins. What are they called?","a":"histones","alt":["histone"],"hint":"Starts with H."},
+   {"t":"fill","q":"C and G are held by {3} hydrogen bonds, A and T by {2}. Loose, active chromatin is called {euchromatin}.","extra":["4","heterochromatin"]},
+   {"t":"lie","q":"Which statement about RNA is false?","true":["mRNA carries the plan to the ribosome","tRNA brings amino acids"],"lie":"Translation makes DNA from RNA","why":"Translation makes protein from RNA. RNA to DNA is reverse transcription."},
+   {"t":"type","q":"What is an abnormal number of single chromosomes called?","a":"aneuploidy","alt":["aneuploid"],"hint":"Starts with A. Trisomy is one example."}
+  ]}
+ ]
+}

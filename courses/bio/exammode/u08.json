@@ -1,0 +1,61 @@
+{
+  "id": "u08",
+  "title": "Sugar from light",
+  "big": "Plants catch light, store its energy in ATP and NADPH, and use that to build sugar from carbon dioxide.",
+  "words": {
+    "RuBP": "A small molecule with 5 carbon atoms.",
+    "G3P": "A small sugar with 3 carbon atoms.",
+    "succulent": "Fleshy plants that store water in thick leaves or stems.",
+    "succulents": "Fleshy plants that store water in thick leaves or stems."
+  },
+  "art": {
+    "chloroNamed": "<svg viewBox='0 0 340 220'> <ellipse cx='165' cy='112' rx='150' ry='88' fill='var(--card)' stroke='var(--ink)' stroke-width='3'/> <ellipse cx='165' cy='112' rx='138' ry='76' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='3'/> <path d='M110 112 H150 M186 112 H216' stroke='var(--ok)' stroke-width='6'/><rect x='68' y='80' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='96' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='112' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='128' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='72' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='88' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='104' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='120' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='136' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='88' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='104' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='120' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><text x='165' y='176' font-size='12' font-weight='600' text-anchor='middle' fill='var(--ink)'>stroma</text><text x='6' y='14' font-size='12' font-weight='600' text-anchor='start' fill='var(--ink)'>stack of thylakoids</text><path d='M60 18 L86 82' stroke='var(--mute)' stroke-width='1.5' fill='none'/><text x='334' y='14' font-size='12' font-weight='600' text-anchor='end' fill='var(--ink)'>outer and inner membrane</text><path d='M270 18 L262 48' stroke='var(--mute)' stroke-width='1.5' fill='none'/></svg>",
+    "chloro": "<svg viewBox='0 0 340 220'> <ellipse cx='165' cy='112' rx='150' ry='88' fill='var(--card)' stroke='var(--ink)' stroke-width='3'/> <ellipse cx='165' cy='112' rx='138' ry='76' fill='var(--ok-soft)' stroke='var(--ink)' stroke-width='3'/> <path d='M110 112 H150 M186 112 H216' stroke='var(--ok)' stroke-width='6'/><rect x='68' y='80' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='96' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='112' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='68' y='128' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='72' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='88' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='104' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='120' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='144' y='136' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='88' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='104' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/><rect x='212' y='120' width='48' height='13' rx='6.5' fill='var(--ok)' stroke='var(--ink)' stroke-width='1.5'/></svg>"
+  },
+  "lessons": [
+    { "id": "l1", "title": "The big picture", "src": "L8 slides 2-5", "items": [
+      {"t": "learn", "h": "What plants do", "b": "<b>Photosynthesis</b> uses the energy of <b>light</b> to turn <b>carbon dioxide</b> (CO₂) and <b>water</b> into <b>sugar</b>. <b>Oxygen</b> (O₂) is released on the way."},
+      {"t": "sort", "q": "Does the plant take it in, or make it?", "bins": ["Taken in", "Made"], "items": [["Carbon dioxide", 0], ["Sugar", 1], ["Light energy", 0], ["Oxygen", 1]]},
+      {"t": "learn", "h": "The equation", "b": "6 CO₂ + 12 H₂O + light → C₆H₁₂O₆ + 6 O₂ + 6 H₂O<br><br>C₆H₁₂O₆ is <b>glucose</b>, the sugar."},
+      {"t": "fill", "q": "6 {CO₂} + 12 H₂O + light → {C₆H₁₂O₆} + 6 {O₂} + 6 H₂O", "extra": ["N₂", "ATP"], "why": "Carbon dioxide goes in. Glucose and oxygen come out."},
+      {"t": "learn", "h": "Inside a chloroplast", "b": "The chloroplast is the green cell part for photosynthesis.", "pts": [["Thylakoids", "flat green sacs in stacks. They catch light."], ["Stroma", "the fluid around them. Sugar is made here."]], "art": "chloroNamed"},
+      {"t": "label", "q": "Tap the right place.", "art": "chloro", "spots": [["Thylakoids", 49.4, 51], ["Stroma", 49.4, 79], ["Outer and inner membrane", 6, 51]]}
+    ] },
+    { "id": "l2", "title": "Catching the light", "src": "L8 slides 6-44", "items": [
+      {"t": "learn", "h": "The light reactions", "b": "The first half happens in the <b>thylakoids</b> and needs light. It makes two energy carriers, <b>ATP</b> and <b>NADPH</b>, and releases <b>oxygen</b>."},
+      {"t": "lie", "q": "Which one is false about the light reactions?", "true": ["They happen in the thylakoids", "They make two energy carriers, ATP and NADPH"], "lie": "They build sugar from carbon dioxide", "why": "Sugar is built later, in the stroma."},
+      {"t": "learn", "h": "Two light catchers", "b": "Chlorophyll, the green pigment, works in two groups called <b>photosystems</b>.", "pts": [["Photosystem II", "works first. Its centre is P680. It takes electrons from water."], ["Photosystem I", "works second. Its centre is P700. Its electrons go into NADPH."]]},
+      {"t": "sort", "q": "Which photosystem?", "bins": ["Photosystem II", "Photosystem I"], "items": [["Works first", 0], ["P700", 1], ["Takes electrons from water", 0], ["Works second", 1], ["P680", 0], ["Its electrons go into NADPH", 1]], "why": "Remember: II comes before I."},
+      {"t": "learn", "h": "Splitting water", "b": "Light energy is used to split water: 2 H₂O → 4 H⁺ + 4 e⁻ + O₂. This is <b>photolysis</b>. So the oxygen plants release comes <b>from water</b>, not from CO₂."},
+      {"t": "order", "q": "Follow the electrons on their way.", "items": ["Water", "Photosystem II", "Photosystem I", "NADPH"], "why": "On the way their energy also helps to make ATP."},
+      {"t": "learn", "h": "The round trip", "b": "In the normal, <b>non-cyclic</b> flow both photosystems work and make ATP and NADPH. In <b>cyclic</b> flow the electrons go round in a circle through photosystem I only. That makes <b>only ATP</b>."},
+      {"t": "fill", "q": "In cyclic flow only photosystem {I} works, and the only product is {ATP}.", "extra": ["II", "NADPH"]}
+    ] },
+    { "id": "l3", "title": "Building the sugar", "src": "L8 slides 45-56", "items": [
+      {"t": "learn", "h": "The Calvin cycle", "b": "The second half happens in the <b>stroma</b>. It does not need light directly. It <b>uses up</b> the ATP and NADPH and builds sugar from CO₂."},
+      {"t": "sort", "q": "Light reactions or Calvin cycle?", "bins": ["Light reactions", "Calvin cycle"], "items": [["In the thylakoids", 0], ["In the stroma", 1], ["Makes ATP and NADPH", 0], ["Uses up ATP and NADPH", 1], ["Releases oxygen", 0], ["Takes in CO₂", 1]]},
+      {"t": "learn", "h": "Three phases", "pts": [["Fixation", "the enzyme <b>RuBisCO</b> joins CO₂ to RuBP, a 5-carbon molecule."], ["Reduction", "ATP and NADPH help to make G3P, a small sugar."], ["Regeneration", "most of the G3P is turned back into RuBP."]]},
+      {"t": "order", "q": "Put the Calvin cycle in order.", "items": ["RuBisCO joins CO₂ to RuBP", "G3P is made with ATP and NADPH", "RuBP is made again"], "why": "One G3P leaves the cycle to become glucose and other compounds."},
+      {"t": "learn", "h": "RuBisCO's weak spot", "b": "RuBisCO can also grab <b>O₂</b> instead of CO₂. This is <b>photorespiration</b>. It happens when the leaf has little CO₂ and much O₂. It costs the plant energy."},
+      {"t": "pick", "q": "When does photorespiration happen most?", "a": "When CO₂ is low and O₂ is high", "w": ["When CO₂ is high and O₂ is low", "When the leaf has no RuBisCO at all", "When the plant has too much water"], "why": "Then RuBisCO grabs O₂ more often."}
+    ] },
+    { "id": "l4", "title": "Tricks for hot, dry places", "src": "L8 slides 52-61", "items": [
+      {"t": "learn", "h": "The problem with heat", "b": "Leaves have tiny pores called <b>stomata</b>. In hot, dry weather the plant closes them to save water. Then no fresh CO₂ comes in, O₂ builds up, and photorespiration starts."},
+      {"t": "order", "q": "What happens on a hot, dry day?", "items": ["The leaf loses too much water", "The stomata close", "CO₂ in the leaf runs low", "RuBisCO grabs O₂ instead"]},
+      {"t": "learn", "h": "Three kinds of plants", "pts": [["C3", "the usual way, with no separation. The first product has 3 carbons."], ["C4", "catches CO₂ in one kind of cell and uses it in another. Separated by <b>place</b>."], ["CAM", "catches CO₂ at night and uses it by day. Separated by <b>time</b>."]]},
+      {"t": "match", "q": "Match the plant type with its trick.", "pairs": [["C3", "No separation at all"], ["C4", "Separated by place"], ["CAM", "Separated by time"]]},
+      {"t": "learn", "h": "Who does what?", "pts": [["C3", "usually plants of mild climates."], ["C4", "hot, dry places: maize and sugar cane."], ["CAM", "succulents, fleshy plants that store water. Their stomata open at night."]]},
+      {"t": "sort", "q": "C3, C4 or CAM?", "bins": ["C3", "C4", "CAM"], "items": [["Maize", 1], ["Stomata open at night", 2], ["Usual in mild climates", 0], ["Sugar cane", 1], ["Succulents", 2], ["First product has 3 carbons", 0]], "why": "C4 and CAM both avoid photorespiration."}
+    ] },
+    { "id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "label", "q": "Where does it happen? Tap the place.", "art": "chloro", "spots": [["Light reactions", 49.4, 51], ["Calvin cycle", 49.4, 79]]},
+      {"t": "type", "q": "Which substance is split to give the oxygen that plants release?", "a": "Water", "alt": ["H2O", "H₂O"], "why": "Splitting water by light is photolysis."},
+      {"t": "sort", "q": "Which half makes it?", "bins": ["Light reactions", "Calvin cycle"], "items": [["ATP", 0], ["Small sugar G3P", 1], ["NADPH", 0], ["Oxygen", 0], ["New RuBP", 1]]},
+      {"t": "type", "q": "Which enzyme joins CO₂ to RuBP?", "a": "RuBisCO", "alt": ["rubisco"], "why": "It can also grab O₂ by mistake."},
+      {"t": "fill", "q": "Non-cyclic flow makes ATP and {NADPH}. Cyclic flow makes only {ATP}.", "extra": ["sugar"]},
+      {"t": "type", "q": "In which part of the chloroplast does the Calvin cycle run?", "a": "Stroma", "why": "It is the fluid around the thylakoids."},
+      {"t": "match", "q": "Match them.", "pairs": [["Photosystem II", "P680"], ["Photosystem I", "P700"], ["C4 plants", "Maize"], ["CAM plants", "Succulents"]]},
+      {"t": "type", "q": "RuBisCO takes O₂ instead of CO₂. What is this called?", "a": "Photorespiration", "alt": ["photo respiration", "photo-respiration"]}
+    ] }
+  ]
+}

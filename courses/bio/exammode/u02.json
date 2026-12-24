@@ -1,0 +1,55 @@
+{
+ "id": "u02",
+ "title": "Traffic and power in the cell",
+ "big": "Proteins travel with address labels and in small bubbles. Mitochondria and chloroplasts, once bacteria, make the fuel ATP.",
+ "words": {
+  "action": "Something that is done.",
+  "fuel": "Something that gives energy.",
+  "grabbed": "Took hold of quickly.",
+  "swallows": "Takes in whole, like food.",
+  "tunnel": "A narrow way through something."
+ },
+ "art": {
+  "mito": "<svg viewBox='0 0 320 180' xmlns='http://www.w3.org/2000/svg'><ellipse cx='160' cy='90' rx='150' ry='84' fill='var(--card)' stroke='var(--ink)' stroke-width='3'/><path d='M30 90 A130 66 0 0 1 73 41 L73 98 Q80 110 87 98 L87 35.4 A130 66 0 0 1 123 26.700000000000003 L123 98 Q130 110 137 98 L137 25 A130 66 0 0 1 173 24.299999999999997 L173 98 Q180 110 187 98 L187 25.400000000000006 A130 66 0 0 1 223 32.3 L223 98 Q230 110 237 98 L237 36.8 A130 66 0 0 1 290 90 A130 66 0 0 1 212 150.5 L212 84 Q205 72 198 84 L198 153.1 A130 66 0 0 1 162 156 L162 84 Q155 72 148 84 L148 155.7 A130 66 0 0 1 112 151.3 L112 84 Q105 72 98 84 L98 148 A130 66 0 0 1 30 90 Z' fill='var(--acc-soft)' stroke='var(--acc)' stroke-width='3' stroke-linejoin='round'/></svg>"
+ },
+ "lessons": [
+  {"id":"l1","title":"Swallowed bacteria","src":"L5 slides 3-5; L4 slides 26-28", "items": [
+   {"t":"learn","h":"An old story","b":"The <b>endosymbiont hypothesis</b>: long ago, a cell swallowed bacteria and did not digest them. They stayed and became organelles.","pts":[["Mitochondrion","from a bacterium that breathes oxygen"],["Chloroplast","from a bacterium that lives on light, taken in later"]]},
+   {"t":"order","q":"How did the cell get its organelles? Put it in order.","items":["A cell swallows an oxygen-breathing bacterium","That bacterium becomes the mitochondrion","The cell also swallows a bacterium that lives on light","This second bacterium becomes the chloroplast"],"why":"Chloroplasts came later, into cells that already had mitochondria."},
+   {"t":"learn","h":"The clues","b":"Mitochondria and chloroplasts still look like bacteria. They have <b>their own DNA and ribosomes</b> and <b>two membranes</b>. New ones come only from <b>division</b>. The cell cannot build them from nothing."},
+   {"t":"lie","q":"Which statement about mitochondria and chloroplasts is false?","true":["They have their own DNA and ribosomes","They have two membranes"],"lie":"The cell builds new ones from nothing","why":"New mitochondria and chloroplasts come only from the division of old ones."}
+  ]},
+  {"id":"l2","title":"Proteins find their way","src":"L5 slides 8-15", "items": [
+   {"t":"learn","h":"Three ways to travel","b":"A new protein carries a <b>sorting signal</b>, like an address. It travels in one of three ways:","pts":[["Gated transport","through the pores of the nucleus"],["Transmembrane transport","through a membrane, by a translocator (protein tunnel)"],["Vesicular transport","packed in small bubbles, the vesicles"]]},
+   {"t":"match","q":"How do proteins travel? Match.","pairs":[["Gated transport","Pores of the nucleus"],["Transmembrane transport","A protein tunnel in a membrane"],["Vesicular transport","Small bubbles"]]},
+   {"t":"learn","h":"Into the ER","b":"1. The ribosome makes the <b>signal sequence</b> first. 2. A particle called <b>SRP</b> grabs it. 3. SRP docks on the rough ER. 4. The protein goes through the translocator. 5. <b>Signal peptidase</b> cuts the signal off."},
+   {"t":"order","q":"How does a protein get into the ER?","items":["The signal sequence comes out of the ribosome","SRP grabs the signal","SRP docks on the rough ER","The protein goes through the translocator","The signal is cut off"]},
+   {"t":"fill","q":"The signal is grabbed by {SRP}, and later it is cut off by {signal peptidase}.","extra":["the translocator","the nucleus"]}
+  ]},
+  {"id":"l3","title":"Bubbles in and out","src":"L5 slides 19, 22-24, 28-31", "items": [
+   {"t":"learn","h":"In or out","b":"Vesicles also carry things over the cell's edge. Taking in is called <b>endocytosis</b>.","pts":[["Exocytosis","sends things out of the cell"],["Phagocytosis","takes in large particles, such as microbes"],["Pinocytosis","takes in liquids"]]},
+   {"t":"match","q":"Match the word and the action.","pairs":[["Exocytosis","Things leave the cell"],["Phagocytosis","Large particles come in"],["Pinocytosis","Liquids come in"]]},
+   {"t":"learn","h":"The way out","b":"A protein goes from the ER to the Golgi in <b>COP II</b> vesicles. It enters at the <b>cis</b> face and leaves at the <b>trans</b> face. A secretory vesicle takes it out. <b>COP I</b> vesicles carry things back to the ER."},
+   {"t":"order","q":"Follow the protein out of the cell.","items":["Rough ER","COP II vesicle","Cis face of the Golgi","Trans face of the Golgi","Secretory vesicle","Outside the cell"]},
+   {"t":"learn","h":"Two small bags, two jobs","b":"Both hold enzymes, but different ones.","pts":[["Lysosome","about 40 digesting enzymes, acidic inside (pH 4.5 to 5)"],["Peroxisome","one membrane, no DNA, its enzyme catalase uses hydrogen peroxide"]]},
+   {"t":"sort","q":"Lysosome or peroxisome?","bins":["Lysosome","Peroxisome"],"items":[["pH 4.5 to 5",0],["Catalase",1],["About 40 digesting enzymes",0],["Uses hydrogen peroxide",1]]}
+  ]},
+  {"id":"l4","title":"How ATP is made","src":"L5 slides 34-49", "items": [
+   {"t":"learn","h":"Two steps to ATP","b":"This is called <b>chemiosmotic coupling</b>.","pts":[["Step 1","electrons give away energy. It pumps H⁺ ions across a membrane, so they pile up"],["Step 2","H⁺ flows back through <b>ATP synthase</b>, a tiny turbine that makes ATP"]]},
+   {"t":"order","q":"Put ATP making in order.","items":["Electrons give away energy","H⁺ is pumped across the membrane","H⁺ flows back through ATP synthase","ATP is made"],"why":"The H⁺ gradient is the power source."},
+   {"t":"learn","h":"Inside a mitochondrion","b":"It has two membranes.","pts":[["Outer membrane","smooth, on the outside"],["Cristae","deep folds of the inner membrane. ATP synthase sits here"],["Matrix","the inner space, with its own DNA"]]},
+   {"t":"label","q":"Find the parts of the mitochondrion.","art":"mito","spots":[["Outer membrane",73.4,90.4],["Cristae",40.6,50],["Matrix",81.9,50]]},
+   {"t":"learn","h":"The green partner","b":"Both organelles make ATP with H⁺, but the start and the end differ.","pts":[["Mitochondrion","burns food. Electrons end on oxygen and make water"],["Chloroplast","uses light. Electrons come from water. The work happens in thylakoids (flat bags) in the stroma (inner space)"]]},
+   {"t":"sort","q":"Mitochondrion or chloroplast?","bins":["Mitochondrion","Chloroplast"],"items":[["Burns food",0],["Uses light",1],["Cristae",0],["Thylakoids",1],["Electrons end on oxygen",0],["Electrons come from water",1],["Matrix",0],["Stroma",1]]}
+  ]},
+  {"id":"check","title":"Unit check","check":true, "items": [
+   {"t":"fill","q":"{COP II} vesicles go from the ER to the Golgi. {COP I} vesicles go back. Proteins enter the Golgi at the {cis} face.","extra":["trans","SRP"]},
+   {"t":"type","q":"What are the folds of the inner mitochondrial membrane called?","a":"cristae","alt":["crista"],"hint":"Starts with C."},
+   {"t":"sort","q":"Which organelle does it belong to?","bins":["Lysosome","Peroxisome","Mitochondrion"],"items":[["Catalase",1],["Matrix",2],["pH 4.5 to 5",0],["Own DNA",2],["About 40 digesting enzymes",0],["Uses hydrogen peroxide",1]]},
+   {"t":"type","q":"Which enzyme works like a turbine when H⁺ flows through it?","a":"ATP synthase","alt":["synthase","ATP-synthase","ATPsynthase"],"hint":"Two words. The first is the fuel it makes."},
+   {"t":"lie","q":"Which statement about cell organelles is false?","true":["Mitochondria come from an oxygen-breathing bacterium","Chloroplasts have their own DNA"],"lie":"Mitochondria are built from nothing by the cell","why":"New mitochondria come only from division."},
+   {"t":"match","q":"Match the word and its role.","pairs":[["SRP","Grabs the signal and docks on the rough ER"],["Signal peptidase","Cuts off the signal"],["Nuclear pore","Way in and out of the nucleus"],["Thylakoid","Flat bag in a chloroplast"]]},
+   {"t":"type","q":"What is the uptake of liquids by a cell called?","a":"pinocytosis","hint":"Starts with P."}
+  ]}
+ ]
+}
