@@ -25,5 +25,141 @@
   "u16.json",
   "u17.json",
   "u18.json"
- ]
+ ],
+ "fast": {
+  "password": "exam",
+  "note": "The teacher: the exam is based only on the lectures. This path takes the main ideas of all 12.",
+  "chapters": [
+   {
+    "id": "cell",
+    "title": "The cell",
+    "steps": [
+     ["u01-l1", "What every living thing is made of"],
+     ["u01-l2", "Name the parts and their jobs"],
+     ["u01-l4", "How things get in and out"],
+     ["u02-l3", "How a protein leaves the cell"]
+    ]
+   },
+   {
+    "id": "dna",
+    "title": "DNA and proteins",
+    "steps": [
+     ["u03-l1", "What DNA is made of"],
+     ["u03-l2", "DNA and RNA side by side"],
+     ["u03-l3", "How DNA is packed"],
+     ["u04-l1", "How DNA is copied"],
+     ["u04-l2", "How the message is written"],
+     ["u04-l3", "How the code is read"],
+     ["u04-l4", "How the protein is built"]
+    ]
+   },
+   {
+    "id": "div",
+    "title": "Dividing cells and viruses",
+    "steps": [
+     ["u05-l1", "The four phases"],
+     ["u05-l2", "Two equal cells"],
+     ["u05-l4", "Four cells with half the chromosomes"],
+     ["u06-l1", "Why a virus is not a cell"],
+     ["u06-l3", "The six steps in order"]
+    ]
+   },
+   {
+    "id": "energy",
+    "title": "Energy and light",
+    "steps": [
+     ["u07-l1", "The words you need for the next three"],
+     ["u07-l2", "The first step without oxygen"],
+     ["u07-l3", "The four steps of respiration"],
+     ["u07-l4", "Where most ATP comes from"],
+     ["u08-l1", "The equation and the chloroplast"],
+     ["u08-l2", "The light part"],
+     ["u08-l3", "The sugar part"]
+    ]
+   },
+   {
+    "id": "body",
+    "title": "Plants and animals",
+    "steps": [
+     ["u09-l1", "How water and sugar move"],
+     ["u09-l2", "What a plant needs from the soil"],
+     ["u09-l3", "Which hormone does what"],
+     ["u10-l1", "From cells to tissues to a body"],
+     ["u10-l3", "Lecture 10 asks for construction and function, not chemistry", 1],
+     ["u10-l4", "Lecture 10 asks for construction and function, not chemistry", 1],
+     ["u17-l2", "The slide is called Important note!!!", 1]
+    ]
+   },
+   {
+    "id": "evo",
+    "title": "Names and evolution",
+    "steps": [
+     ["u11-l1", "The seven levels"],
+     ["u11-l2", "How a family tree works"],
+     ["u11-l3", "How to write a species name"],
+     ["u12-l1", "Who said what"],
+     ["u12-l2", "How selection works"],
+     ["u12-l4", "New species and mass extinctions"]
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "id": "final",
+    "title": "Biology exam",
+    "n": 24,
+    "pass": 60,
+    "units": ["u01", "u02", "u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12"],
+    "kinds": ["pick", "pair", "odd", "lie", "next"],
+    "real": "The real exam has 24 questions. The pass mark, the time and the kind of question are not published, so 60% is our own target."
+   }
+  ],
+  "memo": [
+   {
+    "id": "prot",
+    "title": "DNA to protein",
+    "from": ["u04-l1-3", "u04-l1-1", "u04-l2-3", "u04-l4-3", "u03-l2-3", "u03-l2-5"]
+   },
+   {
+    "id": "cell",
+    "title": "Organelles and traffic",
+    "from": ["u01-l2-3", "u01-l3-3", "u02-l3-3", "u02-l3-1"]
+   },
+   {
+    "id": "div",
+    "title": "Cell division",
+    "from": ["u05-l1-1", "u05-l2-3", "u05-l2-1", "u05-l1-3", "u05-l4-7", "u05-l4-5"]
+   },
+   {
+    "id": "vir",
+    "title": "Viruses",
+    "from": ["u06-l3-3", "u06-l3-1", "u06-l3-5", "u06-l2-3"]
+   },
+   {
+    "id": "en",
+    "title": "Energy and light",
+    "from": ["u07-l3-1", "u07-l4-1", "u07-l1-5", "u08-l2-5", "u08-l4-3", "u08-check-6"]
+   },
+   {
+    "id": "plant",
+    "title": "Plant hormones",
+    "from": ["u09-l3-1", "u09-l3-5"]
+   },
+   {
+    "id": "anim",
+    "title": "Animals",
+    "from": ["u10-l1-1", "u10-l1-3", "u10-l1-5", "u10-l3-1", "u10-l4-5", "u10-l4-7"]
+   },
+   {
+    "id": "name",
+    "title": "Names and ranks",
+    "from": ["u11-l1-3", "u11-l1-1", "u11-l4-5", "u11-check-2"]
+   },
+   {
+    "id": "evo",
+    "title": "Evolution: dates and causes",
+    "from": ["u12-l1-3", "u12-check-1", "u12-l3-1", "u12-l4-5"]
+   }
+  ]
+ }
 }
