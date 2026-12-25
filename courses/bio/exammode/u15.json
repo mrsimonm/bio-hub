@@ -1,0 +1,73 @@
+{
+  "id": "u15",
+  "title": "Closer look: membranes and energy",
+  "big": "The details behind big ideas 1, 5 and 7: what crosses a membrane, how the cycle is controlled, and the chain that makes ATP.",
+  "words": {
+    "antiport": "A kind of coupled transport through a membrane.",
+    "apoptosis": "A possible end for a badly damaged cell.",
+    "failed": "Did not work.",
+    "frequent": "Found often.",
+    "licence": "A permission to do something.",
+    "sodium": "A chemical element. Its ion is written Na⁺.",
+    "steroid": "A kind of lipid with rings of carbon atoms.",
+    "uniport": "A kind of transport through a membrane protein."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "What a membrane is made of", "src": "L4 slides 38-46", "items": [
+      {"t": "learn", "h": "Three membrane lipids", "pts": [["Phospholipids", "the most common. A phosphate head and two tails."], ["Glycolipids", "have sugars attached."], ["Cholesterol", "frequent in eukaryotic cells."]]},
+      {"t": "match", "q": "Match the lipid.", "pairs": [["Phospholipid", "Most common, phosphate head"], ["Glycolipid", "Carries sugar"], ["Cholesterol", "Frequent in eukaryotic cells"]]},
+      {"t": "learn", "h": "Two different sides", "b": "A phospholipid is <b>amphiphilic</b>: one end loves water, the other fears it. The two layers of the membrane are <b>not the same</b> (asymmetric). Glycolipids sit only on the side away from the cytosol."},
+      {"t": "lie", "q": "Which one is false?", "true": ["Phospholipids have a water-loving end", "The two layers have different lipids"], "lie": "Glycolipids face the cytosol", "why": "They sit on the side away from the cytosol."},
+      {"t": "learn", "h": "Who gets through alone?", "b": "The middle of the membrane is hydrophobic.", "pts": [["Pass freely", "O₂, CO₂, N₂, steroid hormones."], ["Hardly", "large polar molecules such as glucose."], ["Not at all", "ions such as Na⁺, K⁺, Cl⁻."]]},
+      {"t": "sort", "q": "Can it pass without help?", "bins": ["Passes freely", "Needs help"], "items": [["O₂", 0], ["Na⁺", 1], ["CO₂", 0], ["Glucose", 1], ["Steroid hormone", 0], ["Cl⁻", 1]], "why": "Hydrophobic molecules pass. Charge blocks the way."}
+    ] },
+    {"id": "l2", "title": "Channels, carriers, pumps", "src": "L4 slides 47-56", "items": [
+      {"t": "learn", "h": "Two kinds of helper", "pts": [["Channel", "an open pore. Fast, picks by size and charge. Always passive."], ["Carrier (transporter)", "binds the molecule, changes shape and lets it go. Passive or active."]]},
+      {"t": "sort", "q": "Channel or carrier?", "bins": ["Channel", "Carrier"], "items": [["A pore", 0], ["Changes shape", 1], ["Only passive", 0], ["Can work actively", 1], ["Binds its molecule", 1], ["Very fast for ions", 0]]},
+      {"t": "learn", "h": "Together or apart", "pts": [["Uniport", "one substance."], ["Symport", "two substances, same direction."], ["Antiport", "two substances, opposite directions."]]},
+      {"t": "match", "q": "Match the word.", "pairs": [["Uniport", "One substance"], ["Symport", "Two, same direction"], ["Antiport", "Two, opposite directions"]]},
+      {"t": "learn", "h": "Glucose crosses the gut", "b": "1. Glucose enters the gut cell together with Na⁺ (<b>symport</b>).<br>2. It leaves on the other side by passive <b>uniport</b>.<br>3. The Na⁺/K⁺ pump keeps Na⁺ low inside."},
+      {"t": "pick", "q": "What pulls glucose into the gut cell?", "a": "The sodium gradient", "w": ["The light from outside", "The calcium pump", "The cell wall"], "why": "Na⁺ flows in and takes glucose with it."},
+      {"t": "learn", "h": "Pumps that use ATP", "pts": [["P-type", "ion pumps, such as the Na⁺/K⁺ pump."], ["V-type", "pump H⁺ into organelles."], ["ABC transporters", "pump small molecules."]]},
+      {"t": "match", "q": "Match the pump.", "pairs": [["P-type", "Na⁺, K⁺, Ca²⁺"], ["V-type", "H⁺ into organelles"], ["ABC transporter", "Small molecules"]], "why": "F-type is the reverse: H⁺ flows through and ATP is made."}
+    ] },
+    {"id": "l3", "title": "Control of the cell cycle", "src": "L6 (updated) slides 6-27", "items": [
+      {"t": "learn", "h": "Four cyclins", "b": "You know S-cyclins and M-cyclins. Two more work in G1.", "pts": [["G1-cyclins", "help the G1/S-cyclins."], ["G1/S-cyclins", "start the cycle at the Start point. Their level falls in S phase."]]},
+      {"t": "order", "q": "Which cyclin works first?", "items": ["G1-cyclins", "G1/S-cyclins", "S-cyclins", "M-cyclins"], "why": "The names follow the order of the phases."},
+      {"t": "learn", "h": "Copy only once", "b": "Each origin may be used once per cycle. In <b>G1</b> an inactive helicase is loaded: this is the licence. In <b>S</b> phase it is switched on and then removed. So the same origin cannot start again."},
+      {"t": "fill", "q": "The origin gets its licence in {G1} and is used in {S} phase.", "extra": ["M", "G0"], "why": "That way DNA is copied only once."},
+      {"t": "learn", "h": "Two protein rings", "pts": [["Cohesin", "holds sister chromatids together."], ["Condensin", "makes chromosomes short and thick in prophase."]]},
+      {"t": "sort", "q": "Cohesin or condensin?", "bins": ["Cohesin", "Condensin"], "items": [["Holds sisters together", 0], ["Makes chromosomes thick", 1], ["Cut in anaphase", 0], ["Works in prophase to pack DNA", 1]]},
+      {"t": "learn", "h": "If the check fails", "b": "If the spindle checkpoint fails, a cell can get one chromosome too many or too few: <b>aneuploidy</b>. A cell with bad damage can stop for ever (<b>senescence</b>) or destroy itself (<b>apoptosis</b>)."},
+      {"t": "match", "q": "Match them.", "pairs": [["Failed spindle checkpoint", "Aneuploidy"], ["Stops dividing for ever", "Senescence"], ["Cell destroys itself", "Apoptosis"]]}
+    ] },
+    {"id": "l4", "title": "The chain, step by step", "src": "L7 (updated) slides 9-10, 34-41", "items": [
+      {"t": "learn", "h": "Hydrogen helps you see it", "pts": [["Gains hydrogen", "hydrogenation = <b>reduction</b>, more C–H bonds."], ["Loses hydrogen", "dehydrogenation = <b>oxidation</b>, fewer C–H bonds."]]},
+      {"t": "sort", "q": "Oxidation or reduction?", "bins": ["Oxidation", "Reduction"], "items": [["Loses electrons", 0], ["Gains hydrogen", 1], ["Dehydrogenation", 0], ["Gains electrons", 1], ["Fewer C–H bonds", 0]]},
+      {"t": "learn", "h": "One turn of the cycle", "b": "Acetyl-CoA (2C) joins <b>oxaloacetate</b> (4C) and makes citric acid (6C). One turn gives <b>3 NADH, 1 FADH₂, 1 GTP</b> and 2 CO₂. At the end oxaloacetate is made again."},
+      {"t": "fill", "q": "One turn gives {3} NADH, {1} FADH₂ and {2} CO₂.", "extra": ["30", "12"]},
+      {"t": "learn", "h": "Three complexes, two taxis", "b": "Electrons go from complex to complex. Small carriers bring them.", "pts": [["Complexes", "NADH dehydrogenase, cytochrome c reductase, cytochrome c oxidase."], ["Carriers", "ubiquinone, then cytochrome c."]]},
+      {"t": "order", "q": "Follow the electrons.", "items": ["NADH dehydrogenase", "Ubiquinone", "Cytochrome c reductase", "Cytochrome c", "Cytochrome c oxidase", "Oxygen"], "why": "All three complexes pump H⁺."},
+      {"t": "learn", "h": "Making water", "b": "The last complex, <b>cytochrome c oxidase</b>, gives the electrons to oxygen. One O₂ needs <b>4 electrons and 4 H⁺</b> to become water."},
+      {"t": "pick", "q": "What does one O₂ need to become water?", "a": "4 electrons and 4 H⁺", "w": ["1 electron and 1 H⁺", "2 electrons and 6 H⁺", "30 electrons and 2 H⁺"]}
+    ] },
+    {"id": "l5", "title": "Two power stations compared", "src": "L5 slides 32-49", "items": [
+      {"t": "learn", "h": "Two forces, one push", "b": "H⁺ outside the matrix gives two gradients.", "pts": [["pH gradient", "the matrix has the higher pH, close to 8."], ["Voltage", "the matrix side is negative."], ["Together", "they are the <b>proton-motive force</b>, which drives ATP synthase."]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["The matrix has the higher pH", "The matrix side is negative"], "lie": "H⁺ is pumped into the matrix", "why": "H⁺ is pumped out of the matrix. That is why its pH is high."},
+      {"t": "learn", "h": "Where does H⁺ pile up?", "pts": [["Mitochondrion", "in the space outside the matrix. Small pH difference. ATP is made in the matrix."], ["Chloroplast", "inside the thylakoids. Large pH difference. ATP is made in the stroma."]]},
+      {"t": "sort", "q": "Mitochondrion or chloroplast?", "bins": ["Mitochondrion", "Chloroplast"], "items": [["H⁺ piles up in thylakoids", 1], ["ATP made in the matrix", 0], ["Large pH difference", 1], ["Inner membrane has cristae", 0], ["ATP made in the stroma", 1]]},
+      {"t": "learn", "h": "Order costs energy", "b": "The <b>second law of thermodynamics</b>: things drift towards disorder (<b>entropy</b>). Living cells stay ordered only because they keep taking in energy from food or light. With mitochondria a cell makes ATP about 15 times better than without."},
+      {"t": "fill", "q": "Without energy, systems move towards more {entropy}. Living things keep order by using {energy}.", "extra": ["cholesterol", "RNA"]}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "Two substances are carried in the same direction. What is this called?", "a": "Symport", "why": "Antiport goes in opposite directions."},
+      {"t": "sort", "q": "Can it pass a membrane without help?", "bins": ["Passes freely", "Needs help"], "items": [["CO₂", 0], ["K⁺", 1], ["O₂", 0], ["Glucose", 1]]},
+      {"t": "type", "q": "Which protein makes chromosomes short and thick in prophase?", "a": "Condensin", "why": "Cohesin holds the sisters together."},
+      {"t": "order", "q": "Follow the electrons.", "items": ["NADH dehydrogenase", "Ubiquinone", "Cytochrome c reductase", "Cytochrome c", "Cytochrome c oxidase"]},
+      {"t": "type", "q": "Which 4-carbon molecule takes up acetyl-CoA?", "a": "Oxaloacetate", "alt": ["oxalacetate", "oxaloacetic acid"], "why": "Together they make citric acid."},
+      {"t": "match", "q": "Match them.", "pairs": [["Hydrogenation", "Reduction"], ["Dehydrogenation", "Oxidation"], ["Failed spindle checkpoint", "Aneuploidy"], ["V-type pump", "H⁺ into organelles"]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["A channel works only passively", "A carrier changes its shape"], "lie": "Glycolipids face the cytosol", "why": "They sit on the outer side."}
+    ] }
+  ]
+}

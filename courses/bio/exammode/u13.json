@@ -1,0 +1,57 @@
+{
+  "id": "u13",
+  "title": "Closer look: chromosomes, DNA, viruses",
+  "big": "The details behind big ideas 3, 4 and 6: shapes of chromosomes, how they break, and how viruses are sorted.",
+  "words": {
+    "aminoacyl": "Part of an enzyme name. It refers to the building blocks of proteins.",
+    "arms": "The two parts of a chromosome on either side of its narrow point.",
+    "hugely": "By a very large amount.",
+    "meta": "A word part. In chromosome shapes it means middle.",
+    "mistakes": "Things that go wrong.",
+    "telo": "A word part that means end."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "Shapes and numbers", "src": "L1 slides 6-12", "items": [
+      {"t": "learn", "h": "Where is the centromere?", "b": "The <b>centromere</b> is the narrow point of a chromosome. Its place gives the shape.", "pts": [["Metacentric", "in the middle, two equal arms."], ["Submetacentric", "a bit off the middle."], ["Acrocentric, telocentric", "near one end, or right at the end."]]},
+      {"t": "order", "q": "Move the centromere from the middle to the end.", "items": ["Metacentric", "Submetacentric", "Acrocentric", "Telocentric"], "why": "Meta means middle, telo means end."},
+      {"t": "learn", "h": "n or x?", "pts": [["n, haploid number", "the chromosomes in a gamete."], ["x, monoploid number", "the chromosomes in one single basic set."], ["Example", "2n = 4x = 20 means four sets of 5. So x is 5, but n is 10."]]},
+      {"t": "fill", "q": "In a plant with 2n = 4x = 20, the haploid number n is {10} and the monoploid number x is {5}.", "extra": ["20", "4"], "why": "20 divided by 2 is n. 20 divided by 4 sets is x."},
+      {"t": "learn", "h": "Records", "b": "The number of chromosomes says little about the organism.", "pts": [["Lowest number shown", "the plant Haplopappus gracilis, 2n = 4."], ["Very high", "the fern Ophioglossum reticulatum, more than 1200."], ["First seen", "in plant cells by Nägeli in 1842."]]},
+      {"t": "match", "q": "Match them.", "pairs": [["Haplopappus gracilis", "2n = 4"], ["Ophioglossum reticulatum", "More than 1200"], ["Nägeli, 1842", "First saw chromosomes in plants"]]}
+    ] },
+    {"id": "l2", "title": "When chromosomes break", "src": "L1 slides 13-16", "items": [
+      {"t": "learn", "h": "One chromosome changes", "b": "Three mutations happen inside a single chromosome.", "pts": [["Deletion", "a piece is lost."], ["Duplication", "a piece is there twice."], ["Inversion", "a piece is turned around."]]},
+      {"t": "match", "q": "What happened to the piece?", "pairs": [["Deletion", "It is lost"], ["Duplication", "It is there twice"], ["Inversion", "It is turned around"]]},
+      {"t": "learn", "h": "Two chromosomes change", "b": "Two mutations need a second chromosome.", "pts": [["Insertion", "a piece of one chromosome is put into another."], ["Translocation", "pieces move between two chromosomes."]]},
+      {"t": "sort", "q": "How many chromosomes take part?", "bins": ["One", "Two"], "items": [["Deletion", 0], ["Translocation", 1], ["Inversion", 0], ["Insertion", 1], ["Duplication", 0]]},
+      {"t": "learn", "h": "Weighing DNA", "b": "DNA amount is given in base pairs or in picograms (pg). <b>1 pg is 978 million base pairs</b> (Mbp).", "pts": [["Tiny genome", "Genlisea aurea, 0.065 pg."], ["Giant genome", "Paris japonica, 152.23 pg."]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["1 pg of DNA is 978 million base pairs", "Paris japonica has a giant genome"], "lie": "All plants have about the same amount of DNA", "why": "Plants differ hugely, from 0.065 pg to more than 152 pg."}
+    ] },
+    {"id": "l3", "title": "Copying and reading, closer", "src": "L2 slides 3-9, 24-32", "items": [
+      {"t": "learn", "h": "Bubbles on the DNA", "b": "Copying starts at an <b>origin</b>. Two forks move away in both directions and form a <b>replication bubble</b>. A eukaryotic chromosome has <b>many</b> origins, so it is copied in many places at once."},
+      {"t": "fill", "q": "At each origin {two} replication forks move apart and form a replication {bubble}.", "extra": ["one", "primer"]},
+      {"t": "learn", "h": "Checking for mistakes", "b": "DNA polymerase makes less than one mistake in 10⁷ (ten million) letters. Some polymerases also do <b>proofreading</b>: they remove a wrong letter and correct it."},
+      {"t": "pick", "q": "What is proofreading?", "a": "Removing a wrong nucleotide", "w": ["Reading a gene into RNA", "Cutting out the introns", "Opening the double helix"], "why": "It keeps the number of mistakes very low."},
+      {"t": "learn", "h": "Loading the tRNA", "b": "The enzyme <b>aminoacyl tRNA synthetase</b> joins an amino acid to its tRNA. This uses ATP. The genetic code has <b>64</b> codons for 20 standard amino acids."},
+      {"t": "match", "q": "Match the numbers and helpers.", "pairs": [["64", "Codons in the genetic code"], ["20", "Standard amino acids"], ["Aminoacyl tRNA synthetase", "Joins an amino acid to its tRNA"], ["Proofreading", "Corrects a wrong letter"]]}
+    ] },
+    {"id": "l4", "title": "Sorting the viruses", "src": "L3 slides 22-26, 38, 49-59", "items": [
+      {"t": "learn", "h": "Many kinds of genome", "b": "Cells always use double-stranded DNA. Viruses use much more: DNA or RNA, one strand (<b>ss</b>) or two strands (<b>ds</b>), and an RNA strand can be plus (+) or minus (−)."},
+      {"t": "lie", "q": "Which one is false?", "true": ["A virus can have a genome of RNA", "A virus can have DNA with one strand"], "lie": "Every virus has double-stranded DNA", "why": "Only some viruses do. Cells always do."},
+      {"t": "learn", "h": "Small and large genomes", "b": "To compare: Escherichia coli has about 4.6 million letters, a human 3.2 billion.", "pts": [["Circovirus", "about 1700 letters, only 2 genes."], ["Coronavirus", "about 30 000 letters."], ["Pandoravirus", "about 2.5 million letters. It is as big as 1 µm."]]},
+      {"t": "order", "q": "Put the genomes in order, smallest first.", "items": ["Circovirus", "Coronavirus", "Pandoravirus", "Escherichia coli", "Human"], "why": "The bacterium has about 4.6 million letters, a human 3.2 billion."},
+      {"t": "learn", "h": "Three ways in", "b": "A virus can enter the cell by:", "pts": [["Membrane fusion", "its envelope joins with the cell membrane."], ["Endocytosis", "the cell swallows it after it binds a receptor."], ["Membrane penetration", "it goes straight through the membrane."]]},
+      {"t": "sort", "q": "Getting in or getting out?", "bins": ["Getting in", "Getting out"], "items": [["Membrane fusion", 0], ["Budding", 1], ["Receptor-mediated endocytosis", 0], ["Cell lysis", 1], ["Exocytosis", 1], ["Membrane penetration", 0]], "why": "You met the ways out in big idea 6."}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "A piece of a chromosome is turned around. What is this mutation called?", "a": "Inversion"},
+      {"t": "sort", "q": "How many chromosomes take part?", "bins": ["One", "Two"], "items": [["Translocation", 1], ["Deletion", 0], ["Insertion", 1], ["Duplication", 0]]},
+      {"t": "type", "q": "A chromosome has its centromere in the middle. What is it called?", "a": "Metacentric", "alt": ["metacentric chromosome"], "why": "Two equal arms."},
+      {"t": "fill", "q": "1 {pg} of DNA is 978 million {base pairs}.", "extra": ["genes", "nm"]},
+      {"t": "type", "q": "How many codons does the genetic code have?", "a": "64", "alt": ["sixty-four", "sixty four"]},
+      {"t": "order", "q": "Smallest genome first.", "items": ["Circovirus", "Coronavirus", "Pandoravirus", "Escherichia coli"]},
+      {"t": "lie", "q": "Which one is false?", "true": ["Eukaryotic chromosomes have many origins", "Proofreading corrects wrong letters"], "lie": "A replication origin makes only one fork", "why": "Two forks move apart in both directions."}
+    ] }
+  ]
+}

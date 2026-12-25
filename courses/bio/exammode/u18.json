@@ -1,0 +1,65 @@
+{
+  "id": "u18",
+  "title": "Closer look: names and evolution",
+  "big": "The details behind big ideas 11 and 12: keys and codes, four ways to split a species, and the five extinctions.",
+  "words": {
+    "barrier": "Something that blocks the way.",
+    "chose": "Picked one out of several.",
+    "euphorbs": "A group of plants. Some have spines and thick stems.",
+    "gulls": "Birds that live near the sea.",
+    "pampanini": "A botanist, active in 1930.",
+    "parapatric": "One of four kinds of speciation.",
+    "peripatric": "One of four kinds of speciation.",
+    "sympatric": "One of four kinds of speciation."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "Describing and finding", "src": "L11 slides 8-18", "items": [
+      {"t": "learn", "h": "Character and state", "pts": [["Character", "a feature, such as body colour."], ["Character state", "the form of that feature, such as orange or black."]]},
+      {"t": "sort", "q": "Character or character state?", "bins": ["Character", "Character state"], "items": [["Body colour", 0], ["Orange", 1], ["Flower colour", 0], ["White", 1], ["Black", 1]]},
+      {"t": "learn", "h": "Using a key", "b": "An identification <b>key</b> helps you find the species. Most text keys are <b>dichotomous</b>: at each step you choose between <b>two</b> options. There are also picture keys."},
+      {"t": "pick", "q": "What does dichotomous mean?", "a": "Two choices at each step", "w": ["One picture per species", "Two names per species", "Three groups per level"], "why": "You go on until one species is left."},
+      {"t": "learn", "h": "Two ways to look alike by accident", "b": "Homoplasy comes in two forms.", "pts": [["Convergence", "two groups get the same feature on their own. Cacti and euphorbs."], ["Reversal", "a feature goes back or is lost. Some beetles lost their eyes and colour."]]},
+      {"t": "sort", "q": "Convergence or reversal?", "bins": ["Convergence", "Reversal"], "items": [["Spines of cacti and euphorbs", 0], ["Beetles that lost their eyes", 1], ["Beetles that lost their colour", 1], ["Same shape, evolved twice", 0]]}
+    ] },
+    {"id": "l2", "title": "Rules for names", "src": "L11 slides 24-37", "items": [
+      {"t": "learn", "h": "Codes for everybody", "b": "Two drafts try to cover <b>all</b> organisms.", "pts": [["Biocode", "one set of words for botany, zoology and bacteria."], ["Phylocode", "names follow the family tree. Ranks are not needed."]]},
+      {"t": "sort", "q": "Which code?", "bins": ["Biocode", "Phylocode"], "items": [["Same words for all fields", 0], ["Names follow the tree", 1], ["Ranks are not needed", 1], ["Joins botany and zoology", 0]]},
+      {"t": "learn", "h": "Where can a name be published?", "pts": [["Always fine", "printed on paper."], ["CD-ROM", "only 1985 to 2013."], ["Online", "from 2013, and registered in <b>ZooBank</b>."]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["A printed paper is fine", "Online names go into ZooBank"], "lie": "A CD-ROM is accepted today", "why": "It counted only from 1985 to 2013."},
+      {"t": "learn", "h": "One letter is enough", "b": "<b>Laridae</b> (gulls) and <b>Larridae</b> (wasps) differ by one letter, so they are <b>not</b> homonyms. And one name may be used twice if one is a plant and the other an animal, like <b>Iris</b>."},
+      {"t": "sort", "q": "Is it allowed?", "bins": ["Allowed", "Not allowed"], "items": [["Iris the plant and Iris the insect", 0], ["Laridae and Larridae", 0], ["Two beetles with the same name", 1], ["Two gulls with the same name", 1]]},
+      {"t": "learn", "h": "A plant example", "b": "<b>Artemisia montana (Nakai) Pamp.</b> Nakai described it first in another genus. Pampanini moved it to Artemisia. In botany you write <b>both</b>. In zoology the second person is not written."},
+      {"t": "fill", "q": "In Artemisia montana (Nakai) Pamp., {Nakai} described the plant first and {Pampanini} moved it.", "extra": ["Linnaeus", "Darwin"]}
+    ] },
+    {"id": "l3", "title": "Ideas about evolution", "src": "L12 slides 4-8, 13, 21, 29", "items": [
+      {"t": "learn", "h": "Darwin was not alone", "pts": [["1838", "Darwin has the idea of natural selection."], ["1858", "he and <b>Alfred Russel Wallace</b> publish it together."], ["1859", "his famous book."]]},
+      {"t": "order", "q": "Put it in order.", "items": ["Voyage on HMS Beagle", "Idea of natural selection", "Paper with Wallace", "On the Origin of Species", "Laws of Mendel"]},
+      {"t": "learn", "h": "Beyond the modern synthesis", "pts": [["Evo-devo", "evolution changes how a body develops. <b>Hox genes</b> control this."], ["Epigenetics", "inheritance that is not in the DNA letters."], ["Memes", "culture that is passed on."]]},
+      {"t": "match", "q": "Match them.", "pairs": [["Evo-devo", "Hox genes"], ["Epigenetics", "Inherited, but not in DNA letters"], ["Memes", "Culture"]]},
+      {"t": "learn", "h": "The environment changes. Now what?", "b": "A population has three ways:", "pts": [["Migrate", "move to a better place."], ["Already be adapted", "some have the right alleles."], ["Die", "local extinction."]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["A population can move away", "Selection works on alleles that are already there"], "lie": "The environment makes the features a population needs", "why": "Mutations are random. The environment only selects."},
+      {"t": "learn", "h": "Made by people", "b": "Dogs come from wolves, but not by natural selection. People chose which animals had young. This is <b>domestication</b>."},
+      {"t": "pick", "q": "Who did the choosing when dogs were made?", "a": "People", "w": ["The climate", "Enemies of the wolf", "Pure chance"]}
+    ] },
+    {"id": "l4", "title": "Splits and ends", "src": "L12 slides 30-37", "items": [
+      {"t": "learn", "h": "Two ways with a new place", "pts": [["Allopatric", "a barrier cuts the population in two."], ["Peripatric", "a small group enters a new, isolated place."]]},
+      {"t": "sort", "q": "Allopatric or peripatric?", "bins": ["Allopatric", "Peripatric"], "items": [["A barrier forms", 0], ["A small group leaves", 1], ["A river cuts the area in two", 0], ["A few birds reach an island", 1]]},
+      {"t": "learn", "h": "Two ways without a barrier", "pts": [["Parapatric", "a group enters a new place next to the old one."], ["Sympatric", "a genetic change starts a new species in the same place."]]},
+      {"t": "match", "q": "Where does the new species form?", "pairs": [["Allopatric", "Behind a barrier"], ["Peripatric", "In an isolated new place"], ["Parapatric", "In a place next to it"], ["Sympatric", "In the same place"]], "why": "Sym means together."},
+      {"t": "learn", "h": "Five mass extinctions", "b": "They are named after the time they ended.<br>1. Ordovician<br>2. Devonian<br>3. Permian<br>4. Triassic<br>5. Cretaceous"},
+      {"t": "order", "q": "Oldest extinction first.", "items": ["Ordovician", "Devonian", "Permian", "Triassic", "Cretaceous"], "why": "The last one ended the dinosaurs."},
+      {"t": "learn", "h": "Radiation in a lake", "b": "Adaptive radiation also happened in the <b>cichlid fishes</b> of <b>Lake Tanganyika</b> in Africa. Similar body shapes evolved there several times: convergence again."},
+      {"t": "fill", "q": "Cichlid fishes in Lake {Tanganyika} show adaptive {radiation}.", "extra": ["Galápagos", "extinction"]}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "A new species forms in the same place as the old one. What kind of speciation is it?", "a": "Sympatric", "alt": ["sympatric speciation"]},
+      {"t": "order", "q": "Oldest extinction first.", "items": ["Ordovician", "Devonian", "Permian", "Triassic", "Cretaceous"]},
+      {"t": "type", "q": "Who published the idea of natural selection together with Darwin in 1858?", "a": "Wallace", "alt": ["Alfred Russel Wallace", "Alfred Wallace", "Russel Wallace"]},
+      {"t": "sort", "q": "Character or character state?", "bins": ["Character", "Character state"], "items": [["Body colour", 0], ["Black", 1], ["Number of legs", 0], ["Six legs", 1]]},
+      {"t": "type", "q": "Where must new animal names from online papers be registered?", "a": "ZooBank", "alt": ["zoo bank"]},
+      {"t": "match", "q": "Match them.", "pairs": [["Allopatric", "A barrier"], ["Hox genes", "Evo-devo"], ["Beetles that lost their eyes", "Reversal"], ["Cacti and euphorbs", "Convergence"]]},
+      {"t": "lie", "q": "Which one is false?", "true": ["A dichotomous key gives two choices", "Mutations are random"], "lie": "Dogs were made by natural selection", "why": "People chose which animals had young."}
+    ] }
+  ]
+}

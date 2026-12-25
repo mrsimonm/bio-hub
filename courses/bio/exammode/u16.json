@@ -1,0 +1,73 @@
+{
+  "id": "u16",
+  "title": "Closer look: plants",
+  "big": "The details behind big ideas 8 and 9: pigments, C4 and CAM step by step, roots, fungus partners and movements.",
+  "words": {
+    "apoplast": "One of the two roads for water and minerals in a root.",
+    "differently": "Not in the same way.",
+    "sensor": "Something that notices a signal.",
+    "symplast": "One of the two roads for water and minerals in a root.",
+    "unspecialised": "Not yet made for one special job.",
+    "warned": "Told about a danger."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "Light and the electron path", "src": "L8 slides 7-45", "items": [
+      {"t": "learn", "h": "Light plants can use", "b": "Light is a wave and also tiny particles, the <b>photons</b>. Plants use light from <b>400 to 750 nm</b> (PhAR in the lecture). Pigments are molecules that absorb it."},
+      {"t": "fill", "q": "The slides say plants use light from {400} to {750} nm. A particle of light is a {photon}.", "extra": ["120", "proton"]},
+      {"t": "learn", "h": "Antenna and centre", "b": "A photosystem has two parts.", "pts": [["Light harvesting complex (LHC)", "many pigments. They pass the energy on."], ["Reaction centre", "<b>chlorophyll a</b>. It gives away the electron."]]},
+      {"t": "sort", "q": "Antenna or centre?", "bins": ["Light harvesting complex", "Reaction centre"], "items": [["Many pigments", 0], ["Chlorophyll a gives the electron", 1], ["Passes energy on", 0], ["P700 sits here", 1]]},
+      {"t": "learn", "h": "Who fills the hole?", "b": "A photosystem that gives away an electron needs a new one.", "pts": [["Photosystem I", "gets it from photosystem II."], ["Photosystem II", "gets it from water."]]},
+      {"t": "match", "q": "Where does the new electron come from?", "pairs": [["Photosystem I", "Photosystem II"], ["Photosystem II", "Water"], ["NADP⁺", "Photosystem I"]]}
+    ] },
+    {"id": "l2", "title": "Calvin cycle, C4 and CAM", "src": "L8 slides 47-61, L9 slides 48-50", "items": [
+      {"t": "learn", "h": "Calvin cycle in numbers", "b": "CO₂ (1C) joins RuBP (5C). The 6C product falls apart at once into <b>two</b> 3C molecules, 3-phosphoglycerate. ATP and NADPH turn it into G3P. From 6 G3P, one leaves and 5 rebuild 3 RuBP."},
+      {"t": "fill", "q": "CO₂ + a {5}C molecule gives an unstable {6}C molecule. It splits into two {3}C molecules.", "extra": ["4", "12"]},
+      {"t": "learn", "h": "RuBisCO facts", "b": "Up to <b>50 %</b> of the protein in a leaf is RuBisCO. It takes CO₂ about <b>4 times</b> for every 1 time it takes O₂. With O₂ it makes 2-phosphoglycolate, which the cycle cannot use."},
+      {"t": "lie", "q": "Which one is false about RuBisCO?", "true": ["It can be half of the leaf protein", "It binds both CO₂ and O₂"], "lie": "It takes O₂ more often than CO₂", "why": "The ratio is about 4 to 1 for CO₂."},
+      {"t": "learn", "h": "C4: two rooms", "pts": [["Mesophyll cell", "CO₂ is joined to <b>PEP</b>. It makes oxaloacetate, then <b>malate</b> (4C)."], ["Bundle sheath cell", "malate gives CO₂ back. Here the Calvin cycle runs."], ["Leaf structure", "called <b>Kranz</b> anatomy."]]},
+      {"t": "order", "q": "Follow CO₂ in a C4 plant.", "items": ["Joined to PEP", "Oxaloacetate", "Malate", "Moved to the bundle sheath cell", "CO₂ is set free", "Calvin cycle"]},
+      {"t": "learn", "h": "CAM: two times of day", "pts": [["Night", "stomata open. CO₂ is stored as malate in the <b>vacuole</b>."], ["Day", "stomata closed. Malate gives CO₂ to the Calvin cycle."]]},
+      {"t": "sort", "q": "What happens in a CAM plant?", "bins": ["Night", "Day"], "items": [["Stomata open", 0], ["Stomata closed", 1], ["Malate goes into the vacuole", 0], ["Calvin cycle runs", 1], ["CO₂ is taken in", 0], ["ATP and NADPH are made", 1]]}
+    ] },
+    {"id": "l3", "title": "Roots and their fungi", "src": "L9 slides 7, 15, 28-34", "items": [
+      {"t": "learn", "h": "Two root systems", "pts": [["Taproot", "one large, deep main root with side roots. Dicots and gymnosperms. Can store food."], ["Fibrous root", "many shallow roots that hold the soil. Monocots, such as most grasses."]]},
+      {"t": "sort", "q": "Taproot or fibrous root?", "bins": ["Taproot", "Fibrous root"], "items": [["One large deep root", 0], ["Most grasses", 1], ["Dicots", 0], ["Holds the soil at the surface", 1], ["Can store food", 0], ["Monocots", 1]]},
+      {"t": "learn", "h": "Special fungus partners", "pts": [["Orchid type", "feeds the seedling, because orchid seeds have almost no reserves."], ["Ericoid type", "heather and blueberries, on poor acidic soil."], ["Monotropoid type", "plants without chlorophyll."]]},
+      {"t": "match", "q": "Match the partner.", "pairs": [["Orchid type", "Tiny seeds without reserves"], ["Ericoid type", "Heather on acidic soil"], ["Monotropoid type", "Plants without chlorophyll"]]},
+      {"t": "learn", "h": "Plants that steal", "b": "Parasitic plants have <b>haustoria</b>: changed roots that grow into the host. <b>Cuscuta</b> is a full parasite. <b>Mistletoe</b> (Viscum) is only a semi-parasite."},
+      {"t": "pick", "q": "What are haustoria?", "a": "Roots that grow into a host", "w": ["Leaves that catch insects", "Nodules that hold bacteria", "Pores that lose water"]},
+      {"t": "learn", "h": "Two roads through a root", "pts": [["Symplast", "from cell to cell through <b>plasmodesmata</b>, tiny channels in the wall."], ["Apoplast", "outside the cells, along the cell walls."]]},
+      {"t": "sort", "q": "Which road?", "bins": ["Symplast", "Apoplast"], "items": [["Through plasmodesmata", 0], ["Along the cell walls", 1], ["From cytosol to cytosol", 0], ["Outside the cells", 1]]}
+    ] },
+    {"id": "l4", "title": "Colours and more hormones", "src": "L9 slides 10, 51-55, 59-64", "items": [
+      {"t": "learn", "h": "Four pigment families", "pts": [["Chlorophyll", "green. Absorbs red and blue light."], ["Carotenoids", "red, orange, yellow. Carrots and tomatoes."], ["Anthocyanins, betalains", "water-soluble. Blueberries, and red beet."]]},
+      {"t": "match", "q": "Which pigment?", "pairs": [["Chlorophyll", "Green leaves"], ["Carotenoids", "Carrots and tomatoes"], ["Anthocyanins", "Blueberries"], ["Betalains", "Red beet"]], "why": "Betalains and anthocyanins never occur in the same plant."},
+      {"t": "learn", "h": "Any cell can start again", "b": "<b>Totipotency</b>: one plant cell can grow into a whole new plant. A specialised cell first has to go back to an unspecialised state. This is <b>dedifferentiation</b>."},
+      {"t": "fill", "q": "A plant cell that can grow into a whole plant shows {totipotency}. Going back to an unspecialised state is {dedifferentiation}.", "extra": ["photolysis", "senescence"]},
+      {"t": "learn", "h": "Signals from the root", "b": "<b>Strigolactones</b> are made in roots. They call mycorrhizal fungi, but also wake the seeds of parasitic plants. They stop shoots from branching."},
+      {"t": "lie", "q": "Which one is false about strigolactones?", "true": ["They attract helpful fungi", "They stop shoots from branching"], "lie": "They are made only in fruit", "why": "They are made in the roots."},
+      {"t": "learn", "h": "Hormone pairs", "pts": [["Auxin and cytokinin", "work together. Their ratio decides how the plant grows."], ["ABA and gibberellin", "work against each other. When ABA falls, gibberellin rises and dormancy ends."]]},
+      {"t": "fill", "q": "When {ABA} falls and {gibberellin} rises, the seed ends its rest.", "extra": ["ethylene", "lignin"]}
+    ] },
+    {"id": "l5", "title": "Movements and clocks", "src": "L9 slides 66-71", "items": [
+      {"t": "learn", "h": "What starts the movement?", "b": "The word part tells you the stimulus.", "pts": [["Photo", "light."], ["Thermo", "temperature."], ["Seismo and thigmo", "shock and touch."]]},
+      {"t": "match", "q": "Match the nastic movement.", "pairs": [["Photonasty", "Light"], ["Thermonasty", "Temperature"], ["Seismonasty", "Shock"], ["Thigmonasty", "Touch"]]},
+      {"t": "learn", "h": "Dead parts move too", "b": "Pine cones open when they are dry. Different parts of the cell wall swell differently. This <b>hygroscopic</b> movement works even in dead parts."},
+      {"t": "pick", "q": "Why does a pine cone open when dry?", "a": "Its cell walls swell differently", "w": ["It grows toward the light", "Its cells pump out ions", "It is warned by hormones"], "why": "It is a physical movement, not a living one."},
+      {"t": "learn", "h": "The inner clock", "b": "<b>Circadian rhythm</b>: processes that repeat about every 24 hours. Light sets the clock.", "pts": [["Phytochrome", "senses red and far-red light."], ["Cryptochrome", "senses blue light and UV-A."]]},
+      {"t": "sort", "q": "Which light sensor?", "bins": ["Phytochrome", "Cryptochrome"], "items": [["Red light", 0], ["Blue light", 1], ["Far-red light", 0], ["UV-A", 1]]},
+      {"t": "learn", "h": "Plants for the lab", "b": "A <b>model plant</b> is easy to study. The best known is <b>Arabidopsis thaliana</b>: small genome, easy to grow, needs no pollinator."},
+      {"t": "fill", "q": "A famous model plant is {Arabidopsis}. It has a {small} genome.", "extra": ["Cuscuta", "giant"]}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "What is the 4-carbon molecule that brings CO₂ to the bundle sheath cells?", "a": "Malate", "alt": ["malic acid"], "why": "It is made from oxaloacetate."},
+      {"t": "sort", "q": "Taproot or fibrous root?", "bins": ["Taproot", "Fibrous root"], "items": [["Dicots", 0], ["Monocots", 1], ["One deep main root", 0], ["Holds the soil together", 1]]},
+      {"t": "type", "q": "What are the roots of parasitic plants called that grow into the host?", "a": "Haustoria", "alt": ["haustorium"]},
+      {"t": "match", "q": "Match them.", "pairs": [["Betalains", "Red beet"], ["Carotenoids", "Carrots"], ["Cryptochrome", "Blue light"], ["Strigolactones", "Call fungi from the root"]]},
+      {"t": "type", "q": "One plant cell can grow into a whole plant. What is this ability called?", "a": "Totipotency", "alt": ["totipotence", "totipotent"]},
+      {"t": "order", "q": "Follow CO₂ in a C4 plant.", "items": ["Joined to PEP", "Malate", "Bundle sheath cell", "Calvin cycle"]},
+      {"t": "lie", "q": "Which one is false?", "true": ["CAM plants open their stomata at night", "RuBisCO binds CO₂ and O₂"], "lie": "The Calvin cycle makes ATP", "why": "It uses up ATP."}
+    ] }
+  ]
+}
