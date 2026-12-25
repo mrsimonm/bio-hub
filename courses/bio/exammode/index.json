@@ -36,7 +36,9 @@
     "steps": [
      ["u01-l1", "What every living thing is made of"],
      ["u01-l2", "Name the parts and their jobs"],
+     ["u01-l3", "Plant cell or animal cell"],
      ["u01-l4", "How things get in and out"],
+     ["u02-l1", "Where mitochondria come from"],
      ["u02-l3", "How a protein leaves the cell"]
     ]
    },
@@ -47,6 +49,7 @@
      ["u03-l1", "What DNA is made of"],
      ["u03-l2", "DNA and RNA side by side"],
      ["u03-l3", "How DNA is packed"],
+     ["u03-l4", "Missing and extra chromosomes"],
      ["u04-l1", "How DNA is copied"],
      ["u04-l2", "How the message is written"],
      ["u04-l3", "How the code is read"],
@@ -74,7 +77,8 @@
      ["u07-l4", "Where most ATP comes from"],
      ["u08-l1", "The equation and the chloroplast"],
      ["u08-l2", "The light part"],
-     ["u08-l3", "The sugar part"]
+     ["u08-l3", "The sugar part"],
+     ["u08-l4", "C3, C4 and CAM plants"]
     ]
    },
    {
@@ -84,7 +88,9 @@
      ["u09-l1", "How water and sugar move"],
      ["u09-l2", "What a plant needs from the soil"],
      ["u09-l3", "Which hormone does what"],
+     ["u09-l4", "How plants move and tell time"],
      ["u10-l1", "From cells to tissues to a body"],
+     ["u10-l2", "Symmetry and body cavity"],
      ["u10-l3", "Lecture 10 asks for construction and function, not chemistry", 1],
      ["u10-l4", "Lecture 10 asks for construction and function, not chemistry", 1],
      ["u17-l2", "The slide is called Important note!!!", 1]
@@ -99,13 +105,14 @@
      ["u11-l3", "How to write a species name"],
      ["u12-l1", "Who said what"],
      ["u12-l2", "How selection works"],
+     ["u12-l3", "The other forces of evolution"],
      ["u12-l4", "New species and mass extinctions"]
     ]
    }
   ],
   "checks": [
    {
-    "id": "final",
+    "id": "final", "guess": true,
     "title": "Biology exam",
     "n": 24,
     "pass": 60,
