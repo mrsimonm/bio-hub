@@ -1,0 +1,64 @@
+{
+  "id": "u17",
+  "title": "Closer look: animals",
+  "big": "The details behind big idea 10: kinds of tissue, odd ways to breathe, hearts, nerves and digestion.",
+  "words": {
+    "alitta": "A worm that lives in the sea.",
+    "breathes": "Takes in oxygen.",
+    "exclamation": "The mark ! at the end of a sentence.",
+    "microorganisms": "Living things too small to see without a microscope.",
+    "reptile": "An animal group with snakes and lizards.",
+    "stripes": "Lines of a different colour.",
+    "termite": "An insect that eats wood."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "Kinds of tissue", "src": "L10 slides 9-13", "items": [
+      {"t": "learn", "h": "Epithelium: read the shape", "pts": [["Squamous", "flat cells. Example: lungs."], ["Cuboidal", "cells like cubes. Example: kidney tubules."], ["Columnar", "tall cells. Example: intestine."]]},
+      {"t": "match", "q": "Where do you find it?", "pairs": [["Simple squamous", "Lungs"], ["Simple cuboidal", "Kidney tubules"], ["Simple columnar", "Intestine"]], "why": "Simple means one layer. Stratified means many layers."},
+      {"t": "learn", "h": "Three muscles", "pts": [["Skeletal", "moves the skeleton."], ["Cardiac", "the heart."], ["Smooth", "the third kind, spindle-shaped cells without stripes."]]},
+      {"t": "sort", "q": "Which muscle?", "bins": ["Skeletal", "Cardiac", "Smooth"], "items": [["Moves the bones", 0], ["Works in the heart", 1], ["Cells shaped like spindles", 2], ["No stripes", 2]]},
+      {"t": "learn", "h": "Connective tissue has many faces", "b": "All of these are connective tissue: <b>bone</b>, <b>cartilage</b>, <b>tendon</b>, <b>fat</b> (adipose tissue) and <b>blood</b>."},
+      {"t": "sort", "q": "Is it connective tissue?", "bins": ["Yes", "No"], "items": [["Cartilage", 0], ["Blood", 0], ["Heart muscle", 1], ["Bone", 0], ["Lining of the intestine", 1], ["Fat", 0]]}
+    ] },
+    {"id": "l2", "title": "New bodies, many functions", "src": "L10 slides 3-6, 16, 26-27", "items": [
+      {"t": "learn", "h": "What is an animal?", "b": "An adult animal is <b>always multicellular</b>. Single-celled Paramecium is not an animal, even if it moves and eats."},
+      {"t": "pick", "q": "Which one is not an animal?", "a": "Paramecium", "w": ["Planarian", "Hydra", "Jellyfish"], "why": "It has only one cell."},
+      {"t": "learn", "h": "A body from a body", "b": "<b>Asexual reproduction</b>: a new body grows from a part of the parent. It works in modular organisms and in animals that regrow lost parts well, such as Hydra."},
+      {"t": "fill", "q": "In {asexual} reproduction a new body grows from a {part} of the parent.", "extra": ["sexual", "fertilised egg"]},
+      {"t": "learn", "h": "The teacher's important note", "b": "The slide says \"Important note!!!\". <b>Every</b> organ needs many functions. Your gut also has to breathe, get food and nerves, and renew itself. \"Digestion\" is what it does for the <b>whole body</b>."},
+      {"t": "lie", "q": "Which one is false?", "true": ["Gut cells need oxygen too", "The gut needs nerves too"], "lie": "Gut cells only digest and need nothing else", "why": "Every tissue needs many functions."},
+      {"t": "learn", "h": "One function is different", "b": "<b>Reproduction</b> is not needed for one organism to survive. It is needed for the <b>population</b>. Digestion, respiration, circulation and excretion are needed by each body."},
+      {"t": "pick", "q": "Which function is needed for the population, not for the single animal?", "a": "Reproduction", "w": ["Respiration", "Excretion", "Circulation"]}
+    ] },
+    {"id": "l3", "title": "Breathing and blood", "src": "L10 slides 30-59", "items": [
+      {"t": "learn", "h": "Unusual breathing", "b": "The lungfish has gills and a lung.", "pts": [["Water flea", "gills on its legs."], ["Sea worm Alitta", "side paddles (parapodia) that work as gills."], ["Insect larvae in water", "tracheal gills."]]},
+      {"t": "match", "q": "Who breathes how?", "pairs": [["Water flea", "Gills on the legs"], ["Alitta", "Parapodia"], ["Water insect larvae", "Tracheal gills"], ["Lungfish", "Gills and a lung"]]},
+      {"t": "learn", "h": "Red blood", "b": "<b>Haemoglobin</b> carries oxygen. In vertebrates it is in the red blood cells. Chironomid larvae, which live in water, have it too."},
+      {"t": "fill", "q": "{Haemoglobin} carries {oxygen}. Chironomid {larvae} have it too.", "extra": ["bile", "starch"]},
+      {"t": "learn", "h": "Three groups of blood cells", "pts": [["Erythrocytes", "red blood cells."], ["White blood cells", "lymphocytes, monocytes, neutrophils, eosinophils, basophils."], ["Platelets", "small pieces."]]},
+      {"t": "sort", "q": "Red or white blood cell?", "bins": ["Red", "White"], "items": [["Erythrocyte", 0], ["Lymphocyte", 1], ["Neutrophil", 1], ["Carries haemoglobin", 0], ["Monocyte", 1]]},
+      {"t": "learn", "h": "The reptile heart", "b": "A reptile has two atria and a ventricle that is <b>only partly divided</b>. So a little blood still mixes. It stands between the frog and the mammal."},
+      {"t": "order", "q": "From most simple to fully divided heart.", "items": ["Fish", "Frog", "Reptile", "Mammal"], "why": "2 chambers, 3 chambers, partly divided, 4 chambers."}
+    ] },
+    {"id": "l4", "title": "Nerves and guts", "src": "L10 slides 13, 61-75", "items": [
+      {"t": "learn", "h": "Four neurons", "b": "Count what leaves the cell body.", "pts": [["Unipolar", "one."], ["Bipolar", "two, one on each side."], ["Multipolar", "one axon and many dendrites. Pseudounipolar has one that splits in two."]]},
+      {"t": "match", "q": "Match the neuron.", "pairs": [["Unipolar", "One branch"], ["Bipolar", "Two branches"], ["Multipolar", "Many dendrites"], ["Pseudounipolar", "One branch that splits"]]},
+      {"t": "learn", "h": "Nervous systems", "pts": [["Nerve net", "cnidarians, such as Hydra."], ["Nerve cords", "flatworms have two along the body."], ["Brain and ventral cord", "insects. The cord runs along the belly side."]]},
+      {"t": "sort", "q": "Who has it?", "bins": ["Cnidarian", "Flatworm", "Insect"], "items": [["Nerve net", 0], ["Two cords like a ladder", 1], ["Ventral nerve cord", 2], ["No brain at all", 0]]},
+      {"t": "learn", "h": "Special gut parts", "pts": [["Pyloric caeca", "small blind tubes around a trout's stomach. They take up food."], ["Hepatopancreas", "digestive gland of a crayfish."], ["Malpighian tubules", "on an insect's gut, but they do <b>excretion</b>."]]},
+      {"t": "match", "q": "Match the part.", "pairs": [["Pyloric caeca", "Trout"], ["Hepatopancreas", "Crayfish"], ["Malpighian tubules", "Excretion in insects"]]},
+      {"t": "learn", "h": "Tiny helpers", "b": "Animals cannot digest <b>cellulose</b> alone. Microorganisms in the gut of <b>ruminants</b> and <b>termites</b> do it. In the human gut lives <b>Escherichia coli</b>."},
+      {"t": "fill", "q": "Microorganisms digest {cellulose} in {termites} and ruminants. In humans lives {Escherichia coli}.", "extra": ["haemoglobin", "squid"]}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "Which insect tubes sit on the gut but do excretion?", "a": "Malpighian tubules", "alt": ["malpighian", "malpighian tubes"], "why": "The slide points at them with an exclamation mark."},
+      {"t": "sort", "q": "Is it connective tissue?", "bins": ["Yes", "No"], "items": [["Blood", 0], ["Cartilage", 0], ["Skeletal muscle", 1], ["Lining of the lungs", 1]]},
+      {"t": "type", "q": "Which substance in red blood cells carries oxygen?", "a": "Haemoglobin", "alt": ["hemoglobin"]},
+      {"t": "match", "q": "Match them.", "pairs": [["Water flea", "Gills on the legs"], ["Trout", "Pyloric caeca"], ["Crayfish", "Hepatopancreas"], ["Termite", "Cellulose"]]},
+      {"t": "type", "q": "What is the scientific word for red blood cells?", "a": "Erythrocytes", "alt": ["erythrocyte"]},
+      {"t": "order", "q": "From most simple to fully divided heart.", "items": ["Fish", "Frog", "Reptile", "Bird"]},
+      {"t": "lie", "q": "Which one is false?", "true": ["An adult animal always has many cells", "Every tissue needs many functions"], "lie": "One animal cannot survive without reproduction", "why": "Reproduction matters for the population."}
+    ] }
+  ]
+}
