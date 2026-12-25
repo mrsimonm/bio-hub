@@ -1,0 +1,54 @@
+{
+  "id": "u14",
+  "title": "Closer look: inside cells",
+  "big": "The details behind big ideas 1 and 2: the first cells, bacteria, organelles and the traffic between them.",
+  "words": {
+    "leukoplast": "One of the three kinds of plastid.",
+    "leukoplasts": "One of the three kinds of plastid."
+  },
+  "art": {},
+  "lessons": [
+    {"id": "l1", "title": "The first cells", "src": "L4 slides 2-6", "items": [
+      {"t": "learn", "h": "A long time ago", "b": "Prokaryotes came first. Cells with a nucleus came much later.", "pts": [["4.6 billion years ago", "the Earth forms."], ["4.0 to 4.2 billion", "first organic molecules."], ["3.8 billion", "the first cells."]]},
+      {"t": "order", "q": "What came first?", "items": ["Earth forms", "First organic molecules", "First cells", "First eukaryotic cells"], "why": "Prokaryotes were alone for a very long time."},
+      {"t": "learn", "h": "Meet LUCA", "b": "<b>LUCA</b> is the Last Universal Common Ancestor. All living things come from it. It lived about 3.8 billion years ago and gave rise to two kinds of simple cells: <b>bacteria</b> and <b>archaea</b>."},
+      {"t": "fill", "q": "LUCA gave rise to two kinds of simple cells: {bacteria} and {archaea}.", "extra": ["fungi", "animals"], "why": "Eukaryotes came later."},
+      {"t": "learn", "h": "Early eyes", "b": "<b>Leeuwenhoek</b> (1673) discovered blood cells, sperm cells and tiny living \"animalcules\" under his microscope. <b>Hooke</b> (1665) had only seen empty cork and called the holes cells."},
+      {"t": "match", "q": "Who did it?", "pairs": [["Hooke", "First used the word cell"], ["Leeuwenhoek", "Saw blood cells and sperm cells"], ["Virchow", "Cells come only from cells"]]}
+    ] },
+    {"id": "l2", "title": "Inside a bacterium", "src": "L4 slides 10-13", "items": [
+      {"t": "learn", "h": "Three coats", "b": "A bacterium has up to three layers.", "pts": [["Capsule", "outside, made of polysaccharides (long sugars). It protects."], ["Cell wall", "peptidoglycan. Lets substances through."], ["Cell membrane", "inside. It lets only some substances through."]]},
+      {"t": "order", "q": "Put the layers in order, outside first.", "items": ["Capsule", "Cell wall", "Cell membrane", "Cytosol"]},
+      {"t": "learn", "h": "Extra DNA", "b": "Besides its circular chromosome, a bacterium can have <b>plasmids</b>: small extra DNA circles. Bacteria swap them. This is one way <b>antibiotic resistance</b> spreads."},
+      {"t": "pick", "q": "How can antibiotic resistance spread between bacteria?", "a": "They exchange plasmids", "w": ["They exchange nuclei", "They swap mitochondria", "They share one capsule"], "why": "Plasmids carry extra genes."},
+      {"t": "learn", "h": "Genes at work", "pts": [["Prokaryote", "no introns, one origin of replication, transcription and translation together in the cytosol."], ["Eukaryote", "introns, many origins, transcription in the nucleus, translation in the cytosol."]]},
+      {"t": "sort", "q": "Prokaryote or eukaryote?", "bins": ["Prokaryote", "Eukaryote"], "items": [["Genes without introns", 0], ["Many origins of replication", 1], ["One origin of replication", 0], ["Transcription in the nucleus", 1], ["Transcription and translation together", 0], ["Genes with introns", 1]]}
+    ] },
+    {"id": "l3", "title": "Ribosomes, nucleus, plastids", "src": "L4 slides 17-27, L5 slides 10-11", "items": [
+      {"t": "learn", "h": "Two halves of a ribosome", "b": "Each ribosome has a small and a large part (subunit).", "pts": [["Prokaryote, 70S", "small 30S, large 50S."], ["Eukaryote, 80S", "small 40S, large 60S."]]},
+      {"t": "sort", "q": "Which ribosome?", "bins": ["Prokaryote", "Eukaryote"], "items": [["30S part", 0], ["60S part", 1], ["50S part", 0], ["40S part", 1], ["70S together", 0], ["80S together", 1]], "why": "S values do not simply add up: 30 and 50 give 70."},
+      {"t": "learn", "h": "The wall of the nucleus", "b": "The <b>nuclear envelope</b> has two membranes.", "pts": [["Outer membrane", "joined to the ER, carries ribosomes."], ["Inner side", "supported by a net of proteins, the <b>nuclear lamina</b>."], ["Pores", "small molecules pass freely, big ones are carried actively."]]},
+      {"t": "lie", "q": "Which one is false about the nucleus?", "true": ["Its outer membrane is joined to the ER", "The lamina supports the envelope"], "lie": "Large proteins pass its pores freely", "why": "Large molecules need a signal and active transport."},
+      {"t": "learn", "h": "Three plastids", "pts": [["Chloroplast", "green, does photosynthesis."], ["Chromoplast", "yellow, orange or red pigments."], ["Leukoplast", "no colour, stores substances."]]},
+      {"t": "match", "q": "Match the plastid with its job.", "pairs": [["Chloroplast", "Photosynthesis"], ["Chromoplast", "Yellow, orange, red colour"], ["Leukoplast", "Storage"]]}
+    ] },
+    {"id": "l4", "title": "Traffic, closer", "src": "L5 slides 5-7, 22-24, 30-31", "items": [
+      {"t": "learn", "h": "Smooth ER has more jobs", "b": "Smooth ER has no ribosomes. It makes <b>lipids</b>, removes poisons (<b>detoxification</b>) and controls <b>calcium</b> ions. In muscle cells that calcium starts and stops contraction."},
+      {"t": "sort", "q": "Rough ER or smooth ER?", "bins": ["Rough ER", "Smooth ER"], "items": [["Makes proteins", 0], ["Makes lipids", 1], ["Has ribosomes", 0], ["Controls calcium", 1], ["Detoxification", 1]]},
+      {"t": "learn", "h": "Three pathways", "b": "Vesicles follow three pathways.", "pts": [["Secretory", "outwards: ER, Golgi, cell surface."], ["Endocytic", "inwards: cell surface, endosome, lysosome."], ["Retrieval", "back: returns parts to where they belong."]]},
+      {"t": "match", "q": "Which way does it go?", "pairs": [["Secretory pathway", "Outwards"], ["Endocytic pathway", "Inwards"], ["Retrieval pathway", "Back home"]]},
+      {"t": "learn", "h": "Three ways to the lysosome", "pts": [["Endocytosis", "takes in molecules, through endosomes."], ["Phagocytosis", "takes in big things such as bacteria."], ["Autophagy", "the cell digests its own worn-out organelles."]]},
+      {"t": "pick", "q": "What does autophagy digest?", "a": "The cell's own old organelles", "w": ["Bacteria from outside the cell", "Water from around the cell", "Food in the stomach"], "why": "Auto means self."},
+      {"t": "learn", "h": "Living proof", "b": "The endosymbiont idea is supported by partners that live like this today: the single-celled <b>Paramecium</b> and the water animal <b>Hydra</b> both keep green algae inside."},
+      {"t": "fill", "q": "Today {Paramecium} and {Hydra} live with green {algae} inside their cells.", "extra": ["viruses", "Ebola"], "why": "The partners can still live separately."}
+    ] },
+    {"id": "check", "title": "Unit check", "check": true, "items": [
+      {"t": "type", "q": "What is the short name of the last common ancestor of all life?", "a": "LUCA", "why": "Last Universal Common Ancestor."},
+      {"t": "sort", "q": "Prokaryote or eukaryote?", "bins": ["Prokaryote", "Eukaryote"], "items": [["Plasmids and a circular chromosome", 0], ["40S and 60S ribosome parts", 1], ["Genes without introns", 0], ["Translation away from transcription", 1]]},
+      {"t": "type", "q": "What are the small extra circles of DNA in bacteria called?", "a": "Plasmids", "alt": ["plasmid"], "why": "They can carry antibiotic resistance."},
+      {"t": "match", "q": "Match them.", "pairs": [["Chromoplast", "Red or yellow pigments"], ["Leukoplast", "Storage"], ["Smooth ER", "Lipids and calcium"], ["Capsule", "Outer coat of a bacterium"]]},
+      {"t": "type", "q": "A cell digests its own old organelles. What is this called?", "a": "Autophagy", "why": "Auto means self."},
+      {"t": "order", "q": "What came first?", "items": ["Earth forms", "First organic molecules", "First cells", "First eukaryotic cells"]}
+    ] }
+  ]
+}
